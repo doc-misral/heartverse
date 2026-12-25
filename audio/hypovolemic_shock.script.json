@@ -1,0 +1,128 @@
+{
+ "lesson": "hypovolemic_shock",
+ "title": "Syok hipovolemik",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada keadaan normal, ventrikel kiri terisi 121 mililiter sebelum berkontraksi.",
+     "spoken": "Pada keadaan normal, ventrikel kiri terisi seratus dua puluh satu mililiter sebelum berkontraksi."
+    },
+    {
+     "text": "Di sini isinya tinggal 55 mililiter. Ototnya sama kuatnya, tetapi tidak ada yang bisa dipompa.",
+     "spoken": "Di sini isinya tinggal lima puluh lima mililiter. Ototnya sama kuatnya, tetapi tidak ada yang bisa dipompa."
+    },
+    {
+     "text": "Darah yang hilang mengosongkan sisi vena lebih dulu, dan dari sanalah pengisian jantung berkurang.",
+     "spoken": "Darah yang hilang mengosongkan sisi vena lebih dulu, dan dari sanalah pengisian jantung berkurang."
+    },
+    {
+     "text": "Volume sekuncup tinggal 22 mililiter dengan indeks jantung 1,7 liter per menit per meter persegi.",
+     "spoken": "Volume sekuncup tinggal dua puluh dua mililiter dengan indeks jantung satu koma tujuh liter per menit per meter persegi."
+    },
+    {
+     "text": "Tubuh menjawab dengan laju 140 kali per menit dan menyempitkan pembuluh, terutama ke kulit, otot, dan usus.",
+     "spoken": "Tubuh menjawab dengan laju seratus empat puluh kali per menit dan menyempitkan pembuluh, terutama ke kulit, otot, dan usus."
+    },
+    {
+     "text": "Karena itu akral menjadi dingin dan air kemih berkurang, meskipun jantungnya sendiri tidak sakit.",
+     "spoken": "Karena itu akral menjadi dingin dan air kemih berkurang, meskipun jantungnya sendiri tidak sakit."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan akhir diastolik hanya 2 milimeter merkuri: ruangnya memang kurang isi.",
+     "spoken": "Tekanan akhir diastolik hanya dua milimeter merkuri: ruangnya memang kurang isi."
+    },
+    {
+     "text": "Tekanan darah 76 per 57, jadi tekanan nadinya 19 milimeter merkuri.",
+     "spoken": "Tekanan darah tujuh puluh enam per lima puluh tujuh, jadi tekanan nadinya sembilan belas milimeter merkuri."
+    },
+    {
+     "text": "Perhatikan: yang berubah lebih dulu adalah tekanan nadi, karena diastolik naik oleh vasokonstriksi sementara sistolik turun oleh isi yang berkurang.",
+     "spoken": "Perhatikan: yang berubah lebih dulu adalah tekanan nadi, karena diastolik naik oleh vasokonstriksi sementara sistolik turun oleh isi yang berkurang."
+    },
+    {
+     "text": "Tekanan atrium kiri rerata 2 dan arteri pulmonalis rerata 8 milimeter merkuri, keduanya rendah. Inilah yang membedakannya dari syok kardiogenik.",
+     "spoken": "Tekanan atrium kiri rerata dua dan arteri pulmonalis rerata delapan milimeter merkuri, keduanya rendah. Inilah yang membedakannya dari syok kardiogenik."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop menyusut dan bergeser ke kiri: itulah gambaran kurang isi.",
+     "spoken": "Lup menyusut dan bergeser ke kiri: itulah gambaran kurang isi."
+    },
+    {
+     "text": "Titik akhir diastol di 55 mililiter dengan tekanan yang rendah.",
+     "spoken": "Titik akhir diastol di lima puluh lima mililiter dengan tekanan yang rendah."
+    },
+    {
+     "text": "Garis kontraktilitas tetap tegak, karena ototnya tidak sakit sama sekali.",
+     "spoken": "Garis kontraktilitas tetap tegak, karena ototnya tidak sakit sama sekali."
+    },
+    {
+     "text": "Kerja sekuncupnya kecil, bukan karena pompanya lemah, melainkan karena isinya sedikit.",
+     "spoken": "Kerja sekuncupnya kecil, bukan karena pompanya lemah, melainkan karena isinya sedikit."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima haus, lemas, dingin, dan pandangannya berkunang-kunang saat duduk.",
+     "spoken": "Bima haus, lemas, dingin, dan pandangannya berkunang-kunang saat duduk."
+    },
+    {
+     "text": "Kelas perdarahan menyusunnya bertingkat: kelas satu hampir tanpa tanda, kelas dua laju naik dan tekanan nadi menyempit, kelas tiga tekanan darah mulai turun, kelas empat mengancam jiwa.",
+     "spoken": "Kelas perdarahan menyusunnya bertingkat: kelas satu hampir tanpa tanda, kelas dua laju naik dan tekanan nadi menyempit, kelas tiga tekanan darah mulai turun, kelas empat mengancam jiwa."
+    },
+    {
+     "text": "Pada orang muda, tekanan darah bisa bertahan lama sekali, lalu jatuh mendadak saat kompensasinya habis.",
+     "spoken": "Pada orang muda, tekanan darah bisa bertahan lama sekali, lalu jatuh mendadak saat kompensasinya habis."
+    },
+    {
+     "text": "Karena itu laju, tekanan nadi, akral, kesadaran, dan air kemih dinilai lebih dulu daripada angka sistolik.",
+     "spoken": "Karena itu laju, tekanan nadi, akral, kesadaran, dan air kemih dinilai lebih dulu daripada angka sistolik."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Yang menyelesaikan masalahnya ada dua, dan dikerjakan bersamaan: menghentikan sumber kehilangan, dan mengganti isinya.",
+     "spoken": "Yang menyelesaikan masalahnya ada dua, dan dikerjakan bersamaan: menghentikan sumber kehilangan, dan mengganti isinya."
+    },
+    {
+     "text": "Cairan kristaloid mengganti volume tetapi tidak membawa oksigen, jadi pada perdarahan besar ia hanya menjembatani.",
+     "spoken": "Cairan kristaloid mengganti volume tetapi tidak membawa oksigen, jadi pada perdarahan besar ia hanya menjembatani."
+    },
+    {
+     "text": "Transfusi mengembalikan keduanya: pengisian naik dari 55 menjadi 111 mililiter dan indeks jantung dari 1,7 menjadi 3,1.",
+     "spoken": "Transfusi mengembalikan keduanya: pengisian naik dari lima puluh lima menjadi seratus sebelas mililiter dan indeks jantung dari satu koma tujuh menjadi tiga koma satu."
+    },
+    {
+     "text": "Laju turun dari 140 menjadi 98 kali per menit, tanda kompensasi tidak lagi diperlukan.",
+     "spoken": "Laju turun dari seratus empat puluh menjadi sembilan puluh delapan kali per menit, tanda kompensasi tidak lagi diperlukan."
+    },
+    {
+     "text": "Vasopresor menaikkan angka tekanan darah tanpa menambah isi, jadi ia bukan pengganti cairan maupun darah.",
+     "spoken": "Vasopresor menaikkan angka tekanan darah tanpa menambah isi, jadi ia bukan pengganti cairan maupun darah."
+    }
+   ]
+  }
+ ]
+}

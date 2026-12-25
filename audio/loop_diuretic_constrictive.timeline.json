@@ -1,0 +1,130 @@
+{
+ "lesson": "loop_diuretic_constrictive",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "loop_diuretic_constrictive.mp3",
+   "duration": 16.06
+  },
+  {
+   "chapter": "wiggers",
+   "file": "loop_diuretic_constrictive.mp3",
+   "duration": 20.51
+  },
+  {
+   "chapter": "pv",
+   "file": "loop_diuretic_constrictive.mp3",
+   "duration": 12.31
+  },
+  {
+   "chapter": "bima",
+   "file": "loop_diuretic_constrictive.mp3",
+   "duration": 22.78
+  },
+  {
+   "chapter": "end",
+   "file": "loop_diuretic_constrictive.mp3",
+   "duration": 4.72
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.82,
+   "text": "Keluhan utama pasien konstriksi adalah bendungan: perut membesar, kaki bengkak, dan leher terbendung.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.24,
+   "end": 9.72,
+   "text": "Diuretik mengurangi volume yang beredar, sehingga bendungan itu mereda.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 10.14,
+   "end": 15.16,
+   "text": "Kantongnya tetap setebal sebelumnya. Yang berubah hanya jumlah darah yang menunggu di depan pintu.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 16.24,
+   "end": 23.86,
+   "text": "Tekanan akhir diastolik turun dari 19 menjadi 15 milimeter merkuri, dan atrium kanan dari 14 menjadi 11.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 24.28,
+   "end": 31.1,
+   "text": "Tekanan darah bergeser dari 107 per 77 menjadi 103 per 74 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 31.52,
+   "end": 35.67,
+   "text": "Pola turun dan mendatar itu masih ada, karena batas pengisiannya belum hilang.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 36.75,
+   "end": 42.76,
+   "text": "Loopnya nyaris tidak berubah bentuk: volume sekuncup 43 menjadi 43 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 43.18,
+   "end": 47.98,
+   "text": "Garis pengisiannya masih hampir tegak di ujungnya, karena kantong yang kaku belum disentuh.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 49.06,
+   "end": 57.5,
+   "text": "Bima merasa lebih ringan karena bendungannya berkurang, tetapi curah jantungnya tetap 4,1 liter per menit. Yang berkurang airnya, bukan hambatannya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 57.92,
+   "end": 65.85,
+   "text": "Dosis berlebih berbahaya: ruang yang kaku butuh tekanan pengisian yang cukup, jadi pasien bisa jatuh lemas dan fungsi ginjalnya memburuk.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 66.27,
+   "end": 70.76,
+   "text": "Karena itu diuretik dipakai secukupnya, sebagai jembatan menuju perikardiektomi.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 71.84,
+   "end": 75.48,
+   "text": "Obat meringankan gejalanya. Yang menyembuhkan tetap mengupas kantongnya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,178 @@
+{
+ "lesson": "savr",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "savr.mp3",
+   "duration": 36.99
+  },
+  {
+   "chapter": "wiggers",
+   "file": "savr.mp3",
+   "duration": 25.98
+  },
+  {
+   "chapter": "pv",
+   "file": "savr.mp3",
+   "duration": 22.43
+  },
+  {
+   "chapter": "bima",
+   "file": "savr.mp3",
+   "duration": 21.45
+  },
+  {
+   "chapter": "end",
+   "file": "savr.mp3",
+   "duration": 6.58
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.82,
+   "text": "Tidak ada obat yang melebarkan katup aorta yang mengalami kalsifikasi. Hambatannya harus disingkirkan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.24,
+   "end": 12.22,
+   "text": "Melalui bedah jantung terbuka, ketiga daun yang kaku diangkat dan anulusnya dibersihkan dari kalsifikasi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.64,
+   "end": 17.15,
+   "text": "Katup prostetik diturunkan ke tempat katup lama, di bidang yang sama dengan anulus aorta.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 17.57,
+   "end": 22.24,
+   "text": "Cincin jahitnya dijahit melingkar pada anulus, lalu katup baru mulai membuka dan menutup.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 22.66,
+   "end": 27.35,
+   "text": "Luas katup bertambah dari 0,8 menjadi 1,9 sentimeter persegi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 27.77,
+   "end": 36.09,
+   "text": "Ventrikel kiri tidak lagi harus membangun tekanan berlebih, dan tekanan akhir diastolnya turun dari 17 menjadi 15 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 37.17,
+   "end": 41.23,
+   "text": "Sebelum operasi, garis biru jauh di atas garis merah sepanjang ejeksi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 41.65,
+   "end": 48.86,
+   "text": "Setelah katup diganti, kedua garis hampir berimpit: gradien rerata turun dari 42 menjadi 10 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 49.28,
+   "end": 57.67,
+   "text": "Kecepatan puncak turun dari 4,8 menjadi 2,7 meter per detik, dan tekanan sistolik aorta naik menjadi 125.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 58.09,
+   "end": 62.07,
+   "text": "Murmur ejeksi sistolik yang kasar menghilang, berganti bunyi katup prostetik.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 63.15,
+   "end": 68.12,
+   "text": "Sebelum operasi, loop menjulang tinggi: kerja yang harus dikeluarkan ventrikel besar sekali.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 68.54,
+   "end": 73.4,
+   "text": "Setelah katup diganti, atap loop turun dan luas kerja sekuncup berkurang untuk volume yang sama.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 73.82,
+   "end": 78.14,
+   "text": "Volume sekuncup naik dari 58 menjadi 61 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 78.56,
+   "end": 84.5,
+   "text": "Hipertrofi ventrikel mengecil secara bertahap dalam hitungan bulan sampai tahun, tidak langsung setelah operasi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 85.58,
+   "end": 89.43,
+   "text": "Dada yang terasa ditekan dan kepala yang ringan saat beraktivitas mereda.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 89.85,
+   "end": 96.95,
+   "text": "Pedoman katup 2025 menganjurkan bedah pada pasien berusia di bawah tujuh puluh tahun dengan risiko operasi rendah.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 97.37,
+   "end": 105.95,
+   "text": "Pada stenosis aorta berat yang bergejala, penggantian katup adalah terapi yang mengubah prognosis. Menunda tindakan setelah gejala muncul berbahaya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 107.03,
+   "end": 112.53,
+   "text": "Operasi mengganti pintu yang sempit dengan pintu yang lebar, dan beban tekanan yang menahun itu pun berhenti.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

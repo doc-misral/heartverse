@@ -1,0 +1,80 @@
+{
+ "lesson": "disopyramide",
+ "title": "Disopiramid",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Selama kontraksi masih terlalu kuat, daun mitral akan terus tersedot ke septum.",
+     "spoken": "Selama kontraksi masih terlalu kuat, daun mitral akan terus tersedot ke septum."
+    },
+    {
+     "text": "Disopiramid menekan kekuatan kontraksi lebih dalam daripada beta-blocker, sehingga gradien turun dari 52 menjadi 34 milimeter merkuri.",
+     "spoken": "Disopiramid menekan kekuatan kontraksi lebih dalam daripada beta bloker, sehingga gradien turun dari lima puluh dua menjadi tiga puluh empat milimeter merkuri."
+    },
+    {
+     "text": "Kebocoran mitral yang muncul karena daun tertarik ke depan ikut berkurang.",
+     "spoken": "Kebocoran mitral yang muncul karena daun tertarik ke depan ikut berkurang."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Puncak tekanan ventrikel kiri menurun dan jaraknya terhadap aorta menyempit.",
+     "spoken": "Puncak tekanan ventrikel kiri menurun dan jaraknya terhadap aorta menyempit."
+    },
+    {
+     "text": "Tekanan akhir diastoliknya 27 milimeter merkuri, jadi ruang yang kaku itu tetap kaku.",
+     "spoken": "Tekanan akhir diastoliknya dua puluh tujuh milimeter merkuri, jadi ruang yang kaku itu tetap kaku."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis kontraktilitas melandai: itulah cara kerjanya, dan sekaligus batasnya.",
+     "spoken": "Garis kontraktilitas melandai: itulah cara kerjanya, dan sekaligus batasnya."
+    },
+    {
+     "text": "Volume sekuncup 56 mililiter, jadi meredam kontraksi tidak boleh berlebihan.",
+     "spoken": "Volume sekuncup lima puluh enam mililiter, jadi meredam kontraksi tidak boleh berlebihan."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Keluhan Bima berkurang karena hambatannya tidak lagi melonjak saat beraktivitas.",
+     "spoken": "Keluhan Bima berkurang karena hambatannya tidak lagi melonjak saat beraktivitas."
+    },
+    {
+     "text": "Obat ini dipakai bersama beta-blocker, bukan menggantikannya, karena ia dapat mempercepat hantaran di atrium.",
+     "spoken": "Obat ini dipakai bersama beta bloker, bukan menggantikannya, karena ia dapat mempercepat hantaran di atrium."
+    },
+    {
+     "text": "Efek antikolinergiknya, seperti mulut kering, mata kabur, dan kesulitan berkemih, sering membatasi dosis.",
+     "spoken": "Efek antikolinergiknya, seperti mulut kering, mata kabur, dan kesulitan berkemih, sering membatasi dosis."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Disopiramid menunda tindakan pada sebagian pasien, tetapi tidak mengubah septum yang tebal.",
+     "spoken": "Disopiramid menunda tindakan pada sebagian pasien, tetapi tidak mengubah septum yang tebal."
+    }
+   ]
+  }
+ ]
+}

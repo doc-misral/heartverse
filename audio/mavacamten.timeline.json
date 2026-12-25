@@ -1,0 +1,130 @@
+{
+ "lesson": "mavacamten",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "mavacamten.mp3",
+   "duration": 29.84
+  },
+  {
+   "chapter": "wiggers",
+   "file": "mavacamten.mp3",
+   "duration": 12.96
+  },
+  {
+   "chapter": "pv",
+   "file": "mavacamten.mp3",
+   "duration": 13.12
+  },
+  {
+   "chapter": "bima",
+   "file": "mavacamten.mp3",
+   "duration": 18.34
+  },
+  {
+   "chapter": "end",
+   "file": "mavacamten.mp3",
+   "duration": 6.78
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.36,
+   "text": "Pada kardiomiopati hipertrofik, terlalu banyak jembatan silang yang aktif bersamaan, sehingga kontraksinya berlebihan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.78,
+   "end": 13.19,
+   "text": "Penghambat miosin jantung mengurangi jumlah jembatan silang itu, jadi ia bekerja langsung pada penyebabnya di tingkat sel.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.61,
+   "end": 21.79,
+   "text": "Aliran yang tidak lagi terlalu deras menyeret daun mitral lebih sedikit: gradien turun dari 52 menjadi 34 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 22.21,
+   "end": 28.94,
+   "text": "Relaksasinya ikut membaik, sehingga tekanan akhir diastolik turun dari 25 menjadi 24 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 30.02,
+   "end": 36.12,
+   "text": "Puncak tekanan ventrikel kiri menurun sementara tekanan aorta tetap 103 per 71 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 36.54,
+   "end": 41.9,
+   "text": "Tekanan atrium kiri rerata turun dari 25 menjadi 25 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 42.98,
+   "end": 50.88,
+   "text": "Loop menjadi lebih rendah tanpa menyempit banyak: volume sekuncup 59 mililiter dengan fraksi ejeksi 69 persen.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 51.3,
+   "end": 55.02,
+   "text": "Garis kontraktilitas melandai, dan di sinilah letak kehati-hatiannya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 56.1,
+   "end": 61.01,
+   "text": "Bima lebih kuat beraktivitas karena hambatannya berkurang tanpa curah jantungnya ikut jatuh.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 61.43,
+   "end": 67.01,
+   "text": "Fraksi ejeksi dipantau dengan ekokardiografi berkala, karena obat ini dapat menurunkannya terlalu jauh.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 67.43,
+   "end": 73.36,
+   "text": "Obat ini tidak diberikan pada kehamilan, dan interaksinya dengan obat lain perlu diperiksa sebelum dimulai.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 74.44,
+   "end": 80.14,
+   "text": "Pedoman menempatkannya untuk pasien yang tetap bergejala meskipun sudah mendapat terapi obat yang optimal.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

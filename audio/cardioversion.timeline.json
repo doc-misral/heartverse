@@ -1,0 +1,154 @@
+{
+ "lesson": "cardioversion",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "cardioversion.mp3",
+   "duration": 31.56
+  },
+  {
+   "chapter": "wiggers",
+   "file": "cardioversion.mp3",
+   "duration": 15.94
+  },
+  {
+   "chapter": "pv",
+   "file": "cardioversion.mp3",
+   "duration": 11.53
+  },
+  {
+   "chapter": "bima",
+   "file": "cardioversion.mp3",
+   "duration": 24.25
+  },
+  {
+   "chapter": "end",
+   "file": "cardioversion.mp3",
+   "duration": 6.48
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 7.4,
+   "text": "Sebelum irama dikembalikan, keberadaan gumpalan di atrium kiri harus disingkirkan, atau antikoagulan sudah berjalan cukup lama.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 7.82,
+   "end": 13.0,
+   "text": "Dua bantalan dipasang di dinding dada, dan kejut listriknya diselaraskan dengan gelombang R.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.42,
+   "end": 19.41,
+   "text": "Kejut diberikan. Seluruh otot atrium dilistriki serentak, sehingga gelombang fibrilasi berhenti bersamaan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 19.83,
+   "end": 24.05,
+   "text": "Nodus sinus kembali memimpin. Perhatikan getaran di dinding atrium yang mereda.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 24.47,
+   "end": 30.66,
+   "text": "Dorongan atrium kembali, sehingga pengisian naik dari 83 menjadi 127 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 31.74,
+   "end": 36.91,
+   "text": "Gelombang a muncul kembali pada tekanan atrium: inilah tanda atrium sudah bekerja lagi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 37.33,
+   "end": 42.65,
+   "text": "Laju menjadi 74 kali per menit dengan tekanan akhir diastolik 10 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 43.07,
+   "end": 46.6,
+   "text": "Gelombang P kembali terlihat dan jarak antardenyut menjadi teratur.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 47.68,
+   "end": 51.9,
+   "text": "Titik akhir diastol bergeser ke kanan menjadi 127 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 52.32,
+   "end": 58.13,
+   "text": "Volume sekuncup naik dari 37 menjadi 76 mililiter, dan loopnya kembali lebar.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 59.21,
+   "end": 61.92,
+   "text": "Bima merasa debarnya hilang dan tenaganya kembali.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 62.34,
+   "end": 70.77,
+   "text": "Yang perlu diingat: listriknya pulih lebih dulu, mekanik atriumnya menyusul beberapa hari kemudian, dan pada masa itu gumpalan masih bisa terbentuk.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 71.19,
+   "end": 75.7,
+   "text": "Karena itu antikoagulan diteruskan sesudah tindakan, berapa pun hasil iramanya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 76.12,
+   "end": 82.38,
+   "text": "Fibrilasi atrium juga sering kembali, sehingga sebagian pasien memerlukan obat antiaritmia atau ablasi kateter.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 83.46,
+   "end": 88.86,
+   "text": "Mengembalikan irama memulihkan dorongan atrium, tetapi tidak memulangkan risiko stroke ke titik nol.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

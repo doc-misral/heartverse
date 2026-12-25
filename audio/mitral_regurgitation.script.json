@@ -1,0 +1,148 @@
+{
+ "lesson": "mitral_regurgitation",
+ "title": "Regurgitasi mitral",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Normalnya kedua daun katup mitral bertemu rapat saat sistol, sehingga darah hanya punya satu jalan keluar, yaitu aorta.",
+     "spoken": "Normalnya kedua daun katup mitral bertemu rapat saat sistol, sehingga darah hanya punya satu jalan keluar, yaitu aorta."
+    },
+    {
+     "text": "Pada regurgitasi mitral daunnya tidak menutup sempurna, karena prolaps, korda yang putus, atau anulus yang melebar.",
+     "spoken": "Pada regurgitasi mitral daunnya tidak menutup sempurna, karena prolaps, korda yang putus, atau anulus yang melebar."
+    },
+    {
+     "text": "Lubang yang tersisa saat katup menutup disebut luas regurgitasi efektif, di sini sekitar 66 mililiter darah lolos setiap denyut.",
+     "spoken": "Lubang yang tersisa saat katup menutup disebut luas regurgitasi efektif, di sini sekitar enam puluh enam mililiter darah lolos setiap denyut."
+    },
+    {
+     "text": "Saat ventrikel berkontraksi, sebagian darah menyemprot balik ke atrium kiri yang bertekanan rendah.",
+     "spoken": "Saat ventrikel berkontraksi, sebagian darah menyemprot balik ke atrium kiri yang bertekanan rendah."
+    },
+    {
+     "text": "Jadi ventrikel kiri punya dua jalan keluar sekaligus: ke aorta dan ke atrium kiri.",
+     "spoken": "Jadi ventrikel kiri punya dua jalan keluar sekaligus: ke aorta dan ke atrium kiri."
+    },
+    {
+     "text": "Darah yang kembali itu ikut masuk lagi pada diastol berikutnya, sehingga atrium dan ventrikel sama-sama melebar.",
+     "spoken": "Darah yang kembali itu ikut masuk lagi pada diastol berikutnya, sehingga atrium dan ventrikel sama-sama melebar."
+    },
+    {
+     "text": "Bila pelebaran tidak lagi cukup, tekanan diteruskan ke vena pulmonalis dan tekanan arteri pulmonalis naik ke 27 milimeter merkuri.",
+     "spoken": "Bila pelebaran tidak lagi cukup, tekanan diteruskan ke vena pulmonalis dan tekanan arteri pulmonalis naik ke dua puluh tujuh milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Lihat garis hijau saat sistol: muncul gelombang v yang tinggi, karena atrium kiri menerima darah dari paru dan dari ventrikel sekaligus.",
+     "spoken": "Lihat garis hijau saat sistol: muncul gelombang ve yang tinggi, karena atrium kiri menerima darah dari paru dan dari ventrikel sekaligus."
+    },
+    {
+     "text": "Begitu tekanan ventrikel melampaui atrium, kebocoran langsung dimulai, bahkan sebelum katup aorta membuka.",
+     "spoken": "Begitu tekanan ventrikel melampaui atrium, kebocoran langsung dimulai, bahkan sebelum katup aorta membuka."
+    },
+    {
+     "text": "Karena ada jalan keluar sejak awal, fase kontraksi isovolumetrik praktis hilang: volume sudah berkurang sebelum ejeksi.",
+     "spoken": "Karena ada jalan keluar sejak awal, fase kontraksi isovolumetrik praktis hilang: volume sudah berkurang sebelum ejeksi."
+    },
+    {
+     "text": "Bunyinya khas: S1 melemah dan terdengar murmur sistolik yang mengisi seluruh sistol, paling keras di apeks dan menjalar ke aksila.",
+     "spoken": "Bunyinya khas: es satu melemah dan terdengar murmur sistolik yang mengisi seluruh sistol, paling keras di apeks dan menjalar ke aksila."
+    },
+    {
+     "text": "Garis jingga turun lebih dalam, tetapi sebagian penurunan itu bukan darah yang maju ke tubuh.",
+     "spoken": "Garis jingga turun lebih dalam, tetapi sebagian penurunan itu bukan darah yang maju ke tubuh."
+    },
+    {
+     "text": "Tekanan aorta justru biasa saja, karena yang berkurang adalah bagian yang maju, bukan tekanannya.",
+     "spoken": "Tekanan aorta justru biasa saja, karena yang berkurang adalah bagian yang maju, bukan tekanannya."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini bergeser ke kanan dan jauh lebih lebar.",
+     "spoken": "Garis putus-putus abu-abu adalah kondisi normal. lup di sini bergeser ke kanan dan jauh lebih lebar."
+    },
+    {
+     "text": "Volume akhir diastol naik dari 121 menjadi 201 mililiter karena beban volume kronis.",
+     "spoken": "Volume akhir diastol naik dari seratus dua puluh satu menjadi dua ratus satu mililiter karena beban volume kronis."
+    },
+    {
+     "text": "Sisi kiri loop tidak lagi tegak: tanpa fase isovolumetrik, volume sudah turun sejak tekanan mulai naik.",
+     "spoken": "Sisi kiri lup tidak lagi tegak: tanpa fase isovolumetrik, volume sudah turun sejak tekanan mulai naik."
+    },
+    {
+     "text": "Volume sekuncup total 127 mililiter terlihat besar, tetapi 66 mililiter di antaranya hanya berputar ke atrium kiri.",
+     "spoken": "Volume sekuncup total seratus dua puluh tujuh mililiter terlihat besar, tetapi enam puluh enam mililiter di antaranya hanya berputar ke atrium kiri."
+    },
+    {
+     "text": "Fraksi ejeksi 63 persen tampak bagus karena ventrikel memompa ke ruang bertekanan rendah. Pada regurgitasi mitral berat, fraksi ejeksi enam puluh persen ke bawah sudah berarti ventrikel mulai gagal.",
+     "spoken": "Fraksi ejeksi enam puluh tiga persen tampak bagus karena ventrikel memompa ke ruang bertekanan rendah. Pada regurgitasi mitral berat, fraksi ejeksi enam puluh persen ke bawah sudah berarti ventrikel mulai gagal."
+    },
+    {
+     "text": "Setelah katup diperbaiki, loop menyempit, fraksi ejeksi turun ke 42 persen, tetapi aliran yang benar-benar maju naik menjadi 5,6 liter per menit.",
+     "spoken": "Setelah katup diperbaiki, lup menyempit, fraksi ejeksi turun ke empat puluh dua persen, tetapi aliran yang benar-benar maju naik menjadi lima koma enam liter per menit."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Yang sampai ke tubuh Bima hanya 5,2 liter per menit, meski monitor menuliskan curah jantung 10,7 liter per menit.",
+     "spoken": "Yang sampai ke tubuh Bima hanya lima koma dua liter per menit, meski monitor menuliskan curah jantung sepuluh koma tujuh liter per menit."
+    },
+    {
+     "text": "Karena itu keluhannya adalah cepat lelah dan sesak saat beraktivitas, bukan nyeri dada.",
+     "spoken": "Karena itu keluhannya adalah cepat lelah dan sesak saat beraktivitas, bukan nyeri dada."
+    },
+    {
+     "text": "Atrium kiri yang melebar memudahkan fibrilasi atrium, dan irama yang tidak teratur membuat keluhannya mendadak memberat.",
+     "spoken": "Atrium kiri yang melebar memudahkan fibrilasi atrium, dan irama yang tidak teratur membuat keluhannya mendadak memberat."
+    },
+    {
+     "text": "Setelah kebocoran ditutup, darah yang maju bertambah dan napasnya lebih lega saat naik tangga.",
+     "spoken": "Setelah kebocoran ditutup, darah yang maju bertambah dan napasnya lebih lega saat naik tangga."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Obat seperti diuretik hanya meredakan kongesti; kebocorannya tetap ada.",
+     "spoken": "Obat seperti diuretik hanya meredakan kongesti; kebocorannya tetap ada."
+    },
+    {
+     "text": "Menurut pedoman katup 2025, intervensi dianjurkan bila sudah bergejala, atau bila fraksi ejeksi turun sampai enam puluh persen atau ventrikel kiri makin melebar.",
+     "spoken": "Menurut pedoman katup dua ribu dua puluh lima, intervensi dianjurkan bila sudah bergejala, atau bila fraksi ejeksi turun sampai enam puluh persen atau ventrikel kiri makin melebar."
+    },
+    {
+     "text": "Perbaikan katup asli adalah pilihan pertama bila hasilnya diperkirakan awet, karena katupnya sendiri dipertahankan.",
+     "spoken": "Perbaikan katup asli adalah pilihan pertama bila hasilnya diperkirakan awet, karena katupnya sendiri dipertahankan."
+    },
+    {
+     "text": "Pada risiko bedah tinggi dengan anatomi yang sesuai, klip tepi daun lewat kateter atau TEER menjadi pilihan.",
+     "spoken": "Pada risiko bedah tinggi dengan anatomi yang sesuai, klip tepi daun lewat kateter atau ti i i ar menjadi pilihan."
+    },
+    {
+     "text": "Penggantian katup disediakan untuk katup yang tidak bisa diperbaiki lagi.",
+     "spoken": "Penggantian katup disediakan untuk katup yang tidak bisa diperbaiki lagi."
+    }
+   ]
+  }
+ ]
+}

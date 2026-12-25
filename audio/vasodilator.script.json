@@ -1,0 +1,92 @@
+{
+ "lesson": "vasodilator",
+ "title": "Antihipertensi vasodilator",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Aliran balik ditentukan oleh luas kebocoran dan oleh beda tekanan antara aorta dan ventrikel sepanjang diastol.",
+     "spoken": "Aliran balik ditentukan oleh luas kebocoran dan oleh beda tekanan antara aorta dan ventrikel sepanjang diastol."
+    },
+    {
+     "text": "Vasodilator menurunkan resistansi pembuluh, sehingga tekanan sistolik turun dari 132 menjadi 125 milimeter merkuri.",
+     "spoken": "Vasodilator menurunkan resistansi pembuluh, sehingga tekanan sistolik turun dari seratus tiga puluh dua menjadi seratus dua puluh lima milimeter merkuri."
+    },
+    {
+     "text": "Volume regurgitasi hanya turun sedikit, dari 73 menjadi 68 mililiter tiap denyut.",
+     "spoken": "Volume regurgitasi hanya turun sedikit, dari tujuh puluh tiga menjadi enam puluh delapan mililiter tiap denyut."
+    },
+    {
+     "text": "Lubang kebocorannya sendiri tidak berubah sama sekali. Yang berubah hanya tekanan yang mendorong darah melewatinya.",
+     "spoken": "Lubang kebocorannya sendiri tidak berubah sama sekali. Yang berubah hanya tekanan yang mendorong darah melewatinya."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum terapi, tekanan nadi melebar sampai 88 milimeter merkuri.",
+     "spoken": "Sebelum terapi, tekanan nadi melebar sampai delapan puluh delapan milimeter merkuri."
+    },
+    {
+     "text": "Setelah vasodilator, garis merah turun, tetapi penurunan diastoliknya tetap curam.",
+     "spoken": "Setelah vasodilator, garis merah turun, tetapi penurunan diastoliknya tetap curam."
+    },
+    {
+     "text": "Tekanan akhir diastol ventrikel kiri turun tipis, dari 15 menjadi 14 milimeter merkuri.",
+     "spoken": "Tekanan akhir diastol ventrikel kiri turun tipis, dari lima belas menjadi empat belas milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop yang lebar ini hampir tidak berubah bentuknya setelah obat diberikan.",
+     "spoken": "Lup yang lebar ini hampir tidak berubah bentuknya setelah obat diberikan."
+    },
+    {
+     "text": "Aliran maju naik sedikit, dari 5,6 menjadi 5,8 liter per menit.",
+     "spoken": "Aliran maju naik sedikit, dari lima koma enam menjadi lima koma delapan liter per menit."
+    },
+    {
+     "text": "Inilah pelajarannya: obat tidak menghentikan beban volume, sehingga ventrikel tetap melebar bila ditunggu terlalu lama.",
+     "spoken": "Inilah pelajarannya: obat tidak menghentikan beban volume, sehingga ventrikel tetap melebar bila ditunggu terlalu lama."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima merasa sedikit lebih ringan, terutama bila tekanan darahnya memang tinggi.",
+     "spoken": "Bima merasa sedikit lebih ringan, terutama bila tekanan darahnya memang tinggi."
+    },
+    {
+     "text": "Karena itu vasodilator dipakai bila ada hipertensi, atau sebagai penunjang sambil menunggu tindakan, bukan sebagai terapi pengganti.",
+     "spoken": "Karena itu vasodilator dipakai bila ada hipertensi, atau sebagai penunjang sambil menunggu tindakan, bukan sebagai terapi pengganti."
+    },
+    {
+     "text": "Yang menentukan waktu operasi tetap gejala dan ukuran serta fungsi ventrikel pada ekokardiografi berkala.",
+     "spoken": "Yang menentukan waktu operasi tetap gejala dan ukuran serta fungsi ventrikel pada ekokardiografi berkala."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Obat menurunkan tekanan yang mendorong darah kembali. Hanya tindakan katup yang menutup pintunya.",
+     "spoken": "Obat menurunkan tekanan yang mendorong darah kembali. Hanya tindakan katup yang menutup pintunya."
+    }
+   ]
+  }
+ ]
+}

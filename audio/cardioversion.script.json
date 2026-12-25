@@ -1,0 +1,96 @@
+{
+ "lesson": "cardioversion",
+ "title": "Kendali irama",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Jalannya tindakan",
+   "cues": [
+    {
+     "text": "Sebelum irama dikembalikan, keberadaan gumpalan di atrium kiri harus disingkirkan, atau antikoagulan sudah berjalan cukup lama.",
+     "spoken": "Sebelum irama dikembalikan, keberadaan gumpalan di atrium kiri harus disingkirkan, atau antikoagulan sudah berjalan cukup lama."
+    },
+    {
+     "text": "Dua bantalan dipasang di dinding dada, dan kejut listriknya diselaraskan dengan gelombang R.",
+     "spoken": "Dua bantalan dipasang di dinding dada, dan kejut listriknya diselaraskan dengan gelombang R."
+    },
+    {
+     "text": "Kejut diberikan. Seluruh otot atrium dilistriki serentak, sehingga gelombang fibrilasi berhenti bersamaan.",
+     "spoken": "Kejut diberikan. Seluruh otot atrium dilistriki serentak, sehingga gelombang fibrilasi berhenti bersamaan."
+    },
+    {
+     "text": "Nodus sinus kembali memimpin. Perhatikan getaran di dinding atrium yang mereda.",
+     "spoken": "Nodus sinus kembali memimpin. Perhatikan getaran di dinding atrium yang mereda."
+    },
+    {
+     "text": "Dorongan atrium kembali, sehingga pengisian naik dari 83 menjadi 127 mililiter.",
+     "spoken": "Dorongan atrium kembali, sehingga pengisian naik dari delapan puluh tiga menjadi seratus dua puluh tujuh mililiter."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Gelombang a muncul kembali pada tekanan atrium: inilah tanda atrium sudah bekerja lagi.",
+     "spoken": "Gelombang a muncul kembali pada tekanan atrium: inilah tanda atrium sudah bekerja lagi."
+    },
+    {
+     "text": "Laju menjadi 74 kali per menit dengan tekanan akhir diastolik 10 milimeter merkuri.",
+     "spoken": "Laju menjadi tujuh puluh empat kali per menit dengan tekanan akhir diastolik sepuluh milimeter merkuri."
+    },
+    {
+     "text": "Gelombang P kembali terlihat dan jarak antardenyut menjadi teratur.",
+     "spoken": "Gelombang pe kembali terlihat dan jarak antardenyut menjadi teratur."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Titik akhir diastol bergeser ke kanan menjadi 127 mililiter.",
+     "spoken": "Titik akhir diastol bergeser ke kanan menjadi seratus dua puluh tujuh mililiter."
+    },
+    {
+     "text": "Volume sekuncup naik dari 37 menjadi 76 mililiter, dan loopnya kembali lebar.",
+     "spoken": "Volume sekuncup naik dari tiga puluh tujuh menjadi tujuh puluh enam mililiter, dan loopnya kembali lebar."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima merasa debarnya hilang dan tenaganya kembali.",
+     "spoken": "Bima merasa debarnya hilang dan tenaganya kembali."
+    },
+    {
+     "text": "Yang perlu diingat: listriknya pulih lebih dulu, mekanik atriumnya menyusul beberapa hari kemudian, dan pada masa itu gumpalan masih bisa terbentuk.",
+     "spoken": "Yang perlu diingat: listriknya pulih lebih dulu, mekanik atriumnya menyusul beberapa hari kemudian, dan pada masa itu gumpalan masih bisa terbentuk."
+    },
+    {
+     "text": "Karena itu antikoagulan diteruskan sesudah tindakan, berapa pun hasil iramanya.",
+     "spoken": "Karena itu antikoagulan diteruskan sesudah tindakan, berapa pun hasil iramanya."
+    },
+    {
+     "text": "Fibrilasi atrium juga sering kembali, sehingga sebagian pasien memerlukan obat antiaritmia atau ablasi kateter.",
+     "spoken": "Fibrilasi atrium juga sering kembali, sehingga sebagian pasien memerlukan obat antiaritmia atau ablasi kateter."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Mengembalikan irama memulihkan dorongan atrium, tetapi tidak memulangkan risiko stroke ke titik nol.",
+     "spoken": "Mengembalikan irama memulihkan dorongan atrium, tetapi tidak memulangkan risiko stroke ke titik nol."
+    }
+   ]
+  }
+ ]
+}

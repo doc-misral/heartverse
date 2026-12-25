@@ -1,0 +1,130 @@
+{
+ "lesson": "vasopressor_hypovolemic_shock",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "vasopressor_hypovolemic_shock.mp3",
+   "duration": 23.16
+  },
+  {
+   "chapter": "wiggers",
+   "file": "vasopressor_hypovolemic_shock.mp3",
+   "duration": 13.34
+  },
+  {
+   "chapter": "pv",
+   "file": "vasopressor_hypovolemic_shock.mp3",
+   "duration": 10.64
+  },
+  {
+   "chapter": "bima",
+   "file": "vasopressor_hypovolemic_shock.mp3",
+   "duration": 18.44
+  },
+  {
+   "chapter": "end",
+   "file": "vasopressor_hypovolemic_shock.mp3",
+   "duration": 5.84
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 3.32,
+   "text": "Masalahnya di sini isi, bukan tenaga maupun lebar pembuluh.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 3.74,
+   "end": 10.85,
+   "text": "Vasopresor menyempitkan pembuluh, sehingga tekanan arteri rerata naik dari 64 menjadi 76 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 11.27,
+   "end": 18.71,
+   "text": "Tetapi pengisian ventrikel tetap 56 mililiter, dan indeks jantung justru turun dari 1,7 menjadi 1,5.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 19.13,
+   "end": 22.26,
+   "text": "Yang hilang tidak kembali hanya karena pembuluhnya dipersempit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 23.34,
+   "end": 30.37,
+   "text": "Tekanan darah menjadi 88 per 69 milimeter merkuri, dan angka itu mudah menenangkan secara keliru.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 30.79,
+   "end": 35.6,
+   "text": "Tekanan pengisian tetap rendah, 2 milimeter merkuri, karena isinya memang belum diganti.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 36.68,
+   "end": 41.75,
+   "text": "Loop menjadi sedikit lebih tinggi tetapi lebih sempit: volume sekuncup 21 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 42.17,
+   "end": 46.24,
+   "text": "Titik akhir diastol tidak bergeser ke kanan, dan di situlah letak masalahnya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 47.32,
+   "end": 52.25,
+   "text": "Angka tekanan darah Bima membaik, tetapi akralnya tetap dingin dan air kemihnya tetap sedikit.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 52.67,
+   "end": 58.93,
+   "text": "Vasopresor hanya dipakai sebentar pada tekanan yang terlalu rendah untuk ditunggu, sambil cairan dan darah disiapkan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 59.35,
+   "end": 64.68,
+   "text": "Pada perdarahan, ia tidak pernah menggantikan penghentian sumber perdarahan dan penggantian volume.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 65.76,
+   "end": 70.52,
+   "text": "Tekanan bukan aliran. Pada syok hipovolemik, yang menolong adalah mengembalikan isinya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

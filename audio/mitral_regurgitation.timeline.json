@@ -1,0 +1,258 @@
+{
+ "lesson": "mitral_regurgitation",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "mitral_regurgitation.mp3",
+   "duration": 47.97
+  },
+  {
+   "chapter": "wiggers",
+   "file": "mitral_regurgitation.mp3",
+   "duration": 41.28
+  },
+  {
+   "chapter": "pv",
+   "file": "mitral_regurgitation.mp3",
+   "duration": 50.04
+  },
+  {
+   "chapter": "bima",
+   "file": "mitral_regurgitation.mp3",
+   "duration": 25.72
+  },
+  {
+   "chapter": "end",
+   "file": "mitral_regurgitation.mp3",
+   "duration": 32.72
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.72,
+   "text": "Normalnya kedua daun katup mitral bertemu rapat saat sistol, sehingga darah hanya punya satu jalan keluar, yaitu aorta.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 7.14,
+   "end": 13.33,
+   "text": "Pada regurgitasi mitral daunnya tidak menutup sempurna, karena prolaps, korda yang putus, atau anulus yang melebar.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.75,
+   "end": 21.08,
+   "text": "Lubang yang tersisa saat katup menutup disebut luas regurgitasi efektif, di sini sekitar 66 mililiter darah lolos setiap denyut.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 21.5,
+   "end": 26.81,
+   "text": "Saat ventrikel berkontraksi, sebagian darah menyemprot balik ke atrium kiri yang bertekanan rendah.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 27.23,
+   "end": 32.42,
+   "text": "Jadi ventrikel kiri punya dua jalan keluar sekaligus: ke aorta dan ke atrium kiri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 32.84,
+   "end": 39.01,
+   "text": "Darah yang kembali itu ikut masuk lagi pada diastol berikutnya, sehingga atrium dan ventrikel sama-sama melebar.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 39.43,
+   "end": 47.07,
+   "text": "Bila pelebaran tidak lagi cukup, tekanan diteruskan ke vena pulmonalis dan tekanan arteri pulmonalis naik ke 27 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 48.15,
+   "end": 55.92,
+   "text": "Lihat garis hijau saat sistol: muncul gelombang v yang tinggi, karena atrium kiri menerima darah dari paru dan dari ventrikel sekaligus.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 56.34,
+   "end": 61.95,
+   "text": "Begitu tekanan ventrikel melampaui atrium, kebocoran langsung dimulai, bahkan sebelum katup aorta membuka.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 62.37,
+   "end": 69.28,
+   "text": "Karena ada jalan keluar sejak awal, fase kontraksi isovolumetrik praktis hilang: volume sudah berkurang sebelum ejeksi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 69.7,
+   "end": 77.48,
+   "text": "Bunyinya khas: S1 melemah dan terdengar murmur sistolik yang mengisi seluruh sistol, paling keras di apeks dan menjalar ke aksila.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 77.9,
+   "end": 82.73,
+   "text": "Garis jingga turun lebih dalam, tetapi sebagian penurunan itu bukan darah yang maju ke tubuh.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 83.15,
+   "end": 88.35,
+   "text": "Tekanan aorta justru biasa saja, karena yang berkurang adalah bagian yang maju, bukan tekanannya.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 5
+  },
+  {
+   "start": 89.43,
+   "end": 94.82,
+   "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini bergeser ke kanan dan jauh lebih lebar.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 95.24,
+   "end": 101.43,
+   "text": "Volume akhir diastol naik dari 121 menjadi 201 mililiter karena beban volume kronis.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 101.85,
+   "end": 107.65,
+   "text": "Sisi kiri loop tidak lagi tegak: tanpa fase isovolumetrik, volume sudah turun sejak tekanan mulai naik.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 108.07,
+   "end": 116.62,
+   "text": "Volume sekuncup total 127 mililiter terlihat besar, tetapi 66 mililiter di antaranya hanya berputar ke atrium kiri.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 117.04,
+   "end": 128.85,
+   "text": "Fraksi ejeksi 63 persen tampak bagus karena ventrikel memompa ke ruang bertekanan rendah. Pada regurgitasi mitral berat, fraksi ejeksi enam puluh persen ke bawah sudah berarti ventrikel mulai gagal.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 4
+  },
+  {
+   "start": 129.27,
+   "end": 138.39,
+   "text": "Setelah katup diperbaiki, loop menyempit, fraksi ejeksi turun ke 42 persen, tetapi aliran yang benar-benar maju naik menjadi 5,6 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 5
+  },
+  {
+   "start": 139.47,
+   "end": 146.68,
+   "text": "Yang sampai ke tubuh Bima hanya 5,2 liter per menit, meski monitor menuliskan curah jantung 10,7 liter per menit.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 147.1,
+   "end": 151.87,
+   "text": "Karena itu keluhannya adalah cepat lelah dan sesak saat beraktivitas, bukan nyeri dada.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 152.29,
+   "end": 158.92,
+   "text": "Atrium kiri yang melebar memudahkan fibrilasi atrium, dan irama yang tidak teratur membuat keluhannya mendadak memberat.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 159.34,
+   "end": 164.11,
+   "text": "Setelah kebocoran ditutup, darah yang maju bertambah dan napasnya lebih lega saat naik tangga.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 165.19,
+   "end": 168.93,
+   "text": "Obat seperti diuretik hanya meredakan kongesti; kebocorannya tetap ada.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 169.35,
+   "end": 179.35,
+   "text": "Menurut pedoman katup 2025, intervensi dianjurkan bila sudah bergejala, atau bila fraksi ejeksi turun sampai enam puluh persen atau ventrikel kiri makin melebar.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 179.77,
+   "end": 186.17,
+   "text": "Perbaikan katup asli adalah pilihan pertama bila hasilnya diperkirakan awet, karena katupnya sendiri dipertahankan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 186.59,
+   "end": 192.53,
+   "text": "Pada risiko bedah tinggi dengan anatomi yang sesuai, klip tepi daun lewat kateter atau TEER menjadi pilihan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 192.95,
+   "end": 196.83,
+   "text": "Penggantian katup disediakan untuk katup yang tidak bisa diperbaiki lagi.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

@@ -1,0 +1,138 @@
+{
+ "lesson": "gdmt_hfpef",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "gdmt_hfpef.mp3",
+   "duration": 24.58
+  },
+  {
+   "chapter": "wiggers",
+   "file": "gdmt_hfpef.mp3",
+   "duration": 11.92
+  },
+  {
+   "chapter": "pv",
+   "file": "gdmt_hfpef.mp3",
+   "duration": 15.32
+  },
+  {
+   "chapter": "bima",
+   "file": "gdmt_hfpef.mp3",
+   "duration": 18.21
+  },
+  {
+   "chapter": "end",
+   "file": "gdmt_hfpef.mp3",
+   "duration": 6.91
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.06,
+   "text": "Selama bertahun-tahun hampir tidak ada obat yang terbukti pada fraksi ejeksi terjaga. Sekarang ada dua.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.48,
+   "end": 13.21,
+   "text": "SGLT2 inhibitor mengeluarkan glukosa dan natrium lewat ginjal, mengurangi volume plasma, dan menurunkan beban jantung.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.63,
+   "end": 18.32,
+   "text": "Antagonis mineralokortikoid menahan retensi garam dan proses fibrosis pada otot jantung.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 18.74,
+   "end": 23.68,
+   "text": "Tekanan akhir diastolik turun dari 33 menjadi 28 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 24.76,
+   "end": 29.09,
+   "text": "Sebelum terapi, tekanan atrium kiri rerata 32 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 29.51,
+   "end": 35.6,
+   "text": "Sesudahnya 28, dan tekanan paru rerata turun dari 46 menjadi 39.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 36.68,
+   "end": 39.46,
+   "text": "Fraksi ejeksi sebelum terapi 51 persen.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 39.88,
+   "end": 44.85,
+   "text": "Sesudah terapi 54 persen: hampir sama, dan memang bukan itu sasarannya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 45.27,
+   "end": 50.92,
+   "text": "Yang bergeser adalah tempat loop berada pada garis pengisian, jadi tekanan turun untuk kerja yang sama.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 52.0,
+   "end": 55.63,
+   "text": "Keluhan Bima berkurang dan risiko dirawat karena gagal jantung menurun.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 56.05,
+   "end": 62.3,
+   "text": "Yang juga penting: mengendalikan tekanan darah, berat badan, diabetes, dan denyut bila ada fibrilasi atrium.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 62.72,
+   "end": 69.13,
+   "text": "Pada pasien dengan obesitas, pedoman gagal jantung 2026 mempertimbangkan semaglutid atau tirzepatid.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 70.21,
+   "end": 76.04,
+   "text": "Pada ruang yang kaku, keberhasilan diukur dari tekanan pengisian dan keluhan, bukan dari angka fraksi ejeksi.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

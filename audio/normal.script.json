@@ -1,0 +1,196 @@
+{
+ "lesson": "normal",
+ "title": "Jantung normal",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Darah yang sudah memberi oksigen ke tubuh kembali ke atrium kanan lewat vena kava.",
+     "spoken": "Darah yang sudah memberi oksigen ke tubuh kembali ke atrium kanan lewat vena kava."
+    },
+    {
+     "text": "Warna biru dan merah di sini hanya penanda belajar; darah sebenarnya merah gelap.",
+     "spoken": "Warna biru dan merah di sini hanya penanda belajar; darah sebenarnya merah gelap."
+    },
+    {
+     "text": "Tekanan atrium kanan melebihi ventrikel kanan, katup trikuspid terbuka, darah mengalir masuk.",
+     "spoken": "Tekanan atrium kanan melebihi ventrikel kanan, katup trikuspid terbuka, darah mengalir masuk."
+    },
+    {
+     "text": "Ventrikel kanan berkontraksi, tekanannya naik, katup trikuspid menutup.",
+     "spoken": "Ventrikel kanan berkontraksi, tekanannya naik, katup trikuspid menutup."
+    },
+    {
+     "text": "Katup pulmonal terbuka, darah menuju paru untuk mengambil oksigen.",
+     "spoken": "Katup pulmonal terbuka, darah menuju paru untuk mengambil oksigen."
+    },
+    {
+     "text": "Darah kaya oksigen kembali lewat vena pulmonalis ke atrium kiri.",
+     "spoken": "Darah kaya oksigen kembali lewat vena pulmonalis ke atrium kiri."
+    },
+    {
+     "text": "Katup mitral terbuka dan darah mengalir deras: fase pengisian cepat.",
+     "spoken": "Katup mitral terbuka dan darah mengalir deras: fase pengisian cepat."
+    },
+    {
+     "text": "Aliran melambat saat tekanan kedua ruang hampir sama: diastasis.",
+     "spoken": "Aliran melambat saat tekanan kedua ruang hampir sama: diastasis."
+    },
+    {
+     "text": "Atrium kiri berkontraksi, menyempurnakan pengisian.",
+     "spoken": "Atrium kiri berkontraksi, menyempurnakan pengisian."
+    },
+    {
+     "text": "Katup mitral menutup. Keempat katup tertutup, tekanan naik tajam, volume tetap: kontraksi isovolumetrik.",
+     "spoken": "Katup mitral menutup. Keempat katup tertutup, tekanan naik tajam, volume tetap: kontraksi isovolumetrik."
+    },
+    {
+     "text": "Tekanan ventrikel melewati aorta, katup aorta terbuka, darah terpompa ke tubuh.",
+     "spoken": "Tekanan ventrikel melewati aorta, katup aorta terbuka, darah terpompa ke tubuh."
+    },
+    {
+     "text": "Dorongan mereda, aliran ke aorta melambat: ejeksi lambat.",
+     "spoken": "Dorongan mereda, aliran ke aorta melambat: ejeksi lambat."
+    },
+    {
+     "text": "Ventrikel berelaksasi, katup aorta menutup, tekanan turun tanpa perubahan volume: relaksasi isovolumetrik.",
+     "spoken": "Ventrikel berelaksasi, katup aorta menutup, tekanan turun tanpa perubahan volume: relaksasi isovolumetrik."
+    },
+    {
+     "text": "Tekanan turun di bawah atrium kiri, katup mitral terbuka, siklus berulang.",
+     "spoken": "Tekanan turun di bawah atrium kiri, katup mitral terbuka, siklus berulang."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Diagram Wiggers menampilkan siklus tadi terhadap waktu. Hijau tekanan atrium kiri, biru ventrikel kiri, merah aorta, jingga volume ventrikel.",
+     "spoken": "Diagram Wigers menampilkan siklus tadi terhadap waktu. Hijau tekanan atrium kiri, biru ventrikel kiri, merah aorta, jingga volume ventrikel."
+    },
+    {
+     "text": "Gelombang P menandai depolarisasi atrium, lalu atrium berkontraksi.",
+     "spoken": "Gelombang pe menandai depolarisasi atrium, lalu atrium berkontraksi."
+    },
+    {
+     "text": "Tekanan atrium kiri naik sedikit: gelombang a.",
+     "spoken": "Tekanan atrium kiri naik sedikit: gelombang a."
+    },
+    {
+     "text": "Setelah QRS, garis biru melewati garis hijau. Katup mitral menutup dan ikut membentuk bunyi jantung pertama, S1.",
+     "spoken": "Setelah ki er es, garis biru melewati garis hijau. Katup mitral menutup dan ikut membentuk bunyi jantung pertama, es satu."
+    },
+    {
+     "text": "Garis biru melonjak, garis jingga mendatar: volume belum berubah.",
+     "spoken": "Garis biru melonjak, garis jingga mendatar: volume belum berubah."
+    },
+    {
+     "text": "Garis biru melewati garis merah, katup aorta terbuka, tekanan aorta naik sampai sekitar 120 milimeter merkuri.",
+     "spoken": "Garis biru melewati garis merah, katup aorta terbuka, tekanan aorta naik sampai sekitar seratus dua puluh milimeter merkuri."
+    },
+    {
+     "text": "Garis jingga turun karena darah meninggalkan ventrikel.",
+     "spoken": "Garis jingga turun karena darah meninggalkan ventrikel."
+    },
+    {
+     "text": "Katup aorta menutup dan meninggalkan lekukan kecil: dicrotic notch, bersama bunyi jantung kedua, S2.",
+     "spoken": "Katup aorta menutup dan meninggalkan lekukan kecil: daikrotik noc, bersama bunyi jantung kedua, es dua."
+    },
+    {
+     "text": "Atrium kiri terus terisi dari paru, membentuk gelombang v.",
+     "spoken": "Atrium kiri terus terisi dari paru, membentuk gelombang ve."
+    },
+    {
+     "text": "Katup mitral terbuka, tekanan atrium turun, garis jingga naik cepat.",
+     "spoken": "Katup mitral terbuka, tekanan atrium turun, garis jingga naik cepat."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "PV loop menghubungkan volume ventrikel kiri di sumbu datar dengan tekanannya di sumbu tegak.",
+     "spoken": "PV lup menghubungkan volume ventrikel kiri di sumbu datar dengan tekanannya di sumbu tegak."
+    },
+    {
+     "text": "Titik A: katup mitral terbuka.",
+     "spoken": "Titik A: katup mitral terbuka."
+    },
+    {
+     "text": "A ke B, ventrikel terisi; volume bertambah, tekanan naik sedikit.",
+     "spoken": "A ke be, ventrikel terisi; volume bertambah, tekanan naik sedikit."
+    },
+    {
+     "text": "Titik B: pengisian selesai. Volume akhir diastol sekitar 121 mililiter.",
+     "spoken": "Titik B: pengisian selesai. Volume akhir diastol sekitar seratus dua puluh satu mililiter."
+    },
+    {
+     "text": "B ke C naik lurus: tekanan naik tanpa perubahan volume.",
+     "spoken": "B ke C naik lurus: tekanan naik tanpa perubahan volume."
+    },
+    {
+     "text": "Titik C: katup aorta terbuka, darah keluar, titik bergerak ke kiri.",
+     "spoken": "Titik C: katup aorta terbuka, darah keluar, titik bergerak ke kiri."
+    },
+    {
+     "text": "Titik D: katup aorta menutup. Sisa volume sekitar 49 mililiter.",
+     "spoken": "Titik D: katup aorta menutup. Sisa volume sekitar empat puluh sembilan mililiter."
+    },
+    {
+     "text": "D kembali ke A: tekanan turun lurus.",
+     "spoken": "D kembali ke A: tekanan turun lurus."
+    },
+    {
+     "text": "Lebar loop adalah volume sekuncup, sekitar 72 mililiter, atau 59 persen isi ventrikel: fraksi ejeksi.",
+     "spoken": "Lebar lup adalah volume sekuncup, sekitar tujuh puluh dua mililiter, atau lima puluh sembilan persen isi ventrikel: fraksi ejeksi."
+    },
+    {
+     "text": "Luas di dalam loop adalah kerja sekuncup.",
+     "spoken": "Luas di dalam lup adalah kerja sekuncup."
+    },
+    {
+     "text": "Garis miring kiri atas menunjukkan kontraktilitas; kurva di bawah menunjukkan kelenturan ventrikel.",
+     "spoken": "Garis miring kiri atas menunjukkan kontraktilitas; kurva di bawah menunjukkan kelenturan ventrikel."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Volume sekuncup 72 mililiter dikali 75 denyut memberi curah jantung sekitar 5,4 liter per menit, cukup untuk istirahat.",
+     "spoken": "Volume sekuncup tujuh puluh dua mililiter dikali tujuh puluh lima denyut memberi curah jantung sekitar lima koma empat liter per menit, cukup untuk istirahat."
+    },
+    {
+     "text": "Tekanan atrium kirinya rendah, sekitar 7 milimeter merkuri, jadi cairan tidak menumpuk di paru.",
+     "spoken": "Tekanan atrium kirinya rendah, sekitar tujuh milimeter merkuri, jadi cairan tidak menumpuk di paru."
+    },
+    {
+     "text": "Saat naik tangga, denyut dan kontraktilitas naik, dan ia tidak sesak.",
+     "spoken": "Saat naik tangga, denyut dan kontraktilitas naik, dan ia tidak sesak."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Ingat urutannya: beda tekanan membuka dan menutup katup, katup mengarahkan aliran, aliran mengubah volume.",
+     "spoken": "Ingat urutannya: beda tekanan membuka dan menutup katup, katup mengarahkan aliran, aliran mengubah volume."
+    },
+    {
+     "text": "Ketika semuanya selaras, Bima bernapas dengan nyaman.",
+     "spoken": "Ketika semuanya selaras, Bima bernapas dengan nyaman."
+    }
+   ]
+  }
+ ]
+}

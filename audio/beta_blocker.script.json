@@ -1,0 +1,92 @@
+{
+ "lesson": "beta_blocker",
+ "title": "Beta-blocker",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Katup Bima sempit, jadi darah butuh waktu lebih lama masuk ke ventrikel kiri. Bila denyut cepat, waktu itu terpotong.",
+     "spoken": "Katup Bima sempit, jadi darah butuh waktu lebih lama masuk ke ventrikel kiri. Bila denyut cepat, waktu itu terpotong."
+    },
+    {
+     "text": "Beta-blocker menghambat reseptor beta satu, denyut melambat dari 86 menjadi 64 kali per menit.",
+     "spoken": "Beta bloker menghambat reseptor beta satu, denyut melambat dari delapan puluh enam menjadi enam puluh empat kali per menit."
+    },
+    {
+     "text": "Bentuk katupnya tetap sama: masih tebal, masih sempit.",
+     "spoken": "Bentuk katupnya tetap sama: masih tebal, masih sempit."
+    },
+    {
+     "text": "Yang berubah adalah waktunya. Diastol lebih panjang, darah sempat mengalir lebih banyak.",
+     "spoken": "Yang berubah adalah waktunya. Diastol lebih panjang, darah sempat mengalir lebih banyak."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Lihat dulu jarak garis hijau dan biru sebelum terapi.",
+     "spoken": "Lihat dulu jarak garis hijau dan biru sebelum terapi."
+    },
+    {
+     "text": "Waktu pengisian memanjang dari 330 menjadi 490 milidetik, sehingga gradien turun dari 14 menjadi 10 milimeter merkuri.",
+     "spoken": "Waktu pengisian memanjang dari tiga ratus tiga puluh menjadi empat ratus sembilan puluh milidetik, sehingga gradien turun dari empat belas menjadi sepuluh milimeter merkuri."
+    },
+    {
+     "text": "Tekanan atrium kiri ikut turun dari 18 menjadi 15 milimeter merkuri.",
+     "spoken": "Tekanan atrium kiri ikut turun dari delapan belas menjadi lima belas milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Titik B bergeser ke kanan karena ventrikel terisi lebih penuh, dan volume sekuncup naik dari 58 menjadi 73 mililiter.",
+     "spoken": "Titik B bergeser ke kanan karena ventrikel terisi lebih penuh, dan volume sekuncup naik dari lima puluh delapan menjadi tujuh puluh tiga mililiter."
+    },
+    {
+     "text": "Garis kontraktilitas sedikit lebih landai: beta-blocker mengurangi kekuatan kontraksi.",
+     "spoken": "Garis kontraktilitas sedikit lebih landai: beta bloker mengurangi kekuatan kontraksi."
+    },
+    {
+     "text": "Karena denyutnya lebih jarang, curah jantung dapat sedikit turun, di sini dari 5 menjadi 4,6 liter per menit.",
+     "spoken": "Karena denyutnya lebih jarang, curah jantung dapat sedikit turun, di sini dari lima menjadi empat koma enam liter per menit."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Sesak Bima berkurang, dan manfaatnya paling terasa saat beraktivitas karena denyutnya tidak melonjak.",
+     "spoken": "Sesak Bima berkurang, dan manfaatnya paling terasa saat beraktivitas karena denyutnya tidak melonjak."
+    },
+    {
+     "text": "Batasnya: obat tidak membuka katup, jadi penyebab utamanya tetap ada.",
+     "spoken": "Batasnya: obat tidak membuka katup, jadi penyebab utamanya tetap ada."
+    },
+    {
+     "text": "Waspadai denyut terlalu lambat, tekanan darah rendah, mudah lelah, dan penyempitan saluran napas pada asma.",
+     "spoken": "Waspadai denyut terlalu lambat, tekanan darah rendah, mudah lelah, dan penyempitan saluran napas pada asma."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Beta-blocker tidak memperlebar pintunya, tetapi memberi waktu lebih lama untuk melewatinya.",
+     "spoken": "Beta bloker tidak memperlebar pintunya, tetapi memberi waktu lebih lama untuk melewatinya."
+    }
+   ]
+  }
+ ]
+}

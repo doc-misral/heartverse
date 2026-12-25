@@ -1,0 +1,88 @@
+{
+ "lesson": "rate_control",
+ "title": "Kendali laju",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Atrium yang berfibrilasi mengirim rangsang jauh lebih cepat daripada yang perlu diteruskan.",
+     "spoken": "Atrium yang berfibrilasi mengirim rangsang jauh lebih cepat daripada yang perlu diteruskan."
+    },
+    {
+     "text": "Nodus atrioventrikular adalah penyaringnya. Obat kendali laju memperlambat hantaran di tempat itu.",
+     "spoken": "Nodus atrioventrikular adalah penyaringnya. Obat kendali laju memperlambat hantaran di tempat itu."
+    },
+    {
+     "text": "Laju turun dari 145 menjadi 90 kali per menit, sehingga ventrikel sempat terisi: dari 83 menjadi 100 mililiter.",
+     "spoken": "Laju turun dari seratus empat puluh lima menjadi sembilan puluh kali per menit, sehingga ventrikel sempat terisi: dari delapan puluh tiga menjadi seratus mililiter."
+    },
+    {
+     "text": "Iramanya tetap fibrilasi atrium. Getaran di dinding atrium tidak hilang oleh obat ini.",
+     "spoken": "Iramanya tetap fibrilasi atrium. Getaran di dinding atrium tidak hilang oleh obat ini."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Waktu pengisian memanjang dari 110 menjadi 230 milidetik.",
+     "spoken": "Waktu pengisian memanjang dari seratus sepuluh menjadi dua ratus tiga puluh milidetik."
+    },
+    {
+     "text": "Gelombang a tetap tidak ada, karena atriumnya memang tidak berkontraksi.",
+     "spoken": "Gelombang a tetap tidak ada, karena atriumnya memang tidak berkontraksi."
+    },
+    {
+     "text": "Tekanan darah menjadi 111 per 73 milimeter merkuri.",
+     "spoken": "Tekanan darah menjadi seratus sebelas per tujuh puluh tiga milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop melebar kembali: volume sekuncup dari 37 menjadi 55 mililiter.",
+     "spoken": "Lup melebar kembali: volume sekuncup dari tiga puluh tujuh menjadi lima puluh lima mililiter."
+    },
+    {
+     "text": "Titik akhir diastol bergeser ke kanan karena waktunya cukup, bukan karena atriumnya mendorong.",
+     "spoken": "Titik akhir diastol bergeser ke kanan karena waktunya cukup, bukan karena atriumnya mendorong."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Debar Bima mereda dan ia lebih tahan berjalan, meskipun denyutnya tetap tidak teratur.",
+     "spoken": "Debar Bima mereda dan ia lebih tahan berjalan, meskipun denyutnya tetap tidak teratur."
+    },
+    {
+     "text": "Obat yang dipakai biasanya beta-blocker atau penghambat kalsium nondihidropiridin, dan digoksin pada keadaan tertentu.",
+     "spoken": "Obat yang dipakai biasanya beta bloker atau penghambat kalsium nondihidropiridin, dan digoksin pada keadaan tertentu."
+    },
+    {
+     "text": "Kendali laju tidak menggantikan antikoagulan, karena risiko strokenya tidak berubah oleh laju.",
+     "spoken": "Kendali laju tidak menggantikan antikoagulan, karena risiko strokenya tidak berubah oleh laju."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Untuk banyak pasien, kendali laju saja sudah cukup. Keputusan mengembalikan irama dinilai terpisah.",
+     "spoken": "Untuk banyak pasien, kendali laju saja sudah cukup. Keputusan mengembalikan irama dinilai terpisah."
+    }
+   ]
+  }
+ ]
+}

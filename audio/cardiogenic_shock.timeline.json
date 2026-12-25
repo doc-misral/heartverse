@@ -1,0 +1,234 @@
+{
+ "lesson": "cardiogenic_shock",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "cardiogenic_shock.mp3",
+   "duration": 55.27
+  },
+  {
+   "chapter": "wiggers",
+   "file": "cardiogenic_shock.mp3",
+   "duration": 30.49
+  },
+  {
+   "chapter": "pv",
+   "file": "cardiogenic_shock.mp3",
+   "duration": 20.42
+  },
+  {
+   "chapter": "bima",
+   "file": "cardiogenic_shock.mp3",
+   "duration": 29.22
+  },
+  {
+   "chapter": "end",
+   "file": "cardiogenic_shock.mp3",
+   "duration": 40.43
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 9.28,
+   "text": "Ventrikel kiri melebar sampai 208 mililiter, tetapi hanya mengeluarkan 25 mililiter: fraksi ejeksi 12 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 9.7,
+   "end": 19.96,
+   "text": "Indeks jantungnya 1,7 liter per menit per meter persegi, dan tekanan arteri rerata 40 milimeter merkuri. Itulah syok: aliran tidak lagi cukup untuk organ.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 20.38,
+   "end": 28.73,
+   "text": "Sisa darah yang tidak terpompa membuat ventrikel mulai diastol dengan volume yang sudah besar, dan tekanan pengisiannya 18 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 29.15,
+   "end": 33.38,
+   "text": "Tekanan itu diteruskan ke paru, sehingga pasien sesak sekaligus kekurangan aliran.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 33.8,
+   "end": 39.8,
+   "text": "Anulus mitral yang ikut melebar menambah kebocoran fungsional, dan kebocoran itu mengurangi lagi aliran yang maju.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 40.22,
+   "end": 47.64,
+   "text": "Tubuh menjawab dengan menyempitkan pembuluh. Jawaban itu menaikkan beban akhir, sehingga ventrikel yang lemah makin sulit mengosongkan diri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 48.06,
+   "end": 54.37,
+   "text": "Penyebab tersering adalah infark miokard akut, dan di situ membuka pembuluh yang tersumbat adalah tindakan yang menentukan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 55.45,
+   "end": 60.22,
+   "text": "Tekanan sistolik ventrikel kiri hanya mencapai sekitar 46 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 60.64,
+   "end": 66.48,
+   "text": "Tekanan darah 46 per 37, dengan tekanan arteri rerata 40 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 66.9,
+   "end": 72.13,
+   "text": "Ujung diastolnya tinggi, 18 milimeter merkuri, tanda ruang yang penuh sekaligus lemah.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 72.55,
+   "end": 78.31,
+   "text": "Tekanan atrium kiri rerata 18 dan arteri pulmonalis rerata 25 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 78.73,
+   "end": 84.86,
+   "text": "Sering terdengar bunyi ketiga, dan pada infark dengan komplikasi mekanis dapat muncul bising baru yang harus dicari.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 85.94,
+   "end": 88.57,
+   "text": "Loopnya rendah, sempit, dan jauh bergeser ke kanan.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 88.99,
+   "end": 92.63,
+   "text": "Garis kontraktilitas hampir mendatar: itulah inti masalahnya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 93.05,
+   "end": 99.95,
+   "text": "Titik akhir diastol berada di 208 mililiter dengan tekanan tinggi, sehingga menambah cairan hampir tidak menambah aliran.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 100.37,
+   "end": 105.28,
+   "text": "Luas loop, yaitu kerja sekuncup, tinggal sedikit, sedangkan kebutuhan oksigennya tetap besar.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 106.36,
+   "end": 113.79,
+   "text": "Bima lemas, tangannya dingin, dan air kemihnya sedikit. Tanda-tanda itu lebih dulu muncul daripada angka tekanan darah yang jatuh.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 114.21,
+   "end": 121.96,
+   "text": "Stadium SCAI menyusunnya bertingkat: A berisiko, B prasyok, C syok klasik, D memburuk meskipun sudah ditangani, dan E ekstrem.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 122.38,
+   "end": 128.51,
+   "text": "Yang dinilai berulang adalah perfusi: kesadaran, akral, air kemih, dan laktat, bukan hanya tekanan darah sesaat.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 128.93,
+   "end": 134.5,
+   "text": "Keputusan terpenting dibuat cepat: cari dan atasi penyebabnya, sambil menyangga sirkulasi seperlunya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 135.58,
+   "end": 143.89,
+   "text": "Obat hanya menyangga. Inotropik menambah tenaga dengan harga kebutuhan oksigen yang naik, vasopresor menaikkan tekanan dengan harga beban akhir yang naik.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 144.31,
+   "end": 155.42,
+   "text": "Bila penyanggaan obat tidak cukup, sokongan sirkulasi mekanis mengambil alih sebagian kerja ventrikel: indeks jantung dari 1,7 menjadi 2,2 liter per menit per meter persegi.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 155.84,
+   "end": 162.27,
+   "text": "Tekanan akhir diastolik turun dari 18 menjadi 13 milimeter merkuri karena ventrikel ikut dikosongkan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 162.69,
+   "end": 169.76,
+   "text": "Alat ini membawa risikonya sendiri: perdarahan, iskemia tungkai, dan hemolisis, jadi pemasangannya diputuskan bersama tim.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 170.18,
+   "end": 174.93,
+   "text": "Semua penyanggaan itu membeli waktu. Yang mengubah hasil akhir tetap mengatasi penyebabnya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

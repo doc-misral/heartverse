@@ -1,0 +1,146 @@
+{
+ "lesson": "diuretic_mr",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "diuretic_mr.mp3",
+   "duration": 27.9
+  },
+  {
+   "chapter": "wiggers",
+   "file": "diuretic_mr.mp3",
+   "duration": 16.41
+  },
+  {
+   "chapter": "pv",
+   "file": "diuretic_mr.mp3",
+   "duration": 16.7
+  },
+  {
+   "chapter": "bima",
+   "file": "diuretic_mr.mp3",
+   "duration": 14.47
+  },
+  {
+   "chapter": "end",
+   "file": "diuretic_mr.mp3",
+   "duration": 8.72
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.18,
+   "text": "Setiap sistol, sebagian darah kembali ke atrium kiri. Volume itu diteruskan ke pembuluh paru.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 5.6,
+   "end": 11.39,
+   "text": "Diuretik bekerja di ginjal: natrium dan air dikeluarkan, sehingga volume darah yang beredar berkurang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 11.81,
+   "end": 20.22,
+   "text": "Tekanan atrium kiri turun dari 9 menjadi 7 milimeter merkuri, dan tekanan arteri pulmonalis dari 27 menjadi 23.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 20.64,
+   "end": 27.0,
+   "text": "Tetapi daun katupnya tetap tidak menutup rapat: fraksi regurgitasi 52 persen praktis tidak berubah.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 28.08,
+   "end": 33.09,
+   "text": "Gelombang v yang tinggi pada garis hijau berasal dari darah yang disemprotkan balik selama sistol.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 33.51,
+   "end": 37.93,
+   "text": "Setelah volume berkurang, puncak gelombang v ikut turun, walau bentuknya tetap sama.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 38.35,
+   "end": 43.41,
+   "text": "Volume akhir diastol turun dari 201 menjadi 186 mililiter.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 44.49,
+   "end": 47.73,
+   "text": "Sebelum terapi, titik B berada di 201 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 48.15,
+   "end": 53.1,
+   "text": "Setelah diuretik, loop bergeser ke kiri dan titik B menjadi 186 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 53.52,
+   "end": 60.11,
+   "text": "Di sinilah pertukarannya: aliran maju justru turun dari 5,2 menjadi 4,6 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 61.19,
+   "end": 64.22,
+   "text": "Napas Bima lebih lega dan ia bisa berbaring lebih datar.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 64.64,
+   "end": 70.24,
+   "text": "Bila dosisnya berlebihan, pengisian ventrikel berkurang terlalu jauh dan ia menjadi pusing serta lemas.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 70.66,
+   "end": 74.58,
+   "text": "Karena itu berat badan, tekanan darah, fungsi ginjal, dan kalium dipantau.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 75.66,
+   "end": 83.3,
+   "text": "Diuretik meredakan bendungan di belakang katup, tetapi tidak mengubah kebocorannya. Ia menemani terapi, bukan menggantikan tindakan katup.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

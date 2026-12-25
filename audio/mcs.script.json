@@ -1,0 +1,88 @@
+{
+ "lesson": "mcs",
+ "title": "Sokongan sirkulasi mekanis",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Jalannya tindakan",
+   "cues": [
+    {
+     "text": "Bila obat tidak cukup, kerja ventrikel diambil alih sebagian oleh pompa.",
+     "spoken": "Bila obat tidak cukup, kerja ventrikel diambil alih sebagian oleh pompa."
+    },
+    {
+     "text": "Kateter pompa dimasukkan lewat arteri, naik ke aorta, lalu menyeberangi katup aorta.",
+     "spoken": "Kateter pompa dimasukkan lewat arteri, naik ke aorta, lalu menyeberangi katup aorta."
+    },
+    {
+     "text": "Ujung masuknya berada di ventrikel kiri dan ujung keluarnya di aorta, sehingga darah dipindahkan langsung dari ventrikel ke aorta.",
+     "spoken": "Ujung masuknya berada di ventrikel kiri dan ujung keluarnya di aorta, sehingga darah dipindahkan langsung dari ventrikel ke aorta."
+    },
+    {
+     "text": "Ventrikel ikut dikosongkan: volume akhir diastol dari 208 menjadi 181 mililiter dan tekanan akhir diastolik dari 18 menjadi 13 milimeter merkuri.",
+     "spoken": "Ventrikel ikut dikosongkan: volume akhir diastol dari dua ratus delapan menjadi seratus delapan puluh satu mililiter dan tekanan akhir diastolik dari delapan belas menjadi tiga belas milimeter merkuri."
+    },
+    {
+     "text": "Indeks jantung naik dari 1,7 menjadi 2,2 liter per menit per meter persegi, dengan tekanan arteri rerata 61 milimeter merkuri.",
+     "spoken": "Indeks jantung naik dari satu koma tujuh menjadi dua koma dua liter per menit per meter persegi, dengan tekanan arteri rerata enam puluh satu milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan ventrikel kiri menurun karena sebagian isinya dipindahkan terus-menerus.",
+     "spoken": "Tekanan ventrikel kiri menurun karena sebagian isinya dipindahkan terus-menerus."
+    },
+    {
+     "text": "Tekanan atrium kiri turun dari 18 menjadi 12 milimeter merkuri, sehingga kongesti paru mereda.",
+     "spoken": "Tekanan atrium kiri turun dari delapan belas menjadi dua belas milimeter merkuri, sehingga kongesti paru mereda."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop bergeser ke kiri dan mengecil, karena ventrikel tidak lagi harus mengerjakan semuanya sendiri.",
+     "spoken": "Lup bergeser ke kiri dan mengecil, karena ventrikel tidak lagi harus mengerjakan semuanya sendiri."
+    },
+    {
+     "text": "Kerja ventrikel berkurang, dan dengan itu kebutuhan oksigennya ikut turun. Inilah yang disebut pengistirahatan ventrikel.",
+     "spoken": "Kerja ventrikel berkurang, dan dengan itu kebutuhan oksigennya ikut turun. Inilah yang disebut pengistirahatan ventrikel."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Perfusi Bima membaik: akral menghangat, kesadaran jernih, dan air kemih kembali keluar.",
+     "spoken": "Perfusi Bima membaik: akral menghangat, kesadaran jernih, dan air kemih kembali keluar."
+    },
+    {
+     "text": "Risikonya nyata: perdarahan di tempat akses, iskemia tungkai, dan hemolisis, jadi pemantauannya ketat.",
+     "spoken": "Risikonya nyata: perdarahan di tempat akses, iskemia tungkai, dan hemolisis, jadi pemantauannya ketat."
+    },
+    {
+     "text": "Alat ini dipasang sebagai jembatan menuju pemulihan, tindakan definitif, atau keputusan lanjutan, bukan sebagai tujuan akhir.",
+     "spoken": "Alat ini dipasang sebagai jembatan menuju pemulihan, tindakan definitif, atau keputusan lanjutan, bukan sebagai tujuan akhir."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Menyangga sirkulasi memberi waktu. Yang menentukan hasil akhir tetap penyebab syoknya.",
+     "spoken": "Menyangga sirkulasi memberi waktu. Yang menentukan hasil akhir tetap penyebab syoknya."
+    }
+   ]
+  }
+ ]
+}

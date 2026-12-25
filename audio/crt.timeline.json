@@ -1,0 +1,154 @@
+{
+ "lesson": "crt",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "crt.mp3",
+   "duration": 36.81
+  },
+  {
+   "chapter": "wiggers",
+   "file": "crt.mp3",
+   "duration": 19.27
+  },
+  {
+   "chapter": "pv",
+   "file": "crt.mp3",
+   "duration": 15.92
+  },
+  {
+   "chapter": "bima",
+   "file": "crt.mp3",
+   "duration": 25.39
+  },
+  {
+   "chapter": "end",
+   "file": "crt.mp3",
+   "duration": 7.66
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.87,
+   "text": "Pada blok cabang berkas kiri, dinding septum berkontraksi lebih dulu dan dinding lateral menyusul terlambat.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.29,
+   "end": 12.27,
+   "text": "Akibatnya sebagian tenaga terbuang untuk mendorong dinding yang belum berkontraksi, bukan untuk mengeluarkan darah.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.69,
+   "end": 22.24,
+   "text": "Sadapan dipasang lewat vena subklavia: satu di atrium kanan, satu di ventrikel kanan, dan satu lagi melalui sinus koronarius ke dinding samping ventrikel kiri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 22.66,
+   "end": 30.26,
+   "text": "Kedua ventrikel dipacu bersama, kontraksinya kembali serentak, dan fraksi ejeksi naik dari 24 menjadi 26 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 30.68,
+   "end": 35.91,
+   "text": "Regurgitasi mitral fungsional ikut turun dari 39 menjadi 27 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 36.99,
+   "end": 42.82,
+   "text": "Petunjuk utamanya ada di rekaman listrik: QRS yang lebar menandakan kontraksi yang tidak serentak.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 43.24,
+   "end": 50.42,
+   "text": "Setelah resinkronisasi, tekanan sistolik ventrikel naik menjadi sekitar 103 milimeter merkuri dan naiknya lebih cepat.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 50.84,
+   "end": 55.18,
+   "text": "Tekanan atrium kiri turun dari 20 menjadi 17 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 56.26,
+   "end": 59.55,
+   "text": "Sebelum resinkronisasi, loop pendek dan sisi-sisinya melandai.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 59.97,
+   "end": 66.08,
+   "text": "Sesudahnya loop berdiri lebih tegak dan luasnya bertambah: kerja sekuncup naik tanpa menambah kebutuhan oksigen.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 66.5,
+   "end": 71.1,
+   "text": "Curah jantung efektif naik dari 3,6 menjadi 4,2 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 72.18,
+   "end": 75.77,
+   "text": "Kemampuan Bima beraktivitas membaik, dan risiko dirawat berkurang.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 76.19,
+   "end": 88.89,
+   "text": "Pedoman 2026 menganjurkan resinkronisasi pada fraksi ejeksi ≤35 persen dengan irama sinus, blok cabang berkas kiri, dan QRS ≥150 milidetik, setelah terapi dasar optimal.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 89.31,
+   "end": 96.49,
+   "text": "Tidak semua pasien menjawab. Yang dipantau: posisi sadapan, persentase pacuan, dan pengukuran ulang fraksi ejeksi.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 97.57,
+   "end": 104.15,
+   "text": "Resinkronisasi tidak menambah kekuatan otot. Ia mengembalikan waktunya, dan dari waktu yang tepat itulah tenaganya kembali.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

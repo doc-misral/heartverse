@@ -1,0 +1,88 @@
+{
+ "lesson": "loop_diuretic",
+ "title": "Diuretik loop",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Keluhan sesak pada gagal jantung berasal dari tekanan tinggi di belakang ventrikel kiri, bukan dari fraksi ejeksinya.",
+     "spoken": "Keluhan sesak pada gagal jantung berasal dari tekanan tinggi di belakang ventrikel kiri, bukan dari fraksi ejeksinya."
+    },
+    {
+     "text": "Diuretik loop bekerja di lengkung Henle: natrium dan air keluar lewat urine, sehingga volume yang beredar berkurang.",
+     "spoken": "Diuretik lup bekerja di lengkung Henle: natrium dan air keluar lewat urine, sehingga volume yang beredar berkurang."
+    },
+    {
+     "text": "Tekanan atrium kiri turun dari 20 menjadi 15 milimeter merkuri, dan tekanan paru rerata dari 34 menjadi 27.",
+     "spoken": "Tekanan atrium kiri turun dari dua puluh menjadi lima belas milimeter merkuri, dan tekanan paru rerata dari tiga puluh empat menjadi dua puluh tujuh."
+    },
+    {
+     "text": "Kekuatan ototnya sendiri tidak berubah sama sekali.",
+     "spoken": "Kekuatan ototnya sendiri tidak berubah sama sekali."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum terapi, tekanan akhir diastolik 19 milimeter merkuri.",
+     "spoken": "Sebelum terapi, tekanan akhir diastolik sembilan belas milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya 15 milimeter merkuri, dan garis volume bergeser ke bawah.",
+     "spoken": "Sesudahnya lima belas milimeter merkuri, dan garis volume bergeser ke bawah."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Titik B sebelum terapi berada di 253 mililiter.",
+     "spoken": "Titik B sebelum terapi berada di dua ratus lima puluh tiga mililiter."
+    },
+    {
+     "text": "Sesudah diuretik, loop bergeser ke kiri: 239 mililiter.",
+     "spoken": "Sesudah diuretik, lup bergeser ke kiri: dua ratus tiga puluh sembilan mililiter."
+    },
+    {
+     "text": "Di sinilah pertukarannya: volume sekuncup turun dari 61 menjadi 58 mililiter, dan aliran maju dari 3,6 menjadi 3,3 liter per menit.",
+     "spoken": "Di sinilah pertukarannya: volume sekuncup turun dari enam puluh satu menjadi lima puluh delapan mililiter, dan aliran maju dari tiga koma enam menjadi tiga koma tiga liter per menit."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Napas Bima lebih lega dan ia bisa berbaring lebih datar.",
+     "spoken": "Napas Bima lebih lega dan ia bisa berbaring lebih datar."
+    },
+    {
+     "text": "Bila dosisnya berlebihan, ia pusing, lemas, dan fungsi ginjalnya memburuk.",
+     "spoken": "Bila dosisnya berlebihan, ia pusing, lemas, dan fungsi ginjalnya memburuk."
+    },
+    {
+     "text": "Karena itu dosisnya disesuaikan dengan beratnya kongesti, dipantau lewat berat badan, tekanan darah, kalium, dan kreatinin.",
+     "spoken": "Karena itu dosisnya disesuaikan dengan beratnya kongesti, dipantau lewat berat badan, tekanan darah, kalium, dan kreatinin."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Diuretik meredakan gejala dengan cepat, tetapi tidak mengubah perjalanan penyakit. Yang mengubahnya adalah terapi dasar.",
+     "spoken": "Diuretik meredakan gejala dengan cepat, tetapi tidak mengubah perjalanan penyakit. Yang mengubahnya adalah terapi dasar."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "lesson": "crt",
+ "title": "Terapi resinkronisasi jantung",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Prosedur dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada blok cabang berkas kiri, dinding septum berkontraksi lebih dulu dan dinding lateral menyusul terlambat.",
+     "spoken": "Pada blok cabang berkas kiri, dinding septum berkontraksi lebih dulu dan dinding lateral menyusul terlambat."
+    },
+    {
+     "text": "Akibatnya sebagian tenaga terbuang untuk mendorong dinding yang belum berkontraksi, bukan untuk mengeluarkan darah.",
+     "spoken": "Akibatnya sebagian tenaga terbuang untuk mendorong dinding yang belum berkontraksi, bukan untuk mengeluarkan darah."
+    },
+    {
+     "text": "Sadapan dipasang lewat vena subklavia: satu di atrium kanan, satu di ventrikel kanan, dan satu lagi melalui sinus koronarius ke dinding samping ventrikel kiri.",
+     "spoken": "Sadapan dipasang lewat vena subklavia: satu di atrium kanan, satu di ventrikel kanan, dan satu lagi melalui sinus koronarius ke dinding samping ventrikel kiri."
+    },
+    {
+     "text": "Kedua ventrikel dipacu bersama, kontraksinya kembali serentak, dan fraksi ejeksi naik dari 24 menjadi 26 persen.",
+     "spoken": "Kedua ventrikel dipacu bersama, kontraksinya kembali serentak, dan fraksi ejeksi naik dari dua puluh empat menjadi dua puluh enam persen."
+    },
+    {
+     "text": "Regurgitasi mitral fungsional ikut turun dari 39 menjadi 27 persen.",
+     "spoken": "Regurgitasi mitral fungsional ikut turun dari tiga puluh sembilan menjadi dua puluh tujuh persen."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Petunjuk utamanya ada di rekaman listrik: QRS yang lebar menandakan kontraksi yang tidak serentak.",
+     "spoken": "Petunjuk utamanya ada di rekaman listrik: ki er es yang lebar menandakan kontraksi yang tidak serentak."
+    },
+    {
+     "text": "Setelah resinkronisasi, tekanan sistolik ventrikel naik menjadi sekitar 103 milimeter merkuri dan naiknya lebih cepat.",
+     "spoken": "Setelah resinkronisasi, tekanan sistolik ventrikel naik menjadi sekitar seratus tiga milimeter merkuri dan naiknya lebih cepat."
+    },
+    {
+     "text": "Tekanan atrium kiri turun dari 20 menjadi 17 milimeter merkuri.",
+     "spoken": "Tekanan atrium kiri turun dari dua puluh menjadi tujuh belas milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Sebelum resinkronisasi, loop pendek dan sisi-sisinya melandai.",
+     "spoken": "Sebelum resinkronisasi, lup pendek dan sisi-sisinya melandai."
+    },
+    {
+     "text": "Sesudahnya loop berdiri lebih tegak dan luasnya bertambah: kerja sekuncup naik tanpa menambah kebutuhan oksigen.",
+     "spoken": "Sesudahnya lup berdiri lebih tegak dan luasnya bertambah: kerja sekuncup naik tanpa menambah kebutuhan oksigen."
+    },
+    {
+     "text": "Curah jantung efektif naik dari 3,6 menjadi 4,2 liter per menit.",
+     "spoken": "Curah jantung efektif naik dari tiga koma enam menjadi empat koma dua liter per menit."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Kemampuan Bima beraktivitas membaik, dan risiko dirawat berkurang.",
+     "spoken": "Kemampuan Bima beraktivitas membaik, dan risiko dirawat berkurang."
+    },
+    {
+     "text": "Pedoman 2026 menganjurkan resinkronisasi pada fraksi ejeksi ≤35 persen dengan irama sinus, blok cabang berkas kiri, dan QRS ≥150 milidetik, setelah terapi dasar optimal.",
+     "spoken": "Pedoman dua ribu dua puluh enam menganjurkan resinkronisasi pada fraksi ejeksi ≤tiga puluh lima persen dengan irama sinus, blok cabang berkas kiri, dan ki er es ≥seratus lima puluh milidetik, setelah terapi dasar optimal."
+    },
+    {
+     "text": "Tidak semua pasien menjawab. Yang dipantau: posisi sadapan, persentase pacuan, dan pengukuran ulang fraksi ejeksi.",
+     "spoken": "Tidak semua pasien menjawab. Yang dipantau: posisi sadapan, persentase pacuan, dan pengukuran ulang fraksi ejeksi."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Resinkronisasi tidak menambah kekuatan otot. Ia mengembalikan waktunya, dan dari waktu yang tepat itulah tenaganya kembali.",
+     "spoken": "Resinkronisasi tidak menambah kekuatan otot. Ia mengembalikan waktunya, dan dari waktu yang tepat itulah tenaganya kembali."
+    }
+   ]
+  }
+ ]
+}

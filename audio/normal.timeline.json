@@ -1,0 +1,354 @@
+{
+ "lesson": "normal",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "normal.mp3",
+   "duration": 64.16
+  },
+  {
+   "chapter": "wiggers",
+   "file": "normal.mp3",
+   "duration": 51.37
+  },
+  {
+   "chapter": "pv",
+   "file": "normal.mp3",
+   "duration": 49.48
+  },
+  {
+   "chapter": "bima",
+   "file": "normal.mp3",
+   "duration": 19.59
+  },
+  {
+   "chapter": "end",
+   "file": "normal.mp3",
+   "duration": 10.33
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 4.43,
+   "text": "Darah yang sudah memberi oksigen ke tubuh kembali ke atrium kanan lewat vena kava.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 4.85,
+   "end": 9.05,
+   "text": "Warna biru dan merah di sini hanya penanda belajar; darah sebenarnya merah gelap.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 9.47,
+   "end": 14.41,
+   "text": "Tekanan atrium kanan melebihi ventrikel kanan, katup trikuspid terbuka, darah mengalir masuk.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 14.83,
+   "end": 18.5,
+   "text": "Ventrikel kanan berkontraksi, tekanannya naik, katup trikuspid menutup.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 18.92,
+   "end": 22.3,
+   "text": "Katup pulmonal terbuka, darah menuju paru untuk mengambil oksigen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 22.72,
+   "end": 26.25,
+   "text": "Darah kaya oksigen kembali lewat vena pulmonalis ke atrium kiri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 26.67,
+   "end": 30.5,
+   "text": "Katup mitral terbuka dan darah mengalir deras: fase pengisian cepat.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 30.92,
+   "end": 34.48,
+   "text": "Aliran melambat saat tekanan kedua ruang hampir sama: diastasis.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 7
+  },
+  {
+   "start": 34.9,
+   "end": 37.5,
+   "text": "Atrium kiri berkontraksi, menyempurnakan pengisian.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 8
+  },
+  {
+   "start": 37.92,
+   "end": 44.25,
+   "text": "Katup mitral menutup. Keempat katup tertutup, tekanan naik tajam, volume tetap: kontraksi isovolumetrik.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 9
+  },
+  {
+   "start": 44.67,
+   "end": 48.87,
+   "text": "Tekanan ventrikel melewati aorta, katup aorta terbuka, darah terpompa ke tubuh.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 10
+  },
+  {
+   "start": 49.29,
+   "end": 52.38,
+   "text": "Dorongan mereda, aliran ke aorta melambat: ejeksi lambat.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 11
+  },
+  {
+   "start": 52.8,
+   "end": 59.07,
+   "text": "Ventrikel berelaksasi, katup aorta menutup, tekanan turun tanpa perubahan volume: relaksasi isovolumetrik.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 12
+  },
+  {
+   "start": 59.49,
+   "end": 63.26,
+   "text": "Tekanan turun di bawah atrium kiri, katup mitral terbuka, siklus berulang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 13
+  },
+  {
+   "start": 64.34,
+   "end": 72.28,
+   "text": "Diagram Wiggers menampilkan siklus tadi terhadap waktu. Hijau tekanan atrium kiri, biru ventrikel kiri, merah aorta, jingga volume ventrikel.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 72.7,
+   "end": 76.67,
+   "text": "Gelombang P menandai depolarisasi atrium, lalu atrium berkontraksi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 77.09,
+   "end": 79.62,
+   "text": "Tekanan atrium kiri naik sedikit: gelombang a.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 80.04,
+   "end": 86.64,
+   "text": "Setelah QRS, garis biru melewati garis hijau. Katup mitral menutup dan ikut membentuk bunyi jantung pertama, S1.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 87.06,
+   "end": 90.77,
+   "text": "Garis biru melonjak, garis jingga mendatar: volume belum berubah.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 91.19,
+   "end": 97.91,
+   "text": "Garis biru melewati garis merah, katup aorta terbuka, tekanan aorta naik sampai sekitar 120 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 5
+  },
+  {
+   "start": 98.33,
+   "end": 101.03,
+   "text": "Garis jingga turun karena darah meninggalkan ventrikel.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 6
+  },
+  {
+   "start": 101.45,
+   "end": 107.05,
+   "text": "Katup aorta menutup dan meninggalkan lekukan kecil: dicrotic notch, bersama bunyi jantung kedua, S2.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 7
+  },
+  {
+   "start": 107.47,
+   "end": 110.67,
+   "text": "Atrium kiri terus terisi dari paru, membentuk gelombang v.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 8
+  },
+  {
+   "start": 111.09,
+   "end": 114.63,
+   "text": "Katup mitral terbuka, tekanan atrium turun, garis jingga naik cepat.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 9
+  },
+  {
+   "start": 115.71,
+   "end": 120.48,
+   "text": "PV loop menghubungkan volume ventrikel kiri di sumbu datar dengan tekanannya di sumbu tegak.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 120.9,
+   "end": 122.46,
+   "text": "Titik A: katup mitral terbuka.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 122.88,
+   "end": 126.27,
+   "text": "A ke B, ventrikel terisi; volume bertambah, tekanan naik sedikit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 126.69,
+   "end": 132.51,
+   "text": "Titik B: pengisian selesai. Volume akhir diastol sekitar 121 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 132.93,
+   "end": 136.08,
+   "text": "B ke C naik lurus: tekanan naik tanpa perubahan volume.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 4
+  },
+  {
+   "start": 136.5,
+   "end": 140.51,
+   "text": "Titik C: katup aorta terbuka, darah keluar, titik bergerak ke kiri.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 5
+  },
+  {
+   "start": 140.93,
+   "end": 145.96,
+   "text": "Titik D: katup aorta menutup. Sisa volume sekitar 49 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 6
+  },
+  {
+   "start": 146.38,
+   "end": 148.15,
+   "text": "D kembali ke A: tekanan turun lurus.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 7
+  },
+  {
+   "start": 148.57,
+   "end": 156.24,
+   "text": "Lebar loop adalah volume sekuncup, sekitar 72 mililiter, atau 59 persen isi ventrikel: fraksi ejeksi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 8
+  },
+  {
+   "start": 156.66,
+   "end": 158.49,
+   "text": "Luas di dalam loop adalah kerja sekuncup.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 9
+  },
+  {
+   "start": 158.91,
+   "end": 164.11,
+   "text": "Garis miring kiri atas menunjukkan kontraktilitas; kurva di bawah menunjukkan kelenturan ventrikel.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 10
+  },
+  {
+   "start": 165.19,
+   "end": 173.93,
+   "text": "Volume sekuncup 72 mililiter dikali 75 denyut memberi curah jantung sekitar 5,4 liter per menit, cukup untuk istirahat.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 174.35,
+   "end": 179.73,
+   "text": "Tekanan atrium kirinya rendah, sekitar 7 milimeter merkuri, jadi cairan tidak menumpuk di paru.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 180.15,
+   "end": 183.7,
+   "text": "Saat naik tangga, denyut dan kontraktilitas naik, dan ia tidak sesak.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 184.78,
+   "end": 190.77,
+   "text": "Ingat urutannya: beda tekanan membuka dan menutup katup, katup mengarahkan aliran, aliran mengubah volume.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 191.19,
+   "end": 194.03,
+   "text": "Ketika semuanya selaras, Bima bernapas dengan nyaman.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

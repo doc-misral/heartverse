@@ -1,0 +1,258 @@
+{
+ "lesson": "aortic_stenosis",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "aortic_stenosis.mp3",
+   "duration": 52.38
+  },
+  {
+   "chapter": "wiggers",
+   "file": "aortic_stenosis.mp3",
+   "duration": 41.71
+  },
+  {
+   "chapter": "pv",
+   "file": "aortic_stenosis.mp3",
+   "duration": 37.08
+  },
+  {
+   "chapter": "bima",
+   "file": "aortic_stenosis.mp3",
+   "duration": 27.15
+  },
+  {
+   "chapter": "end",
+   "file": "aortic_stenosis.mp3",
+   "duration": 41.64
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.6,
+   "text": "Normalnya ketiga daun katup aorta membuka lebar, hampir tanpa hambatan dari ventrikel kiri ke aorta.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.02,
+   "end": 16.08,
+   "text": "Pada stenosis aorta daunnya menebal dan mengapur, sehingga bukaannya terbatas. Penyebab tersering adalah degeneratif pada usia lanjut dan katup bikuspid pada usia lebih muda.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 16.5,
+   "end": 22.55,
+   "text": "Luas katup yang normalnya tiga sampai empat sentimeter persegi di sini tinggal 0,8 sentimeter persegi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 22.97,
+   "end": 31.24,
+   "text": "Darah keluar sebagai pancaran cepat: kecepatan puncaknya 4,8 meter per detik, dibanding sekitar satu koma empat pada katup normal.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 31.66,
+   "end": 38.77,
+   "text": "Dengan rumus ΔP sama dengan empat kali v kuadrat, beda tekanan rerata selama ejeksi menjadi 42 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 39.19,
+   "end": 46.09,
+   "text": "Untuk melawan hambatan itu, dinding ventrikel menebal. Ini beban tekanan, jadi ruangnya tidak melebar seperti pada kebocoran katup.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 46.51,
+   "end": 51.48,
+   "text": "Otot yang tebal menjadi kaku, sehingga pengisiannya sangat bergantung pada kontraksi atrium.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 52.56,
+   "end": 59.63,
+   "text": "Garis biru naik jauh lebih tinggi dari biasanya: ventrikel harus membangun tekanan besar untuk mendorong darah lewat celah sempit.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 60.05,
+   "end": 65.57,
+   "text": "Garis merah tertinggal jauh di bawahnya. Jarak antara keduanya selama ejeksi adalah gradien aorta.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 65.99,
+   "end": 72.27,
+   "text": "Kenaikan tekanan aorta juga melambat dan puncaknya terlambat: inilah pulsus parvus et tardus yang teraba di nadi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 72.69,
+   "end": 78.9,
+   "text": "Bunyinya berupa murmur sistolik yang mengeras lalu melemah, paling keras di sela iga kedua kanan dan menjalar ke leher.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 79.32,
+   "end": 86.68,
+   "text": "Pada stenosis berat, komponen aorta pada S2 melemah, dan sering terdengar S4 karena atrium memompa ke ventrikel yang kaku.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 87.1,
+   "end": 93.19,
+   "text": "Tekanan akhir diastolik ventrikel naik ke 17 milimeter merkuri, lalu diteruskan ke atrium kiri dan paru.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 5
+  },
+  {
+   "start": 94.27,
+   "end": 99.29,
+   "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini menjadi jauh lebih tinggi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 99.71,
+   "end": 104.29,
+   "text": "Titik C naik: katup aorta baru membuka setelah tekanan ventrikel melampaui aorta.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 104.71,
+   "end": 110.63,
+   "text": "Luas loop, yaitu kerja sekuncup, bertambah besar meski volume sekuncupnya hanya 58 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 111.05,
+   "end": 119.06,
+   "text": "Garis ESPVR menjadi lebih curam karena otot yang menebal berkontraksi lebih kuat, dan fraksi ejeksi 74 persen masih terjaga.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 119.48,
+   "end": 124.93,
+   "text": "Garis EDPVR naik: ventrikel yang kaku memerlukan tekanan lebih tinggi untuk volume yang sama.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 4
+  },
+  {
+   "start": 125.35,
+   "end": 130.27,
+   "text": "Setelah katup diganti, loop kembali memendek dan gradiennya tinggal 10 milimeter merkuri.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 5
+  },
+  {
+   "start": 131.35,
+   "end": 137.83,
+   "text": "Saat istirahat, Bima sering belum merasakan apa-apa, karena curah jantungnya masih 4,5 liter per menit.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 138.25,
+   "end": 144.81,
+   "text": "Saat naik tangga, kebutuhan meningkat tetapi aliran tidak bisa menembus katup lebih banyak, sehingga muncul tiga keluhan khas.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 145.23,
+   "end": 151.84,
+   "text": "Pertama sesak, kedua dada terasa ditekan karena otot tebal kekurangan pasokan, ketiga kepala ringan sampai hampir pingsan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 152.26,
+   "end": 157.42,
+   "text": "Begitu gejala muncul, perjalanan penyakitnya berubah cepat, sehingga penilaian tidak boleh ditunda.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 158.5,
+   "end": 163.76,
+   "text": "Tidak ada obat yang melebarkan katup aorta, dan obat penurun tekanan darah harus dipakai hati-hati.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 164.18,
+   "end": 174.84,
+   "text": "Menurut pedoman katup 2025, penggantian katup dianjurkan pada stenosis berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun di bawah lima puluh persen.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 175.26,
+   "end": 180.63,
+   "text": "Pilihannya adalah bedah jantung terbuka, atau pemasangan katup lewat kateter yang dikenal sebagai TAVI.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 181.05,
+   "end": 193.03,
+   "text": "Pedoman 2025 menganjurkan TAVI untuk usia tujuh puluh tahun ke atas, sedangkan bedah tetap menjadi pilihan pada usia lebih muda dengan risiko operasi rendah. Keputusannya diambil oleh tim katup.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 193.45,
+   "end": 199.06,
+   "text": "Setelah obstruksi hilang, ventrikel tidak perlu lagi membangun tekanan setinggi itu dan keluhan Bima mereda.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

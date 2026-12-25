@@ -1,0 +1,218 @@
+{
+ "lesson": "hypovolemic_shock",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "hypovolemic_shock.mp3",
+   "duration": 37.51
+  },
+  {
+   "chapter": "wiggers",
+   "file": "hypovolemic_shock.mp3",
+   "duration": 29.59
+  },
+  {
+   "chapter": "pv",
+   "file": "hypovolemic_shock.mp3",
+   "duration": 18.15
+  },
+  {
+   "chapter": "bima",
+   "file": "hypovolemic_shock.mp3",
+   "duration": 27.62
+  },
+  {
+   "chapter": "end",
+   "file": "hypovolemic_shock.mp3",
+   "duration": 38.35
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.64,
+   "text": "Pada keadaan normal, ventrikel kiri terisi 121 mililiter sebelum berkontraksi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.06,
+   "end": 12.39,
+   "text": "Di sini isinya tinggal 55 mililiter. Ototnya sama kuatnya, tetapi tidak ada yang bisa dipompa.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.81,
+   "end": 17.89,
+   "text": "Darah yang hilang mengosongkan sisi vena lebih dulu, dan dari sanalah pengisian jantung berkurang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 18.31,
+   "end": 24.5,
+   "text": "Volume sekuncup tinggal 22 mililiter dengan indeks jantung 1,7 liter per menit per meter persegi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 24.92,
+   "end": 31.2,
+   "text": "Tubuh menjawab dengan laju 140 kali per menit dan menyempitkan pembuluh, terutama ke kulit, otot, dan usus.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 31.62,
+   "end": 36.61,
+   "text": "Karena itu akral menjadi dingin dan air kemih berkurang, meskipun jantungnya sendiri tidak sakit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 37.69,
+   "end": 41.93,
+   "text": "Tekanan akhir diastolik hanya 2 milimeter merkuri: ruangnya memang kurang isi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 42.35,
+   "end": 48.21,
+   "text": "Tekanan darah 76 per 57, jadi tekanan nadinya 19 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 48.63,
+   "end": 57.1,
+   "text": "Perhatikan: yang berubah lebih dulu adalah tekanan nadi, karena diastolik naik oleh vasokonstriksi sementara sistolik turun oleh isi yang berkurang.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 57.52,
+   "end": 66.2,
+   "text": "Tekanan atrium kiri rerata 2 dan arteri pulmonalis rerata 8 milimeter merkuri, keduanya rendah. Inilah yang membedakannya dari syok kardiogenik.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 67.28,
+   "end": 70.58,
+   "text": "Loop menyusut dan bergeser ke kiri: itulah gambaran kurang isi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 71.0,
+   "end": 74.88,
+   "text": "Titik akhir diastol di 55 mililiter dengan tekanan yang rendah.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 75.3,
+   "end": 79.31,
+   "text": "Garis kontraktilitas tetap tegak, karena ototnya tidak sakit sama sekali.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 79.73,
+   "end": 84.35,
+   "text": "Kerja sekuncupnya kecil, bukan karena pompanya lemah, melainkan karena isinya sedikit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 85.43,
+   "end": 89.13,
+   "text": "Bima haus, lemas, dingin, dan pandangannya berkunang-kunang saat duduk.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 89.55,
+   "end": 99.86,
+   "text": "Kelas perdarahan menyusunnya bertingkat: kelas satu hampir tanpa tanda, kelas dua laju naik dan tekanan nadi menyempit, kelas tiga tekanan darah mulai turun, kelas empat mengancam jiwa.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 100.28,
+   "end": 105.68,
+   "text": "Pada orang muda, tekanan darah bisa bertahan lama sekali, lalu jatuh mendadak saat kompensasinya habis.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 106.1,
+   "end": 111.97,
+   "text": "Karena itu laju, tekanan nadi, akral, kesadaran, dan air kemih dinilai lebih dulu daripada angka sistolik.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 113.05,
+   "end": 119.95,
+   "text": "Yang menyelesaikan masalahnya ada dua, dan dikerjakan bersamaan: menghentikan sumber kehilangan, dan mengganti isinya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 120.37,
+   "end": 126.43,
+   "text": "Cairan kristaloid mengganti volume tetapi tidak membawa oksigen, jadi pada perdarahan besar ia hanya menjembatani.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 126.85,
+   "end": 137.1,
+   "text": "Transfusi mengembalikan keduanya: pengisian naik dari 55 menjadi 111 mililiter dan indeks jantung dari 1,7 menjadi 3,1.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 137.52,
+   "end": 144.11,
+   "text": "Laju turun dari 140 menjadi 98 kali per menit, tanda kompensasi tidak lagi diperlukan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 144.53,
+   "end": 150.32,
+   "text": "Vasopresor menaikkan angka tekanan darah tanpa menambah isi, jadi ia bukan pengganti cairan maupun darah.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

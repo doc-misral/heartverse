@@ -1,0 +1,80 @@
+{
+ "lesson": "transfusion",
+ "title": "Transfusi darah",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada perdarahan, yang hilang bukan hanya volume, melainkan juga sel darah merah yang membawa oksigen.",
+     "spoken": "Pada perdarahan, yang hilang bukan hanya volume, melainkan juga sel darah merah yang membawa oksigen."
+    },
+    {
+     "text": "Transfusi mengembalikan keduanya: pengisian menjadi 111 mililiter dengan volume sekuncup 60 mililiter.",
+     "spoken": "Transfusi mengembalikan keduanya: pengisian menjadi seratus sebelas mililiter dengan volume sekuncup enam puluh mililiter."
+    },
+    {
+     "text": "Indeks jantung menjadi 3,1 liter per menit per meter persegi dan laju turun menjadi 98 kali per menit.",
+     "spoken": "Indeks jantung menjadi tiga koma satu liter per menit per meter persegi dan laju turun menjadi sembilan puluh delapan kali per menit."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan darah menjadi 130 per 88 milimeter merkuri dengan tekanan nadi 42.",
+     "spoken": "Tekanan darah menjadi seratus tiga puluh per delapan puluh delapan milimeter merkuri dengan tekanan nadi empat puluh dua."
+    },
+    {
+     "text": "Tekanan akhir diastolik 7 milimeter merkuri, kembali pada kisaran yang wajar.",
+     "spoken": "Tekanan akhir diastolik tujuh milimeter merkuri, kembali pada kisaran yang wajar."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop kembali lebar: volume sekuncup 60 mililiter dengan fraksi ejeksi 54 persen.",
+     "spoken": "Lup kembali lebar: volume sekuncup enam puluh mililiter dengan fraksi ejeksi lima puluh empat persen."
+    },
+    {
+     "text": "Kontraktilitasnya memang tidak pernah berubah sejak awal.",
+     "spoken": "Kontraktilitasnya memang tidak pernah berubah sejak awal."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima menghangat, kesadarannya jernih, dan air kemihnya kembali.",
+     "spoken": "Bima menghangat, kesadarannya jernih, dan air kemihnya kembali."
+    },
+    {
+     "text": "Pada perdarahan hebat, komponen darah diberikan seimbang, dan suhu tubuh, kalsium, serta keasaman darah ikut dijaga.",
+     "spoken": "Pada perdarahan hebat, komponen darah diberikan seimbang, dan suhu tubuh, kalsium, serta keasaman darah ikut dijaga."
+    },
+    {
+     "text": "Semua itu tidak berarti apa-apa bila sumber perdarahannya belum dihentikan.",
+     "spoken": "Semua itu tidak berarti apa-apa bila sumber perdarahannya belum dihentikan."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Pada syok hipovolemik, jawabannya mengganti yang hilang dan menutup kerannya, bukan memacu jantung yang sehat.",
+     "spoken": "Pada syok hipovolemik, jawabannya mengganti yang hilang dan menutup kerannya, bukan memacu jantung yang sehat."
+    }
+   ]
+  }
+ ]
+}

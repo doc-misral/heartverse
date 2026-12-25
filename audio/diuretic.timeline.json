@@ -1,0 +1,146 @@
+{
+ "lesson": "diuretic",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "diuretic.mp3",
+   "duration": 21.87
+  },
+  {
+   "chapter": "wiggers",
+   "file": "diuretic.mp3",
+   "duration": 16.07
+  },
+  {
+   "chapter": "pv",
+   "file": "diuretic.mp3",
+   "duration": 20.17
+  },
+  {
+   "chapter": "bima",
+   "file": "diuretic.mp3",
+   "duration": 19.21
+  },
+  {
+   "chapter": "end",
+   "file": "diuretic.mp3",
+   "duration": 7.12
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 7.44,
+   "text": "Darah tertahan di atrium kiri dan tekanannya diteruskan ke paru. Tubuh juga menahan garam dan air, sehingga bendungan bertambah.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 7.86,
+   "end": 13.33,
+   "text": "Diuretik bekerja di ginjal: natrium dan air keluar lewat urine, volume darah yang beredar berkurang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.75,
+   "end": 17.85,
+   "text": "Aliran balik vena menurun, tekanan atrium kiri lebih rendah, bendungan mereda.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 18.27,
+   "end": 20.97,
+   "text": "Tetapi bukaan katup mitral sama sekali tidak berubah.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 22.05,
+   "end": 26.22,
+   "text": "Sebelum terapi, tekanan atrium kiri sekitar 18 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 26.64,
+   "end": 29.84,
+   "text": "Setelah diuretik, garis hijau turun menjadi sekitar 15.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 30.26,
+   "end": 37.04,
+   "text": "Gradien turun sedikit, dari 14 menjadi 12, tetapi jarak kedua garis tetap ada karena katupnya masih sempit.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 38.12,
+   "end": 43.66,
+   "text": "Titik B bergeser ke kiri: volume akhir diastol turun dari 109 menjadi 100 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 44.08,
+   "end": 49.55,
+   "text": "Loop sedikit menyempit dan volume sekuncup turun dari 58 menjadi 53 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 49.97,
+   "end": 57.21,
+   "text": "Inilah pertukarannya: tekanan paru turun, tetapi pengisian ventrikel ikut berkurang. Kontraktilitasnya sendiri tidak berubah.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 58.29,
+   "end": 62.55,
+   "text": "Napas Bima lebih lega, kongesti paru berkurang, dan ia bisa tidur lebih datar.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 62.97,
+   "end": 68.41,
+   "text": "Bila berlebihan, volume turun terlalu jauh: curah jantung menurun dan ia bisa pusing atau lemas.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 68.83,
+   "end": 76.42,
+   "text": "Karena itu berat badan, tekanan darah, fungsi ginjal, kalium, dan natrium dipantau. Diuretik meredakan gejala, bukan memperbaiki katup.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 77.5,
+   "end": 83.54,
+   "text": "Diuretik mengurangi bendungan di belakang katup. Dosis yang tepat melegakan napas tanpa mengorbankan curah jantung.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

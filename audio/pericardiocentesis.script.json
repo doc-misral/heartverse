@@ -1,0 +1,104 @@
+{
+ "lesson": "pericardiocentesis",
+ "title": "Perikardiosentesis",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Jalannya tindakan",
+   "cues": [
+    {
+     "text": "Tindakannya dituntun ekokardiografi, supaya jarum menuju tempat cairan paling tebal dan jauh dari ruang jantung.",
+     "spoken": "Tindakannya dituntun ekokardiografi, supaya jarum menuju tempat cairan paling tebal dan jauh dari ruang jantung."
+    },
+    {
+     "text": "Jarum masuk di bawah tulang dada, diarahkan ke bahu kiri, menembus kulit dan diafragma menuju kantong perikardium.",
+     "spoken": "Jarum masuk di bawah tulang dada, diarahkan ke bahu kiri, menembus kulit dan diafragma menuju kantong perikardium."
+    },
+    {
+     "text": "Ujung jarum berhenti di dalam rongga berisi cairan dan tidak menembus dinding jantung. Posisinya dipastikan lebih dulu sebelum apa pun disedot.",
+     "spoken": "Ujung jarum berhenti di dalam rongga berisi cairan dan tidak menembus dinding jantung. Posisinya dipastikan lebih dulu sebelum apa pun disedot."
+    },
+    {
+     "text": "Cairan disedot. Perhatikan rongga gelap yang menyusut dan jantung yang kembali mengembang.",
+     "spoken": "Cairan disedot. Perhatikan rongga gelap yang menyusut dan jantung yang kembali mengembang."
+    },
+    {
+     "text": "Ruangnya kembali: ventrikel kiri terisi dari 66 menjadi 132 mililiter, dan volume sekuncup dari 30 menjadi 79.",
+     "spoken": "Ruangnya kembali: ventrikel kiri terisi dari enam puluh enam menjadi seratus tiga puluh dua mililiter, dan volume sekuncup dari tiga puluh menjadi tujuh puluh sembilan."
+    },
+    {
+     "text": "Aliran balik vena tidak lagi tertahan, sehingga bendungan di leher mereda.",
+     "spoken": "Aliran balik vena tidak lagi tertahan, sehingga bendungan di leher mereda."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum tindakan, tekanan pengisian bertemu di satu nilai: ventrikel kiri 19 dan atrium kanan 17 milimeter merkuri.",
+     "spoken": "Sebelum tindakan, tekanan pengisian bertemu di satu nilai: ventrikel kiri sembilan belas dan atrium kanan tujuh belas milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya keduanya berpisah kembali: 10 dan 2 milimeter merkuri. Hilangnya equalisasi adalah tanda tindakan berhasil.",
+     "spoken": "Sesudahnya keduanya berpisah kembali: sepuluh dan dua milimeter merkuri. Hilangnya equalisasi adalah tanda tindakan berhasil."
+    },
+    {
+     "text": "Tekanan nadi melebar dari 23 menjadi 50 milimeter merkuri.",
+     "spoken": "Tekanan nadi melebar dari dua puluh tiga menjadi lima puluh milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop yang tadi menyusut kembali melebar begitu pengisian tidak lagi dibatasi.",
+     "spoken": "Lup yang tadi menyusut kembali melebar begitu pengisian tidak lagi dibatasi."
+    },
+    {
+     "text": "Titik akhir diastol bergerak ke kanan, dari 66 ke 132 mililiter, dengan kontraktilitas yang sama seperti sebelumnya.",
+     "spoken": "Titik akhir diastol bergerak ke kanan, dari enam puluh enam ke seratus tiga puluh dua mililiter, dengan kontraktilitas yang sama seperti sebelumnya."
+    },
+    {
+     "text": "Kerja sekuncup naik tanpa satu pun obat yang menambah tenaga otot. Yang dikembalikan hanya ruangnya.",
+     "spoken": "Kerja sekuncup naik tanpa satu pun obat yang menambah tenaga otot. Yang dikembalikan hanya ruangnya."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Curah jantung naik dari 3,8 menjadi 6,2 liter per menit, dan denyutnya turun dari 125 menjadi 78 kali per menit.",
+     "spoken": "Curah jantung naik dari tiga koma delapan menjadi enam koma dua liter per menit, dan denyutnya turun dari seratus dua puluh lima menjadi tujuh puluh delapan kali per menit."
+    },
+    {
+     "text": "Bima kembali bisa berjalan tanpa kepala terasa ringan.",
+     "spoken": "Bima kembali bisa berjalan tanpa kepala terasa ringan."
+    },
+    {
+     "text": "Kateter sering ditinggal beberapa hari supaya cairan tidak terkumpul lagi, dan cairannya diperiksa untuk mencari penyebabnya.",
+     "spoken": "Kateter sering ditinggal beberapa hari supaya cairan tidak terkumpul lagi, dan cairannya diperiksa untuk mencari penyebabnya."
+    },
+    {
+     "text": "Pada diseksi aorta atau perdarahan trauma, penanganannya bedah, bukan jarum.",
+     "spoken": "Pada diseksi aorta atau perdarahan trauma, penanganannya bedah, bukan jarum."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Tamponade adalah masalah ruang. Mengembalikan ruang itu menyelesaikan masalahnya seketika, tetapi penyebabnya tetap harus dicari.",
+     "spoken": "Tamponade adalah masalah ruang. Mengembalikan ruang itu menyelesaikan masalahnya seketika, tetapi penyebabnya tetap harus dicari."
+    }
+   ]
+  }
+ ]
+}

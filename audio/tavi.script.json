@@ -1,0 +1,96 @@
+{
+ "lesson": "tavi",
+ "title": "TAVI",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Prosedur dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada TAVI, katup baru dipasang lewat kateter dan katup lama tidak diangkat, melainkan ditekan ke dinding aorta.",
+     "spoken": "Pada ta vi, katup baru dipasang lewat kateter dan katup lama tidak diangkat, melainkan ditekan ke dinding aorta."
+    },
+    {
+     "text": "Kateter masuk dari arteri femoralis, naik melalui aorta desenden dan arkus, lalu melewati katup yang sempit.",
+     "spoken": "Kateter masuk dari arteri femoralis, naik melalui aorta desenden dan arkus, lalu melewati katup yang sempit."
+    },
+    {
+     "text": "Rangka katup dikembangkan tepat di dalam anulus aorta, dan daun katup lama terdorong ke tepi.",
+     "spoken": "Rangka katup dikembangkan tepat di dalam anulus aorta, dan daun katup lama terdorong ke tepi."
+    },
+    {
+     "text": "Kateter ditarik keluar, dan katup baru di dalam rangka langsung bekerja.",
+     "spoken": "Kateter ditarik keluar, dan katup baru di dalam rangka langsung bekerja."
+    },
+    {
+     "text": "Luas efektifnya menjadi 2 sentimeter persegi dan gradien rerata turun menjadi 10 milimeter merkuri.",
+     "spoken": "Luas efektifnya menjadi dua sentimeter persegi dan gradien rerata turun menjadi sepuluh milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Jarak antara garis biru dan merah inilah yang dihilangkan oleh tindakan.",
+     "spoken": "Jarak antara garis biru dan merah inilah yang dihilangkan oleh tindakan."
+    },
+    {
+     "text": "Setelah katup terpasang, keduanya hampir berimpit dan kecepatan puncak turun menjadi 2,8 meter per detik.",
+     "spoken": "Setelah katup terpasang, keduanya hampir berimpit dan kecepatan puncak turun menjadi dua koma delapan meter per detik."
+    },
+    {
+     "text": "Karena katup lama tidak diangkat, sering tersisa kebocoran kecil di sela rangka dan anulus, yang disebut kebocoran paravalvular. Di sini sisanya sekitar 6 mililiter tiap denyut.",
+     "spoken": "Karena katup lama tidak diangkat, sering tersisa kebocoran kecil di sela rangka dan anulus, yang disebut kebocoran paravalvular. Di sini sisanya sekitar enam mililiter tiap denyut."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop yang tinggi dan sempit adalah ciri beban tekanan.",
+     "spoken": "Lup yang tinggi dan sempit adalah ciri beban tekanan."
+    },
+    {
+     "text": "Atapnya turun setelah obstruksi dibuka, dan volume sekuncup menjadi 64 mililiter.",
+     "spoken": "Atapnya turun setelah obstruksi dibuka, dan volume sekuncup menjadi enam puluh empat mililiter."
+    },
+    {
+     "text": "Bila kebocoran paravalvularnya besar, sisi kanan loop ikut melandai: itu sebabnya kebocoran sisa dinilai dengan teliti di meja tindakan.",
+     "spoken": "Bila kebocoran paravalvularnya besar, sisi kanan lup ikut melandai: itu sebabnya kebocoran sisa dinilai dengan teliti di meja tindakan."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Karena dada tidak dibuka, Bima biasanya pulih dalam hitungan hari.",
+     "spoken": "Karena dada tidak dibuka, Bima biasanya pulih dalam hitungan hari."
+    },
+    {
+     "text": "Pedoman katup 2025 menganjurkan TAVI pada usia tujuh puluh tahun ke atas, dan pada pasien dengan risiko bedah tinggi atau yang tidak dapat dioperasi.",
+     "spoken": "Pedoman katup dua ribu dua puluh lima menganjurkan ta vi pada usia tujuh puluh tahun ke atas, dan pada pasien dengan risiko bedah tinggi atau yang tidak dapat dioperasi."
+    },
+    {
+     "text": "Yang dipantau setelahnya: gangguan hantaran listrik yang memerlukan pacu jantung, kebocoran paravalvular, komplikasi pembuluh akses, dan ketahanan katup jangka panjang.",
+     "spoken": "Yang dipantau setelahnya: gangguan hantaran listrik yang memerlukan pacu jantung, kebocoran paravalvular, komplikasi pembuluh akses, dan ketahanan katup jangka panjang."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "TAVI membuka obstruksi tanpa membuka dada. Pemilihan antara bedah dan TAVI ditentukan usia, risiko, dan anatomi, oleh tim katup.",
+     "spoken": "Ta vi membuka obstruksi tanpa membuka dada. Pemilihan antara bedah dan ta vi ditentukan usia, risiko, dan anatomi, oleh tim katup."
+    }
+   ]
+  }
+ ]
+}

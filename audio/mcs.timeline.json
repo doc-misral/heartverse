@@ -1,0 +1,138 @@
+{
+ "lesson": "mcs",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "mcs.mp3",
+   "duration": 39.43
+  },
+  {
+   "chapter": "wiggers",
+   "file": "mcs.mp3",
+   "duration": 11.92
+  },
+  {
+   "chapter": "pv",
+   "file": "mcs.mp3",
+   "duration": 13.18
+  },
+  {
+   "chapter": "bima",
+   "file": "mcs.mp3",
+   "duration": 20.07
+  },
+  {
+   "chapter": "end",
+   "file": "mcs.mp3",
+   "duration": 5.75
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 4.0,
+   "text": "Bila obat tidak cukup, kerja ventrikel diambil alih sebagian oleh pompa.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 4.42,
+   "end": 8.92,
+   "text": "Kateter pompa dimasukkan lewat arteri, naik ke aorta, lalu menyeberangi katup aorta.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 9.34,
+   "end": 16.85,
+   "text": "Ujung masuknya berada di ventrikel kiri dan ujung keluarnya di aorta, sehingga darah dipindahkan langsung dari ventrikel ke aorta.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 17.27,
+   "end": 29.3,
+   "text": "Ventrikel ikut dikosongkan: volume akhir diastol dari 208 menjadi 181 mililiter dan tekanan akhir diastolik dari 18 menjadi 13 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 29.72,
+   "end": 38.53,
+   "text": "Indeks jantung naik dari 1,7 menjadi 2,2 liter per menit per meter persegi, dengan tekanan arteri rerata 61 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 39.61,
+   "end": 43.96,
+   "text": "Tekanan ventrikel kiri menurun karena sebagian isinya dipindahkan terus-menerus.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 44.38,
+   "end": 50.45,
+   "text": "Tekanan atrium kiri turun dari 18 menjadi 12 milimeter merkuri, sehingga kongesti paru mereda.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 51.53,
+   "end": 56.6,
+   "text": "Loop bergeser ke kiri dan mengecil, karena ventrikel tidak lagi harus mengerjakan semuanya sendiri.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 57.02,
+   "end": 63.63,
+   "text": "Kerja ventrikel berkurang, dan dengan itu kebutuhan oksigennya ikut turun. Inilah yang disebut pengistirahatan ventrikel.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 64.71,
+   "end": 69.5,
+   "text": "Perfusi Bima membaik: akral menghangat, kesadaran jernih, dan air kemih kembali keluar.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 69.92,
+   "end": 76.12,
+   "text": "Risikonya nyata: perdarahan di tempat akses, iskemia tungkai, dan hemolisis, jadi pemantauannya ketat.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 76.54,
+   "end": 83.7,
+   "text": "Alat ini dipasang sebagai jembatan menuju pemulihan, tindakan definitif, atau keputusan lanjutan, bukan sebagai tujuan akhir.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 84.78,
+   "end": 89.45,
+   "text": "Menyangga sirkulasi memberi waktu. Yang menentukan hasil akhir tetap penyebab syoknya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

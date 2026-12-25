@@ -1,0 +1,92 @@
+{
+ "lesson": "gdmt_dcm",
+ "title": "Terapi dasar gagal jantung",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada kardiomiopati dilatasi, sasaran terapi adalah ototnya sendiri: menghentikan pelebaran, lalu membalikkannya.",
+     "spoken": "Pada kardiomiopati dilatasi, sasaran terapi adalah ototnya sendiri: menghentikan pelebaran, lalu membalikkannya."
+    },
+    {
+     "text": "Volume akhir diastol turun dari 285 menjadi 243 mililiter, dan fraksi ejeksi naik dari 23 menjadi 29 persen.",
+     "spoken": "Volume akhir diastol turun dari dua ratus delapan puluh lima menjadi dua ratus empat puluh tiga mililiter, dan fraksi ejeksi naik dari dua puluh tiga menjadi dua puluh sembilan persen."
+    },
+    {
+     "text": "Anulus mitral ikut mengecil, sehingga regurgitasi fungsional turun dari 48 menjadi 31 persen.",
+     "spoken": "Anulus mitral ikut mengecil, sehingga regurgitasi fungsional turun dari empat puluh delapan menjadi tiga puluh satu persen."
+    },
+    {
+     "text": "Beban ventrikel kanan ikut berkurang karena tekanan paru rerata turun dari 30 menjadi 24 milimeter merkuri.",
+     "spoken": "Beban ventrikel kanan ikut berkurang karena tekanan paru rerata turun dari tiga puluh menjadi dua puluh empat milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum terapi, gelombang v pada garis hijau tinggi dan tekanan atrium kiri 16 milimeter merkuri.",
+     "spoken": "Sebelum terapi, gelombang ve pada garis hijau tinggi dan tekanan atrium kiri enam belas milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya gelombang v mengecil dan tekanannya 11 milimeter merkuri.",
+     "spoken": "Sesudahnya gelombang ve mengecil dan tekanannya sebelas milimeter merkuri."
+    },
+    {
+     "text": "Tekanan akhir diastolik ventrikel turun dari 16 menjadi 12.",
+     "spoken": "Tekanan akhir diastolik ventrikel turun dari enam belas menjadi dua belas."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop sebelum terapi jauh ke kanan dan pendek.",
+     "spoken": "Lup sebelum terapi jauh ke kanan dan pendek."
+    },
+    {
+     "text": "Sesudah terapi ia bergeser ke kiri, dan aliran maju naik dari 3,3 menjadi 3,8 liter per menit.",
+     "spoken": "Sesudah terapi ia bergeser ke kiri, dan aliran maju naik dari tiga koma tiga menjadi tiga koma delapan liter per menit."
+    },
+    {
+     "text": "Kemiringan garis kontraktilitas bertambah: ototnya benar-benar membaik, bukan sekadar bebannya berkurang.",
+     "spoken": "Kemiringan garis kontraktilitas bertambah: ototnya benar-benar membaik, bukan sekadar bebannya berkurang."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Keluhan Bima berkurang, tetapi perbaikannya datang dalam hitungan bulan.",
+     "spoken": "Keluhan Bima berkurang, tetapi perbaikannya datang dalam hitungan bulan."
+    },
+    {
+     "text": "Penyebab yang bisa dihentikan harus dihentikan, misalnya alkohol, dan keluarga dekat diperiksa bila penyebabnya keturunan.",
+     "spoken": "Penyebab yang bisa dihentikan harus dihentikan, misalnya alkohol, dan keluarga dekat diperiksa bila penyebabnya keturunan."
+    },
+    {
+     "text": "Terapi diteruskan meskipun fraksi ejeksi sudah kembali baik: menghentikannya sering membuat ventrikel melebar lagi.",
+     "spoken": "Terapi diteruskan meskipun fraksi ejeksi sudah kembali baik: menghentikannya sering membuat ventrikel melebar lagi."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Pada otot yang melebar, obat bukan hanya meredakan gejala. Ia mengubah bentuk ventrikel bila diberikan cukup lama.",
+     "spoken": "Pada otot yang melebar, obat bukan hanya meredakan gejala. Ia mengubah bentuk ventrikel bila diberikan cukup lama."
+    }
+   ]
+  }
+ ]
+}

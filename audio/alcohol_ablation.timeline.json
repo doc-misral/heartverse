@@ -1,0 +1,146 @@
+{
+ "lesson": "alcohol_ablation",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "alcohol_ablation.mp3",
+   "duration": 31.39
+  },
+  {
+   "chapter": "wiggers",
+   "file": "alcohol_ablation.mp3",
+   "duration": 15.28
+  },
+  {
+   "chapter": "pv",
+   "file": "alcohol_ablation.mp3",
+   "duration": 10.85
+  },
+  {
+   "chapter": "bima",
+   "file": "alcohol_ablation.mp3",
+   "duration": 16.86
+  },
+  {
+   "chapter": "end",
+   "file": "alcohol_ablation.mp3",
+   "duration": 7.18
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 4.35,
+   "text": "Pilihan ini dipakai bila bedah berisiko terlalu tinggi, dan anatominya sesuai.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 4.77,
+   "end": 11.18,
+   "text": "Kateter masuk lewat arteri, naik ke pangkal aorta, lalu diarahkan ke cabang septal yang memberi darah ke otot yang menonjol.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 11.6,
+   "end": 16.52,
+   "text": "Alkohol disuntikkan sedikit ke cabang itu, sehingga bagian otot tersebut kehilangan pasokan darah.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 16.94,
+   "end": 23.18,
+   "text": "Otot itu lalu mengecil dan menipis dalam hitungan minggu sampai bulan. Perhatikan pita otot yang memucat dan menyusut.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 23.6,
+   "end": 30.49,
+   "text": "Gradien turun dari 52 menjadi 13 milimeter merkuri, dengan luas saluran 2,7 sentimeter persegi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 31.57,
+   "end": 35.55,
+   "text": "Jarak antara tekanan ventrikel kiri dan aorta mengecil selama ejeksi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 35.97,
+   "end": 40.17,
+   "text": "Tekanan darah menjadi 115 per 71 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 40.59,
+   "end": 45.77,
+   "text": "Berbeda dengan miektomi, perbaikannya tidak langsung penuh, karena ototnya perlu waktu untuk mengecil.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 46.85,
+   "end": 52.49,
+   "text": "Loop menurun dengan volume sekuncup 58 mililiter dan fraksi ejeksi 75 persen.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 52.91,
+   "end": 56.62,
+   "text": "Kerja melawan hambatan berkurang, meskipun tidak sebersih hasil miektomi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 57.7,
+   "end": 61.85,
+   "text": "Curah jantung Bima menjadi 4,3 liter per menit, tanpa dada dibuka.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 62.27,
+   "end": 67.56,
+   "text": "Risiko khasnya adalah gangguan hantaran, sehingga sebagian pasien memerlukan pacu jantung permanen.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 67.98,
+   "end": 73.48,
+   "text": "Jaringan parut yang ditinggalkan juga diperhitungkan saat menilai risiko irama jantung di kemudian hari.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 74.56,
+   "end": 80.66,
+   "text": "Dua tindakan ini bukan saingan: pilihannya ditentukan anatomi, penyakit penyerta, dan risiko bedah pasien.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

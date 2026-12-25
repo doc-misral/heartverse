@@ -1,0 +1,148 @@
+{
+ "lesson": "hcm",
+ "title": "Kardiomiopati hipertrofik obstruktif",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada jantung normal, septum setebal dinding yang lain dan saluran keluar ventrikel kiri lapang.",
+     "spoken": "Pada jantung normal, septum setebal dinding yang lain dan saluran keluar ventrikel kiri lapang."
+    },
+    {
+     "text": "Di sini ototnya menebal, paling tebal di pangkal septum, dan menonjol ke dalam saluran keluar.",
+     "spoken": "Di sini ototnya menebal, paling tebal di pangkal septum, dan menonjol ke dalam saluran keluar."
+    },
+    {
+     "text": "Rongganya menjadi kecil: ventrikel kiri hanya terisi 77 mililiter, meskipun ototnya justru lebih kuat.",
+     "spoken": "Rongganya menjadi kecil: ventrikel kiri hanya terisi tujuh puluh tujuh mililiter, meskipun ototnya justru lebih kuat."
+    },
+    {
+     "text": "Saat sistol, darah menyembur deras melewati saluran yang sudah sempit.",
+     "spoken": "Saat sistol, darah menyembur deras melewati saluran yang sudah sempit."
+    },
+    {
+     "text": "Aliran deras itu menyeret daun mitral anterior ke arah septum. Daunnya tersedot, lalu ikut menyumbat salurannya sendiri.",
+     "spoken": "Aliran deras itu menyeret daun mitral anterior ke arah septum. Daunnya tersedot, lalu ikut menyumbat salurannya sendiri."
+    },
+    {
+     "text": "Karena daun mitral tertarik ke depan, katup mitral ikut bocor sedikit, dan kebocorannya mengarah ke belakang.",
+     "spoken": "Karena daun mitral tertarik ke depan, katup mitral ikut bocor sedikit, dan kebocorannya mengarah ke belakang."
+    },
+    {
+     "text": "Jadi hambatannya tidak tetap. Luas tersempitnya 1 sentimeter persegi, dan itu terjadi di pertengahan sampai akhir sistol.",
+     "spoken": "Jadi hambatannya tidak tetap. Luas tersempitnya satu sentimeter persegi, dan itu terjadi di pertengahan sampai akhir sistol."
+    },
+    {
+     "text": "Penebalan ini juga membuat jarak antarpembuluh kecil di otot bertambah, sehingga pasien bisa nyeri dada meskipun pembuluh koronernya bersih.",
+     "spoken": "Penebalan ini juga membuat jarak antarpembuluh kecil di otot bertambah, sehingga pasien bisa nyeri dada meskipun pembuluh koronernya bersih."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan ventrikel kiri menjulang jauh di atas tekanan aorta: gradien puncaknya 52 milimeter merkuri.",
+     "spoken": "Tekanan ventrikel kiri menjulang jauh di atas tekanan aorta: gradien puncaknya lima puluh dua milimeter merkuri."
+    },
+    {
+     "text": "Perhatikan bentuknya. Karena penyempitannya datang belakangan, gradien memuncak di akhir sistol, bukan di awal seperti stenosis katup.",
+     "spoken": "Perhatikan bentuknya. Karena penyempitannya datang belakangan, gradien memuncak di akhir sistol, bukan di awal seperti stenosis katup."
+    },
+    {
+     "text": "Nadi karotis terasa naik cepat lalu melemah di tengah, berbeda dengan nadi stenosis aorta yang lambat dan lemah sejak awal.",
+     "spoken": "Nadi karotis terasa naik cepat lalu melemah di tengah, berbeda dengan nadi stenosis aorta yang lambat dan lemah sejak awal."
+    },
+    {
+     "text": "Tekanan akhir diastoliknya 25 milimeter merkuri, karena ruang yang tebal sulit menerima darah.",
+     "spoken": "Tekanan akhir diastoliknya dua puluh lima milimeter merkuri, karena ruang yang tebal sulit menerima darah."
+    },
+    {
+     "text": "Tekanan atrium kiri rerata 25 milimeter merkuri, dan atrium bekerja lebih keras untuk mengisi ruang yang kaku.",
+     "spoken": "Tekanan atrium kiri rerata dua puluh lima milimeter merkuri, dan atrium bekerja lebih keras untuk mengisi ruang yang kaku."
+    },
+    {
+     "text": "Elektrokardiogram biasanya menunjukkan voltase tinggi dengan perubahan gelombang T, meskipun gambarannya tidak khas.",
+     "spoken": "Elektrokardiogram biasanya menunjukkan voltase tinggi dengan perubahan gelombang te, meskipun gambarannya tidak khas."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loopnya menjulang tinggi dan sempit: tekanan besar untuk volume yang kecil.",
+     "spoken": "Loopnya menjulang tinggi dan sempit: tekanan besar untuk volume yang kecil."
+    },
+    {
+     "text": "Garis kontraktilitas sangat tegak. Masalahnya bukan tenaga, melainkan jalan keluar dan ruang.",
+     "spoken": "Garis kontraktilitas sangat tegak. Masalahnya bukan tenaga, melainkan jalan keluar dan ruang."
+    },
+    {
+     "text": "Garis pengisian melengkung curam: untuk menambah sedikit volume, tekanannya harus naik banyak.",
+     "spoken": "Garis pengisian melengkung curam: untuk menambah sedikit volume, tekanannya harus naik banyak."
+    },
+    {
+     "text": "Titik akhir diastol hanya 77 mililiter, dan volume sekuncup 57 mililiter.",
+     "spoken": "Titik akhir diastol hanya tujuh puluh tujuh mililiter, dan volume sekuncup lima puluh tujuh mililiter."
+    },
+    {
+     "text": "Sebagian besar kerja ventrikel habis untuk melawan hambatan di salurannya sendiri.",
+     "spoken": "Sebagian besar kerja ventrikel habis untuk melawan hambatan di salurannya sendiri."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima mengeluh dada tertekan dan kepala ringan saat naik tangga, kadang hampir pingsan.",
+     "spoken": "Bima mengeluh dada tertekan dan kepala ringan saat naik tangga, kadang hampir pingsan."
+    },
+    {
+     "text": "Hambatannya memberat bila isi ventrikel berkurang: berdiri mendadak, dehidrasi, mengejan, atau setelah makan besar.",
+     "spoken": "Hambatannya memberat bila isi ventrikel berkurang: berdiri mendadak, dehidrasi, mengejan, atau setelah makan besar."
+    },
+    {
+     "text": "Karena itu diuretik berlebih dan obat yang melebarkan pembuluh justru berbahaya pada keadaan ini.",
+     "spoken": "Karena itu diuretik berlebih dan obat yang melebarkan pembuluh justru berbahaya pada keadaan ini."
+    },
+    {
+     "text": "Penilaian risiko kematian mendadak dikerjakan terpisah dengan alat risiko khusus, dan defibrilator dipertimbangkan atas dasar itu, bukan atas dasar gradiennya.",
+     "spoken": "Penilaian risiko kematian mendadak dikerjakan terpisah dengan alat risiko khusus, dan defibrilator dipertimbangkan atas dasar itu, bukan atas dasar gradiennya."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Ambang yang dipakai pedoman adalah gradien lima puluh milimeter merkuri, saat istirahat atau saat diprovokasi, pada pasien yang bergejala.",
+     "spoken": "Ambang yang dipakai pedoman adalah gradien lima puluh milimeter merkuri, saat istirahat atau saat diprovokasi, pada pasien yang bergejala."
+    },
+    {
+     "text": "Terapi pertamanya beta-blocker yang tidak melebarkan pembuluh, dan bila tidak dapat diberikan, verapamil atau diltiazem.",
+     "spoken": "Terapi pertamanya beta bloker yang tidak melebarkan pembuluh, dan bila tidak dapat diberikan, verapamil atau diltiazem."
+    },
+    {
+     "text": "Bila gejala menetap, ditambahkan disopiramid, atau penghambat miosin jantung seperti mavacamten dengan pemantauan fraksi ejeksi.",
+     "spoken": "Bila gejala menetap, ditambahkan disopiramid, atau penghambat miosin jantung seperti mavacamten dengan pemantauan fraksi ejeksi."
+    },
+    {
+     "text": "Bila obat tidak cukup, sebagian septum dikurangi. Gradien turun dari 52 menjadi 10 milimeter merkuri.",
+     "spoken": "Bila obat tidak cukup, sebagian septum dikurangi. Gradien turun dari lima puluh dua menjadi sepuluh milimeter merkuri."
+    },
+    {
+     "text": "Miektomi bedah atau ablasi septal alkohol dipilih menurut anatomi, penyakit penyerta, dan risiko bedahnya, di pusat yang berpengalaman.",
+     "spoken": "Miektomi bedah atau ablasi septal alkohol dipilih menurut anatomi, penyakit penyerta, dan risiko bedahnya, di pusat yang berpengalaman."
+    }
+   ]
+  }
+ ]
+}

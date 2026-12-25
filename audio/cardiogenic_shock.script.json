@@ -1,0 +1,136 @@
+{
+ "lesson": "cardiogenic_shock",
+ "title": "Syok kardiogenik",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Ventrikel kiri melebar sampai 208 mililiter, tetapi hanya mengeluarkan 25 mililiter: fraksi ejeksi 12 persen.",
+     "spoken": "Ventrikel kiri melebar sampai dua ratus delapan mililiter, tetapi hanya mengeluarkan dua puluh lima mililiter: fraksi ejeksi dua belas persen."
+    },
+    {
+     "text": "Indeks jantungnya 1,7 liter per menit per meter persegi, dan tekanan arteri rerata 40 milimeter merkuri. Itulah syok: aliran tidak lagi cukup untuk organ.",
+     "spoken": "Indeks jantungnya satu koma tujuh liter per menit per meter persegi, dan tekanan arteri rerata empat puluh milimeter merkuri. Itulah syok: aliran tidak lagi cukup untuk organ."
+    },
+    {
+     "text": "Sisa darah yang tidak terpompa membuat ventrikel mulai diastol dengan volume yang sudah besar, dan tekanan pengisiannya 18 milimeter merkuri.",
+     "spoken": "Sisa darah yang tidak terpompa membuat ventrikel mulai diastol dengan volume yang sudah besar, dan tekanan pengisiannya delapan belas milimeter merkuri."
+    },
+    {
+     "text": "Tekanan itu diteruskan ke paru, sehingga pasien sesak sekaligus kekurangan aliran.",
+     "spoken": "Tekanan itu diteruskan ke paru, sehingga pasien sesak sekaligus kekurangan aliran."
+    },
+    {
+     "text": "Anulus mitral yang ikut melebar menambah kebocoran fungsional, dan kebocoran itu mengurangi lagi aliran yang maju.",
+     "spoken": "Anulus mitral yang ikut melebar menambah kebocoran fungsional, dan kebocoran itu mengurangi lagi aliran yang maju."
+    },
+    {
+     "text": "Tubuh menjawab dengan menyempitkan pembuluh. Jawaban itu menaikkan beban akhir, sehingga ventrikel yang lemah makin sulit mengosongkan diri.",
+     "spoken": "Tubuh menjawab dengan menyempitkan pembuluh. Jawaban itu menaikkan beban akhir, sehingga ventrikel yang lemah makin sulit mengosongkan diri."
+    },
+    {
+     "text": "Penyebab tersering adalah infark miokard akut, dan di situ membuka pembuluh yang tersumbat adalah tindakan yang menentukan.",
+     "spoken": "Penyebab tersering adalah infark miokard akut, dan di situ membuka pembuluh yang tersumbat adalah tindakan yang menentukan."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan sistolik ventrikel kiri hanya mencapai sekitar 46 milimeter merkuri.",
+     "spoken": "Tekanan sistolik ventrikel kiri hanya mencapai sekitar empat puluh enam milimeter merkuri."
+    },
+    {
+     "text": "Tekanan darah 46 per 37, dengan tekanan arteri rerata 40 milimeter merkuri.",
+     "spoken": "Tekanan darah empat puluh enam per tiga puluh tujuh, dengan tekanan arteri rerata empat puluh milimeter merkuri."
+    },
+    {
+     "text": "Ujung diastolnya tinggi, 18 milimeter merkuri, tanda ruang yang penuh sekaligus lemah.",
+     "spoken": "Ujung diastolnya tinggi, delapan belas milimeter merkuri, tanda ruang yang penuh sekaligus lemah."
+    },
+    {
+     "text": "Tekanan atrium kiri rerata 18 dan arteri pulmonalis rerata 25 milimeter merkuri.",
+     "spoken": "Tekanan atrium kiri rerata delapan belas dan arteri pulmonalis rerata dua puluh lima milimeter merkuri."
+    },
+    {
+     "text": "Sering terdengar bunyi ketiga, dan pada infark dengan komplikasi mekanis dapat muncul bising baru yang harus dicari.",
+     "spoken": "Sering terdengar bunyi ketiga, dan pada infark dengan komplikasi mekanis dapat muncul bising baru yang harus dicari."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loopnya rendah, sempit, dan jauh bergeser ke kanan.",
+     "spoken": "Loopnya rendah, sempit, dan jauh bergeser ke kanan."
+    },
+    {
+     "text": "Garis kontraktilitas hampir mendatar: itulah inti masalahnya.",
+     "spoken": "Garis kontraktilitas hampir mendatar: itulah inti masalahnya."
+    },
+    {
+     "text": "Titik akhir diastol berada di 208 mililiter dengan tekanan tinggi, sehingga menambah cairan hampir tidak menambah aliran.",
+     "spoken": "Titik akhir diastol berada di dua ratus delapan mililiter dengan tekanan tinggi, sehingga menambah cairan hampir tidak menambah aliran."
+    },
+    {
+     "text": "Luas loop, yaitu kerja sekuncup, tinggal sedikit, sedangkan kebutuhan oksigennya tetap besar.",
+     "spoken": "Luas lup, yaitu kerja sekuncup, tinggal sedikit, sedangkan kebutuhan oksigennya tetap besar."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima lemas, tangannya dingin, dan air kemihnya sedikit. Tanda-tanda itu lebih dulu muncul daripada angka tekanan darah yang jatuh.",
+     "spoken": "Bima lemas, tangannya dingin, dan air kemihnya sedikit. Tanda-tanda itu lebih dulu muncul daripada angka tekanan darah yang jatuh."
+    },
+    {
+     "text": "Stadium SCAI menyusunnya bertingkat: A berisiko, B prasyok, C syok klasik, D memburuk meskipun sudah ditangani, dan E ekstrem.",
+     "spoken": "Stadium SCAI menyusunnya bertingkat: A berisiko, B prasyok, C syok klasik, D memburuk meskipun sudah ditangani, dan E ekstrem."
+    },
+    {
+     "text": "Yang dinilai berulang adalah perfusi: kesadaran, akral, air kemih, dan laktat, bukan hanya tekanan darah sesaat.",
+     "spoken": "Yang dinilai berulang adalah perfusi: kesadaran, akral, air kemih, dan laktat, bukan hanya tekanan darah sesaat."
+    },
+    {
+     "text": "Keputusan terpenting dibuat cepat: cari dan atasi penyebabnya, sambil menyangga sirkulasi seperlunya.",
+     "spoken": "Keputusan terpenting dibuat cepat: cari dan atasi penyebabnya, sambil menyangga sirkulasi seperlunya."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Obat hanya menyangga. Inotropik menambah tenaga dengan harga kebutuhan oksigen yang naik, vasopresor menaikkan tekanan dengan harga beban akhir yang naik.",
+     "spoken": "Obat hanya menyangga. Inotropik menambah tenaga dengan harga kebutuhan oksigen yang naik, vasopresor menaikkan tekanan dengan harga beban akhir yang naik."
+    },
+    {
+     "text": "Bila penyanggaan obat tidak cukup, sokongan sirkulasi mekanis mengambil alih sebagian kerja ventrikel: indeks jantung dari 1,7 menjadi 2,2 liter per menit per meter persegi.",
+     "spoken": "Bila penyanggaan obat tidak cukup, sokongan sirkulasi mekanis mengambil alih sebagian kerja ventrikel: indeks jantung dari satu koma tujuh menjadi dua koma dua liter per menit per meter persegi."
+    },
+    {
+     "text": "Tekanan akhir diastolik turun dari 18 menjadi 13 milimeter merkuri karena ventrikel ikut dikosongkan.",
+     "spoken": "Tekanan akhir diastolik turun dari delapan belas menjadi tiga belas milimeter merkuri karena ventrikel ikut dikosongkan."
+    },
+    {
+     "text": "Alat ini membawa risikonya sendiri: perdarahan, iskemia tungkai, dan hemolisis, jadi pemasangannya diputuskan bersama tim.",
+     "spoken": "Alat ini membawa risikonya sendiri: perdarahan, iskemia tungkai, dan hemolisis, jadi pemasangannya diputuskan bersama tim."
+    },
+    {
+     "text": "Semua penyanggaan itu membeli waktu. Yang mengubah hasil akhir tetap mengatasi penyebabnya.",
+     "spoken": "Semua penyanggaan itu membeli waktu. Yang mengubah hasil akhir tetap mengatasi penyebabnya."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "lesson": "gdmt_dcm",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "gdmt_dcm.mp3",
+   "duration": 32.77
+  },
+  {
+   "chapter": "wiggers",
+   "file": "gdmt_dcm.mp3",
+   "duration": 15.28
+  },
+  {
+   "chapter": "pv",
+   "file": "gdmt_dcm.mp3",
+   "duration": 16.42
+  },
+  {
+   "chapter": "bima",
+   "file": "gdmt_dcm.mp3",
+   "duration": 18.99
+  },
+  {
+   "chapter": "end",
+   "file": "gdmt_dcm.mp3",
+   "duration": 7.23
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.71,
+   "text": "Pada kardiomiopati dilatasi, sasaran terapi adalah ototnya sendiri: menghentikan pelebaran, lalu membalikkannya.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 7.13,
+   "end": 17.66,
+   "text": "Volume akhir diastol turun dari 285 menjadi 243 mililiter, dan fraksi ejeksi naik dari 23 menjadi 29 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 18.08,
+   "end": 24.6,
+   "text": "Anulus mitral ikut mengecil, sehingga regurgitasi fungsional turun dari 48 menjadi 31 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 25.02,
+   "end": 31.87,
+   "text": "Beban ventrikel kanan ikut berkurang karena tekanan paru rerata turun dari 30 menjadi 24 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 32.95,
+   "end": 38.65,
+   "text": "Sebelum terapi, gelombang v pada garis hijau tinggi dan tekanan atrium kiri 16 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 39.07,
+   "end": 42.89,
+   "text": "Sesudahnya gelombang v mengecil dan tekanannya 11 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 43.31,
+   "end": 47.15,
+   "text": "Tekanan akhir diastolik ventrikel turun dari 16 menjadi 12.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 48.23,
+   "end": 50.19,
+   "text": "Loop sebelum terapi jauh ke kanan dan pendek.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 50.61,
+   "end": 57.22,
+   "text": "Sesudah terapi ia bergeser ke kiri, dan aliran maju naik dari 3,3 menjadi 3,8 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 57.64,
+   "end": 63.57,
+   "text": "Kemiringan garis kontraktilitas bertambah: ototnya benar-benar membaik, bukan sekadar bebannya berkurang.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 64.65,
+   "end": 68.55,
+   "text": "Keluhan Bima berkurang, tetapi perbaikannya datang dalam hitungan bulan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 68.97,
+   "end": 75.38,
+   "text": "Penyebab yang bisa dihentikan harus dihentikan, misalnya alkohol, dan keluarga dekat diperiksa bila penyebabnya keturunan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 75.8,
+   "end": 82.56,
+   "text": "Terapi diteruskan meskipun fraksi ejeksi sudah kembali baik: menghentikannya sering membuat ventrikel melebar lagi.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 83.64,
+   "end": 89.79,
+   "text": "Pada otot yang melebar, obat bukan hanya meredakan gejala. Ia mengubah bentuk ventrikel bila diberikan cukup lama.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

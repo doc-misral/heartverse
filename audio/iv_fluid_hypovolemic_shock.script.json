@@ -1,0 +1,84 @@
+{
+ "lesson": "iv_fluid_hypovolemic_shock",
+ "title": "Cairan kristaloid",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada syok hipovolemik, yang pertama dikembalikan adalah isi pembuluh darah.",
+     "spoken": "Pada syok hipovolemik, yang pertama dikembalikan adalah isi pembuluh darah."
+    },
+    {
+     "text": "Cairan kristaloid menaikkan pengisian dari 55 menjadi 98 mililiter dan volume sekuncup dari 22 menjadi 48.",
+     "spoken": "Cairan kristaloid menaikkan pengisian dari lima puluh lima menjadi sembilan puluh delapan mililiter dan volume sekuncup dari dua puluh dua menjadi empat puluh delapan."
+    },
+    {
+     "text": "Indeks jantung naik menjadi 3 liter per menit per meter persegi, dan laju turun menjadi 118 kali per menit.",
+     "spoken": "Indeks jantung naik menjadi tiga liter per menit per meter persegi, dan laju turun menjadi seratus delapan belas kali per menit."
+    },
+    {
+     "text": "Tetapi cairan ini tidak membawa oksigen, dan dalam jumlah besar ia mengencerkan darah serta faktor pembekuan.",
+     "spoken": "Tetapi cairan ini tidak membawa oksigen, dan dalam jumlah besar ia mengencerkan darah serta faktor pembekuan."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan akhir diastolik naik dari 2 menjadi 5 milimeter merkuri.",
+     "spoken": "Tekanan akhir diastolik naik dari dua menjadi lima milimeter merkuri."
+    },
+    {
+     "text": "Tekanan nadi melebar dari 19 menjadi 36 milimeter merkuri: tanda isi yang kembali.",
+     "spoken": "Tekanan nadi melebar dari sembilan belas menjadi tiga puluh enam milimeter merkuri: tanda isi yang kembali."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Titik akhir diastol bergeser ke kanan menjadi 98 mililiter.",
+     "spoken": "Titik akhir diastol bergeser ke kanan menjadi sembilan puluh delapan mililiter."
+    },
+    {
+     "text": "Loop melebar kembali tanpa mengubah kontraktilitas sedikit pun.",
+     "spoken": "Lup melebar kembali tanpa mengubah kontraktilitas sedikit pun."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima mulai hangat dan tidak lagi berkunang-kunang.",
+     "spoken": "Bima mulai hangat dan tidak lagi berkunang-kunang."
+    },
+    {
+     "text": "Pada perdarahan hebat, cairan diberikan terbatas sambil menyiapkan darah, karena mengejar tekanan darah dengan kristaloid justru memperburuk pembekuan.",
+     "spoken": "Pada perdarahan hebat, cairan diberikan terbatas sambil menyiapkan darah, karena mengejar tekanan darah dengan kristaloid justru memperburuk pembekuan."
+    },
+    {
+     "text": "Yang terpenting tetap menghentikan sumber perdarahannya.",
+     "spoken": "Yang terpenting tetap menghentikan sumber perdarahannya."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Kristaloid mengembalikan isi. Darah mengembalikan isi sekaligus pembawa oksigen.",
+     "spoken": "Kristaloid mengembalikan isi. Darah mengembalikan isi sekaligus pembawa oksigen."
+    }
+   ]
+  }
+ ]
+}

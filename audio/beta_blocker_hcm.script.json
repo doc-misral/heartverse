@@ -1,0 +1,84 @@
+{
+ "lesson": "beta_blocker_hcm",
+ "title": "Beta-blocker pada kardiomiopati hipertrofik",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Obstruksi di sini lahir dari dua hal: septum yang tebal dan aliran yang terlalu deras.",
+     "spoken": "Obstruksi di sini lahir dari dua hal: septum yang tebal dan aliran yang terlalu deras."
+    },
+    {
+     "text": "Beta-blocker tidak menipiskan septum. Yang diredamnya aliran deras itu, dengan melemahkan kontraksi dan memperlambat denyut.",
+     "spoken": "Beta bloker tidak menipiskan septum. Yang diredamnya aliran deras itu, dengan melemahkan kontraksi dan memperlambat denyut."
+    },
+    {
+     "text": "Karena daya seretnya berkurang, daun mitral tersedot lebih sedikit: gradien turun dari 52 menjadi 36 milimeter merkuri.",
+     "spoken": "Karena daya seretnya berkurang, daun mitral tersedot lebih sedikit: gradien turun dari lima puluh dua menjadi tiga puluh enam milimeter merkuri."
+    },
+    {
+     "text": "Denyut yang turun dari 74 menjadi 62 kali per menit juga memberi waktu lebih panjang untuk mengisi ruang yang kaku.",
+     "spoken": "Denyut yang turun dari tujuh puluh empat menjadi enam puluh dua kali per menit juga memberi waktu lebih panjang untuk mengisi ruang yang kaku."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Puncak tekanan ventrikel kiri menurun, dan jarak terhadap garis aorta menyempit.",
+     "spoken": "Puncak tekanan ventrikel kiri menurun, dan jarak terhadap garis aorta menyempit."
+    },
+    {
+     "text": "Tekanan darah menjadi 91 per 59 milimeter merkuri. Yang dipakai adalah beta-blocker yang tidak melebarkan pembuluh.",
+     "spoken": "Tekanan darah menjadi sembilan puluh satu per lima puluh sembilan milimeter merkuri. Yang dipakai adalah beta bloker yang tidak melebarkan pembuluh."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop menjadi lebih rendah: puncak tekanannya turun dengan volume sekuncup 58 mililiter.",
+     "spoken": "Lup menjadi lebih rendah: puncak tekanannya turun dengan volume sekuncup lima puluh delapan mililiter."
+    },
+    {
+     "text": "Garis kontraktilitas sedikit melandai. Inilah yang dicari, bukan efek samping.",
+     "spoken": "Garis kontraktilitas sedikit melandai. Inilah yang dicari, bukan efek samping."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima lebih tahan beraktivitas karena gradiennya tidak melonjak setiap kali ia bergerak.",
+     "spoken": "Bima lebih tahan beraktivitas karena gradiennya tidak melonjak setiap kali ia bergerak."
+    },
+    {
+     "text": "Dosisnya dinaikkan sampai maksimum yang ditoleransi, dengan memantau denyut dan tekanan darah.",
+     "spoken": "Dosisnya dinaikkan sampai maksimum yang ditoleransi, dengan memantau denyut dan tekanan darah."
+    },
+    {
+     "text": "Bila beta-blocker tidak dapat diberikan, verapamil atau diltiazem menjadi penggantinya.",
+     "spoken": "Bila beta bloker tidak dapat diberikan, verapamil atau diltiazem menjadi penggantinya."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Obat ini mengurangi hambatan tanpa menyentuh ototnya, jadi penyakitnya tetap ada dan tetap dipantau.",
+     "spoken": "Obat ini mengurangi hambatan tanpa menyentuh ototnya, jadi penyakitnya tetap ada dan tetap dipantau."
+    }
+   ]
+  }
+ ]
+}

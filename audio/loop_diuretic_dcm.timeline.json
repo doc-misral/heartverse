@@ -1,0 +1,138 @@
+{
+ "lesson": "loop_diuretic_dcm",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "loop_diuretic_dcm.mp3",
+   "duration": 23.08
+  },
+  {
+   "chapter": "wiggers",
+   "file": "loop_diuretic_dcm.mp3",
+   "duration": 7.42
+  },
+  {
+   "chapter": "pv",
+   "file": "loop_diuretic_dcm.mp3",
+   "duration": 14.71
+  },
+  {
+   "chapter": "bima",
+   "file": "loop_diuretic_dcm.mp3",
+   "duration": 12.87
+  },
+  {
+   "chapter": "end",
+   "file": "loop_diuretic_dcm.mp3",
+   "duration": 5.64
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.94,
+   "text": "Pada kardiomiopati dilatasi, kongesti datang dari ventrikel yang penuh dan atrium yang bertekanan tinggi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.36,
+   "end": 10.41,
+   "text": "Diuretik loop mengeluarkan natrium dan air, sehingga volume yang beredar berkurang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 10.83,
+   "end": 15.15,
+   "text": "Tekanan atrium kiri turun dari 16 menjadi 13 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 15.57,
+   "end": 22.18,
+   "text": "Karena ventrikel sedikit mengecil, kebocoran mitral fungsional ikut turun dari 48 menjadi 50 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 23.26,
+   "end": 26.81,
+   "text": "Tekanan akhir diastolik sebelum terapi 16 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 27.23,
+   "end": 29.6,
+   "text": "Sesudahnya 13 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 30.68,
+   "end": 34.49,
+   "text": "Titik B sebelum terapi berada di 285 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 34.91,
+   "end": 38.1,
+   "text": "Sesudah diuretik, 269 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 38.52,
+   "end": 44.31,
+   "text": "Harganya terlihat di sini: curah jantung efektif berubah dari 3,3 menjadi 3 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 45.39,
+   "end": 47.95,
+   "text": "Napas Bima lebih lega dan bengkak kakinya berkurang.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 48.37,
+   "end": 53.02,
+   "text": "Tekanan darahnya sudah rendah sejak awal, jadi diuretik di sini dititrasi hati-hati.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 53.44,
+   "end": 57.18,
+   "text": "Yang dipantau: berat badan, tekanan darah, fungsi ginjal, dan kalium.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 58.26,
+   "end": 62.82,
+   "text": "Diuretik membuat pasien nyaman. Yang mengubah perjalanan penyakit tetap terapi dasar.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

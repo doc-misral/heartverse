@@ -1,0 +1,92 @@
+{
+ "lesson": "diuretic",
+ "title": "Diuretik",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Darah tertahan di atrium kiri dan tekanannya diteruskan ke paru. Tubuh juga menahan garam dan air, sehingga bendungan bertambah.",
+     "spoken": "Darah tertahan di atrium kiri dan tekanannya diteruskan ke paru. Tubuh juga menahan garam dan air, sehingga bendungan bertambah."
+    },
+    {
+     "text": "Diuretik bekerja di ginjal: natrium dan air keluar lewat urine, volume darah yang beredar berkurang.",
+     "spoken": "Diuretik bekerja di ginjal: natrium dan air keluar lewat urine, volume darah yang beredar berkurang."
+    },
+    {
+     "text": "Aliran balik vena menurun, tekanan atrium kiri lebih rendah, bendungan mereda.",
+     "spoken": "Aliran balik vena menurun, tekanan atrium kiri lebih rendah, bendungan mereda."
+    },
+    {
+     "text": "Tetapi bukaan katup mitral sama sekali tidak berubah.",
+     "spoken": "Tetapi bukaan katup mitral sama sekali tidak berubah."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum terapi, tekanan atrium kiri sekitar 18 milimeter merkuri.",
+     "spoken": "Sebelum terapi, tekanan atrium kiri sekitar delapan belas milimeter merkuri."
+    },
+    {
+     "text": "Setelah diuretik, garis hijau turun menjadi sekitar 15.",
+     "spoken": "Setelah diuretik, garis hijau turun menjadi sekitar lima belas."
+    },
+    {
+     "text": "Gradien turun sedikit, dari 14 menjadi 12, tetapi jarak kedua garis tetap ada karena katupnya masih sempit.",
+     "spoken": "Gradien turun sedikit, dari empat belas menjadi dua belas, tetapi jarak kedua garis tetap ada karena katupnya masih sempit."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Titik B bergeser ke kiri: volume akhir diastol turun dari 109 menjadi 100 mililiter.",
+     "spoken": "Titik B bergeser ke kiri: volume akhir diastol turun dari seratus sembilan menjadi seratus mililiter."
+    },
+    {
+     "text": "Loop sedikit menyempit dan volume sekuncup turun dari 58 menjadi 53 mililiter.",
+     "spoken": "Lup sedikit menyempit dan volume sekuncup turun dari lima puluh delapan menjadi lima puluh tiga mililiter."
+    },
+    {
+     "text": "Inilah pertukarannya: tekanan paru turun, tetapi pengisian ventrikel ikut berkurang. Kontraktilitasnya sendiri tidak berubah.",
+     "spoken": "Inilah pertukarannya: tekanan paru turun, tetapi pengisian ventrikel ikut berkurang. Kontraktilitasnya sendiri tidak berubah."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Napas Bima lebih lega, kongesti paru berkurang, dan ia bisa tidur lebih datar.",
+     "spoken": "Napas Bima lebih lega, kongesti paru berkurang, dan ia bisa tidur lebih datar."
+    },
+    {
+     "text": "Bila berlebihan, volume turun terlalu jauh: curah jantung menurun dan ia bisa pusing atau lemas.",
+     "spoken": "Bila berlebihan, volume turun terlalu jauh: curah jantung menurun dan ia bisa pusing atau lemas."
+    },
+    {
+     "text": "Karena itu berat badan, tekanan darah, fungsi ginjal, kalium, dan natrium dipantau. Diuretik meredakan gejala, bukan memperbaiki katup.",
+     "spoken": "Karena itu berat badan, tekanan darah, fungsi ginjal, kalium, dan natrium dipantau. Diuretik meredakan gejala, bukan memperbaiki katup."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Diuretik mengurangi bendungan di belakang katup. Dosis yang tepat melegakan napas tanpa mengorbankan curah jantung.",
+     "spoken": "Diuretik mengurangi bendungan di belakang katup. Dosis yang tepat melegakan napas tanpa mengorbankan curah jantung."
+    }
+   ]
+  }
+ ]
+}

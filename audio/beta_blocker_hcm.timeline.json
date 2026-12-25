@@ -1,0 +1,130 @@
+{
+ "lesson": "beta_blocker_hcm",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "beta_blocker_hcm.mp3",
+   "duration": 29.48
+  },
+  {
+   "chapter": "wiggers",
+   "file": "beta_blocker_hcm.mp3",
+   "duration": 13.42
+  },
+  {
+   "chapter": "pv",
+   "file": "beta_blocker_hcm.mp3",
+   "duration": 10.93
+  },
+  {
+   "chapter": "bima",
+   "file": "beta_blocker_hcm.mp3",
+   "duration": 16.39
+  },
+  {
+   "chapter": "end",
+   "file": "beta_blocker_hcm.mp3",
+   "duration": 6.54
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.12,
+   "text": "Obstruksi di sini lahir dari dua hal: septum yang tebal dan aliran yang terlalu deras.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 5.54,
+   "end": 12.26,
+   "text": "Beta-blocker tidak menipiskan septum. Yang diredamnya aliran deras itu, dengan melemahkan kontraksi dan memperlambat denyut.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.68,
+   "end": 20.82,
+   "text": "Karena daya seretnya berkurang, daun mitral tersedot lebih sedikit: gradien turun dari 52 menjadi 36 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 21.24,
+   "end": 28.58,
+   "text": "Denyut yang turun dari 74 menjadi 62 kali per menit juga memberi waktu lebih panjang untuk mengisi ruang yang kaku.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 29.66,
+   "end": 33.77,
+   "text": "Puncak tekanan ventrikel kiri menurun, dan jarak terhadap garis aorta menyempit.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 34.19,
+   "end": 42.0,
+   "text": "Tekanan darah menjadi 91 per 59 milimeter merkuri. Yang dipakai adalah beta-blocker yang tidak melebarkan pembuluh.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 43.08,
+   "end": 48.46,
+   "text": "Loop menjadi lebih rendah: puncak tekanannya turun dengan volume sekuncup 58 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 48.88,
+   "end": 52.93,
+   "text": "Garis kontraktilitas sedikit melandai. Inilah yang dicari, bukan efek samping.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 54.01,
+   "end": 58.71,
+   "text": "Bima lebih tahan beraktivitas karena gradiennya tidak melonjak setiap kali ia bergerak.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 59.13,
+   "end": 64.21,
+   "text": "Dosisnya dinaikkan sampai maksimum yang ditoleransi, dengan memantau denyut dan tekanan darah.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 64.63,
+   "end": 69.32,
+   "text": "Bila beta-blocker tidak dapat diberikan, verapamil atau diltiazem menjadi penggantinya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 70.4,
+   "end": 75.86,
+   "text": "Obat ini mengurangi hambatan tanpa menyentuh ototnya, jadi penyakitnya tetap ada dan tetap dipantau.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

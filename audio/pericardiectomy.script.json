@@ -1,0 +1,96 @@
+{
+ "lesson": "pericardiectomy",
+ "title": "Perikardiektomi",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Jalannya tindakan",
+   "cues": [
+    {
+     "text": "Yang membatasi adalah kantong yang menebal, jadi yang harus dihilangkan adalah kantong itu sendiri.",
+     "spoken": "Yang membatasi adalah kantong yang menebal, jadi yang harus dihilangkan adalah kantong itu sendiri."
+    },
+    {
+     "text": "Dada dibuka, lalu kantong yang tebal dipisahkan dari permukaan jantung. Bagian yang berkapur paling sulit dilepaskan.",
+     "spoken": "Dada dibuka, lalu kantong yang tebal dipisahkan dari permukaan jantung. Bagian yang berkapur paling sulit dilepaskan."
+    },
+    {
+     "text": "Kupasan dimulai dari ventrikel kiri, supaya pengisian sisi kiri lebih dulu bebas.",
+     "spoken": "Kupasan dimulai dari ventrikel kiri, supaya pengisian sisi kiri lebih dulu bebas."
+    },
+    {
+     "text": "Lalu dilanjutkan ke ventrikel kanan dan alur masuknya, sejauh yang aman dikerjakan.",
+     "spoken": "Lalu dilanjutkan ke ventrikel kanan dan alur masuknya, sejauh yang aman dikerjakan."
+    },
+    {
+     "text": "Batas pengisian hilang: ventrikel kiri terisi dari 84 menjadi 130 mililiter.",
+     "spoken": "Batas pengisian hilang: ventrikel kiri terisi dari delapan puluh empat menjadi seratus tiga puluh mililiter."
+    },
+    {
+     "text": "Bendungan di leher dan perut mereda setelah aliran balik vena tidak lagi tertahan.",
+     "spoken": "Bendungan di leher dan perut mereda setelah aliran balik vena tidak lagi tertahan."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum operasi, tekanan diastolik turun tajam lalu mendatar di 19 milimeter merkuri.",
+     "spoken": "Sebelum operasi, tekanan diastolik turun tajam lalu mendatar di sembilan belas milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya pola itu hilang dan tekanan akhir diastolik menjadi 10 milimeter merkuri.",
+     "spoken": "Sesudahnya pola itu hilang dan tekanan akhir diastolik menjadi sepuluh milimeter merkuri."
+    },
+    {
+     "text": "Tekanan atrium kanan rerata turun dari 14 menjadi 3 milimeter merkuri.",
+     "spoken": "Tekanan atrium kanan rerata turun dari empat belas menjadi tiga milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop melebar kembali: volume sekuncup dari 43 menjadi 78 mililiter.",
+     "spoken": "Lup melebar kembali: volume sekuncup dari empat puluh tiga menjadi tujuh puluh delapan mililiter."
+    },
+    {
+     "text": "Garis pengisian yang tadi hampir tegak kembali melandai, karena tidak ada lagi dinding kaku di luarnya.",
+     "spoken": "Garis pengisian yang tadi hampir tegak kembali melandai, karena tidak ada lagi dinding kaku di luarnya."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Curah jantung naik dari 4,1 menjadi 5,8 liter per menit, dan Bima tidak lagi merasa perutnya penuh.",
+     "spoken": "Curah jantung naik dari empat koma satu menjadi lima koma delapan liter per menit, dan Bima tidak lagi merasa perutnya penuh."
+    },
+    {
+     "text": "Pemulihannya bertahap, kadang berminggu-minggu sampai berbulan-bulan, karena otot jantung perlu waktu menyesuaikan diri.",
+     "spoken": "Pemulihannya bertahap, kadang berminggu-minggu sampai berbulan-bulan, karena otot jantung perlu waktu menyesuaikan diri."
+    },
+    {
+     "text": "Operasi ini berisiko tinggi, dan hasilnya lebih baik bila dikerjakan sebelum penyakitnya terlalu lanjut.",
+     "spoken": "Operasi ini berisiko tinggi, dan hasilnya lebih baik bila dikerjakan sebelum penyakitnya terlalu lanjut."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Pada konstriksi, obat hanya meringankan bendungan. Yang mengubah jalannya penyakit adalah mengupas kantongnya.",
+     "spoken": "Pada konstriksi, obat hanya meringankan bendungan. Yang mengubah jalannya penyakit adalah mengupas kantongnya."
+    }
+   ]
+  }
+ ]
+}

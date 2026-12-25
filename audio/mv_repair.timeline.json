@@ -1,0 +1,162 @@
+{
+ "lesson": "mv_repair",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "mv_repair.mp3",
+   "duration": 38.64
+  },
+  {
+   "chapter": "wiggers",
+   "file": "mv_repair.mp3",
+   "duration": 14.36
+  },
+  {
+   "chapter": "pv",
+   "file": "mv_repair.mp3",
+   "duration": 35.47
+  },
+  {
+   "chapter": "bima",
+   "file": "mv_repair.mp3",
+   "duration": 22.96
+  },
+  {
+   "chapter": "end",
+   "file": "mv_repair.mp3",
+   "duration": 9.05
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 7.96,
+   "text": "Pada regurgitasi mitral primer, masalahnya terletak pada daun dan tali katup: prolaps, tali yang putus, atau anulus yang melebar.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 8.38,
+   "end": 15.92,
+   "text": "Melalui bedah jantung terbuka, bagian daun yang berlebih dipotong, lalu tepinya dijahit kembali. Perhatikan celah di daun posterior yang menutup.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 16.34,
+   "end": 23.39,
+   "text": "Setelah itu cincin anuloplasti dipasang melingkari anulus, sehingga anulus mengecil dan kedua daun bertemu pada bidang yang sama.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 23.81,
+   "end": 29.05,
+   "text": "Katup asli dipertahankan. Fraksi regurgitasi turun dari 52 menjadi 5 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 29.47,
+   "end": 37.74,
+   "text": "Tekanan atrium kiri turun dari 9 menjadi 5 milimeter merkuri, dan tekanan arteri pulmonalis dari 27 menjadi 21.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 38.82,
+   "end": 43.14,
+   "text": "Sebelum tindakan, gelombang v pada garis hijau menjulang tinggi sepanjang sistol.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 43.56,
+   "end": 47.95,
+   "text": "Setelah daun katup bertemu rapat, gelombang v mengecil dan garis hijau kembali tenang.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 48.37,
+   "end": 52.1,
+   "text": "Murmur holosistolik di apeks menghilang atau tinggal sisa yang ringan.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 53.18,
+   "end": 59.47,
+   "text": "Sebelum tindakan, sisi kiri loop tidak tegak, karena darah sudah keluar ke atrium sebelum katup aorta terbuka.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 59.89,
+   "end": 66.65,
+   "text": "Setelah perbaikan, fase kontraksi isovolumetrik kembali tegak: seluruh isi ventrikel hanya punya satu jalan keluar.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 67.07,
+   "end": 77.07,
+   "text": "Volume sekuncup total turun dari 127 menjadi 74 mililiter, tetapi yang maju ke tubuh naik dari 61 menjadi 70 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 77.49,
+   "end": 87.57,
+   "text": "Fraksi ejeksi turun dari 63 menjadi 42 persen. Ini bukan kemunduran: angka sebelumnya dibesarkan oleh jalan keluar yang mudah ke atrium.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 88.65,
+   "end": 93.24,
+   "text": "Kemampuan Bima beraktivitas membaik, dan risiko gagal jantung di kemudian hari berkurang.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 93.66,
+   "end": 99.69,
+   "text": "Karena katup aslinya dipertahankan, ia tidak memerlukan antikoagulan seumur hidup seperti pada katup mekanik.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 100.11,
+   "end": 110.53,
+   "text": "Pedoman katup 2025 mengutamakan perbaikan daripada penggantian bila hasilnya diperkirakan tahan lama, dan menganjurkan tindakan dikerjakan di pusat yang berpengalaman.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 111.61,
+   "end": 119.58,
+   "text": "Perbaikan katup menutup jalan pintas ke atrium. Fraksi ejeksi yang turun setelahnya adalah angka yang jujur, bukan tanda operasi yang gagal.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

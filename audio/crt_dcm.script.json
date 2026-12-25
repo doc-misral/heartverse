@@ -1,0 +1,88 @@
+{
+ "lesson": "crt_dcm",
+ "title": "Terapi resinkronisasi jantung",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Prosedur dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada kardiomiopati dilatasi, hantaran listrik sering ikut terganggu sehingga QRS melebar.",
+     "spoken": "Pada kardiomiopati dilatasi, hantaran listrik sering ikut terganggu sehingga ki er es melebar."
+    },
+    {
+     "text": "Dinding yang berkontraksi bergantian membuat ventrikel yang sudah melebar makin tidak efisien.",
+     "spoken": "Dinding yang berkontraksi bergantian membuat ventrikel yang sudah melebar makin tidak efisien."
+    },
+    {
+     "text": "Tiga sadapan dipasang, satu di antaranya melewati sinus koronarius ke dinding samping ventrikel kiri.",
+     "spoken": "Tiga sadapan dipasang, satu di antaranya melewati sinus koronarius ke dinding samping ventrikel kiri."
+    },
+    {
+     "text": "Setelah dipacu bersama, fraksi ejeksi naik dari 23 menjadi 23 persen.",
+     "spoken": "Setelah dipacu bersama, fraksi ejeksi naik dari dua puluh tiga menjadi dua puluh tiga persen."
+    },
+    {
+     "text": "Kedua daun mitral kembali bertemu lebih baik: regurgitasi fungsional turun dari 48 menjadi 35 persen.",
+     "spoken": "Kedua daun mitral kembali bertemu lebih baik: regurgitasi fungsional turun dari empat puluh delapan menjadi tiga puluh lima persen."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Gelombang v yang tinggi adalah tanda kebocoran mitral fungsional.",
+     "spoken": "Gelombang v yang tinggi adalah tanda kebocoran mitral fungsional."
+    },
+    {
+     "text": "Setelah resinkronisasi gelombang v mengecil dan tekanan atrium kiri menjadi 14 milimeter merkuri.",
+     "spoken": "Setelah resinkronisasi gelombang ve mengecil dan tekanan atrium kiri menjadi empat belas milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop sebelum tindakan lebar, pendek, dan sisinya melandai.",
+     "spoken": "Lup sebelum tindakan lebar, pendek, dan sisinya melandai."
+    },
+    {
+     "text": "Sesudahnya lebih tegak, dan curah jantung efektif naik dari 3,3 menjadi 3,9 liter per menit.",
+     "spoken": "Sesudahnya lebih tegak, dan curah jantung efektif naik dari tiga koma tiga menjadi tiga koma sembilan liter per menit."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima lebih kuat beraktivitas, dan bersama terapi dasar perbaikannya saling menguatkan.",
+     "spoken": "Bima lebih kuat beraktivitas, dan bersama terapi dasar perbaikannya saling menguatkan."
+    },
+    {
+     "text": "Resinkronisasi dipertimbangkan setelah terapi dasar optimal, bukan menggantikannya.",
+     "spoken": "Resinkronisasi dipertimbangkan setelah terapi dasar optimal, bukan menggantikannya."
+    },
+    {
+     "text": "Bila risiko aritmia tinggi, alatnya dipilih yang sekaligus berfungsi sebagai defibrilator.",
+     "spoken": "Bila risiko aritmia tinggi, alatnya dipilih yang sekaligus berfungsi sebagai defibrilator."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Memperbaiki waktu kontraksi memperbaiki bentuk, dan bentuk yang lebih baik mengurangi kebocoran.",
+     "spoken": "Memperbaiki waktu kontraksi memperbaiki bentuk, dan bentuk yang lebih baik mengurangi kebocoran."
+    }
+   ]
+  }
+ ]
+}

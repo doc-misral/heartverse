@@ -1,0 +1,84 @@
+{
+ "lesson": "loop_diuretic_hfpef",
+ "title": "Diuretik loop",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada fraksi ejeksi terjaga, keluhan juga datang dari tekanan pengisian yang tinggi.",
+     "spoken": "Pada fraksi ejeksi terjaga, keluhan juga datang dari tekanan pengisian yang tinggi."
+    },
+    {
+     "text": "Diuretik mengeluarkan natrium dan air, sehingga volume yang beredar berkurang.",
+     "spoken": "Diuretik mengeluarkan natrium dan air, sehingga volume yang beredar berkurang."
+    },
+    {
+     "text": "Tekanan akhir diastolik turun dari 33 menjadi 27 milimeter merkuri.",
+     "spoken": "Tekanan akhir diastolik turun dari tiga puluh tiga menjadi dua puluh tujuh milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum terapi, tekanan atrium kiri rerata 32 milimeter merkuri.",
+     "spoken": "Sebelum terapi, tekanan atrium kiri rerata tiga puluh dua milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya 27, dan tekanan arteri pulmonalis rerata dari 46 menjadi 38.",
+     "spoken": "Sesudahnya dua puluh tujuh, dan tekanan arteri pulmonalis rerata dari empat puluh enam menjadi tiga puluh delapan."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis pengisian pasif yang curam inilah masalahnya: sedikit volume, banyak tekanan.",
+     "spoken": "Garis pengisian pasif yang curam inilah masalahnya: sedikit volume, banyak tekanan."
+    },
+    {
+     "text": "Setelah volume berkurang, titik B bergeser ke kiri pada garis yang sama.",
+     "spoken": "Setelah volume berkurang, titik be bergeser ke kiri pada garis yang sama."
+    },
+    {
+     "text": "Karena garisnya curam, sedikit saja berlebihan membuat volume sekuncup jatuh: di sini dari 43 menjadi 39 mililiter.",
+     "spoken": "Karena garisnya curam, sedikit saja berlebihan membuat volume sekuncup jatuh: di sini dari empat puluh tiga menjadi tiga puluh sembilan mililiter."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Napas Bima lebih lega dan bengkak kakinya berkurang.",
+     "spoken": "Napas Bima lebih lega dan bengkak kakinya berkurang."
+    },
+    {
+     "text": "Tetapi bila terlalu kering, tekanan darahnya turun dan ia pusing saat berdiri, karena ventrikel yang kaku sangat bergantung pada volume.",
+     "spoken": "Tetapi bila terlalu kering, tekanan darahnya turun dan ia pusing saat berdiri, karena ventrikel yang kaku sangat bergantung pada volume."
+    },
+    {
+     "text": "Karena itu diuretik di sini dititrasi lebih hati-hati daripada pada fraksi ejeksi yang menurun.",
+     "spoken": "Karena itu diuretik di sini dititrasi lebih hati-hati daripada pada fraksi ejeksi yang menurun."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Tujuannya membuat pasien kering tanpa membuatnya kosong.",
+     "spoken": "Tujuannya membuat pasien kering tanpa membuatnya kosong."
+    }
+   ]
+  }
+ ]
+}

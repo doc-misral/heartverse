@@ -1,0 +1,130 @@
+{
+ "lesson": "inotrope",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "inotrope.mp3",
+   "duration": 20.39
+  },
+  {
+   "chapter": "wiggers",
+   "file": "inotrope.mp3",
+   "duration": 15.64
+  },
+  {
+   "chapter": "pv",
+   "file": "inotrope.mp3",
+   "duration": 9.79
+  },
+  {
+   "chapter": "bima",
+   "file": "inotrope.mp3",
+   "duration": 14.95
+  },
+  {
+   "chapter": "end",
+   "file": "inotrope.mp3",
+   "duration": 4.09
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 3.3,
+   "text": "Pada syok kardiogenik, yang kurang adalah tenaga kontraksi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 3.72,
+   "end": 14.25,
+   "text": "Inotropik menambah tenaga itu: volume sekuncup naik dari 25 menjadi 34 mililiter dan indeks jantung dari 1,7 menjadi 2,4.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 14.67,
+   "end": 19.49,
+   "text": "Tetapi otot yang dipacu memerlukan lebih banyak oksigen, padahal pasokannya sedang terbatas.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 20.57,
+   "end": 25.27,
+   "text": "Tekanan arteri rerata naik dari 40 menjadi 57 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 25.69,
+   "end": 30.4,
+   "text": "Laju naik menjadi 136 kali per menit, dan itu bagian dari harganya.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 30.82,
+   "end": 35.13,
+   "text": "Aritmia juga lebih mudah muncul, sehingga pemantauan irama harus berjalan terus.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 36.21,
+   "end": 39.89,
+   "text": "Garis kontraktilitas menjadi lebih tegak: itulah cara kerjanya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 40.31,
+   "end": 44.92,
+   "text": "Luas loop membesar, dan luas itu sebanding dengan kerja serta kebutuhan oksigen ventrikel.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 46.0,
+   "end": 50.33,
+   "text": "Akral Bima menghangat dan air kemihnya mulai keluar lagi, tanda perfusinya membaik.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 50.75,
+   "end": 55.65,
+   "text": "Dosisnya dibuat sekecil dan sesingkat mungkin, lalu diturunkan begitu penyebabnya tertangani.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 56.07,
+   "end": 59.87,
+   "text": "Pemakaian lama justru memperburuk, karena otot yang sudah sakit terus dipacu.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 60.95,
+   "end": 63.96,
+   "text": "Inotropik membeli waktu. Ia bukan terapi penyakitnya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

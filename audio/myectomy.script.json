@@ -1,0 +1,92 @@
+{
+ "lesson": "myectomy",
+ "title": "Miektomi septal",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Jalannya tindakan",
+   "cues": [
+    {
+     "text": "Bila obat tidak cukup dan gradiennya lima puluh milimeter merkuri atau lebih, otot yang menonjol itu yang dikurangi.",
+     "spoken": "Bila obat tidak cukup dan gradiennya lima puluh milimeter merkuri atau lebih, otot yang menonjol itu yang dikurangi."
+    },
+    {
+     "text": "Melalui bedah jantung terbuka, aorta dibuka dan saluran keluar dicapai dari atas, melewati katup aorta.",
+     "spoken": "Melalui bedah jantung terbuka, aorta dibuka dan saluran keluar dicapai dari atas, melewati katup aorta."
+    },
+    {
+     "text": "Sebagian otot septum yang menonjol dipotong. Perhatikan pita otot yang menipis dan salurannya yang melebar.",
+     "spoken": "Sebagian otot septum yang menonjol dipotong. Perhatikan pita otot yang menipis dan salurannya yang melebar."
+    },
+    {
+     "text": "Karena salurannya lapang, daun mitral tidak lagi tersedot, dan kebocoran yang disebabkannya ikut hilang.",
+     "spoken": "Karena salurannya lapang, daun mitral tidak lagi tersedot, dan kebocoran yang disebabkannya ikut hilang."
+    },
+    {
+     "text": "Luas saluran keluar menjadi 3,5 sentimeter persegi dengan gradien 10 milimeter merkuri.",
+     "spoken": "Luas saluran keluar menjadi tiga koma lima sentimeter persegi dengan gradien sepuluh milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum operasi, puncak tekanan ventrikel kiri jauh di atas aorta dengan gradien 52 milimeter merkuri.",
+     "spoken": "Sebelum operasi, puncak tekanan ventrikel kiri jauh di atas aorta dengan gradien lima puluh dua milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya kedua garis hampir berimpit selama ejeksi.",
+     "spoken": "Sesudahnya kedua garis hampir berimpit selama ejeksi."
+    },
+    {
+     "text": "Tekanan darah menjadi 121 per 74 milimeter merkuri karena darah akhirnya keluar tanpa hambatan.",
+     "spoken": "Tekanan darah menjadi seratus dua puluh satu per tujuh puluh empat milimeter merkuri karena darah akhirnya keluar tanpa hambatan."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop yang tadi menjulang menjadi lebih rendah dan lebih lebar: volume sekuncup 60 mililiter.",
+     "spoken": "Lup yang tadi menjulang menjadi lebih rendah dan lebih lebar: volume sekuncup enam puluh mililiter."
+    },
+    {
+     "text": "Kerja yang tadi habis melawan hambatan kini berubah menjadi aliran ke tubuh.",
+     "spoken": "Kerja yang tadi habis melawan hambatan kini berubah menjadi aliran ke tubuh."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Curah jantung naik dari 4,2 menjadi 4,5 liter per menit, dan Bima bisa beraktivitas tanpa merasa hampir pingsan.",
+     "spoken": "Curah jantung naik dari empat koma dua menjadi empat koma lima liter per menit, dan Bima bisa beraktivitas tanpa merasa hampir pingsan."
+    },
+    {
+     "text": "Miektomi diutamakan bila ada kelainan lain yang juga perlu dioperasi, misalnya katup mitral.",
+     "spoken": "Miektomi diutamakan bila ada kelainan lain yang juga perlu dioperasi, misalnya katup mitral."
+    },
+    {
+     "text": "Hasilnya sangat bergantung pada pengalaman pusat dan operatornya, jadi pasien dirujuk ke pusat yang biasa mengerjakannya.",
+     "spoken": "Hasilnya sangat bergantung pada pengalaman pusat dan operatornya, jadi pasien dirujuk ke pusat yang biasa mengerjakannya."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Tindakan ini menghilangkan hambatannya, tetapi tidak menghilangkan penyakit ototnya. Pemantauan tetap berjalan.",
+     "spoken": "Tindakan ini menghilangkan hambatannya, tetapi tidak menghilangkan penyakit ototnya. Pemantauan tetap berjalan."
+    }
+   ]
+  }
+ ]
+}

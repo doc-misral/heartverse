@@ -1,0 +1,100 @@
+{
+ "lesson": "bmv",
+ "title": "Balloon Mitral Valvotomy",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Prosedur dan aliran darah",
+   "cues": [
+    {
+     "text": "Obat meredakan gejala, tetapi celahnya tetap sempit. Balloon mitral valvotomy bekerja pada sumber masalahnya.",
+     "spoken": "Obat meredakan gejala, tetapi celahnya tetap sempit. balun mitral valvotomi bekerja pada sumber masalahnya."
+    },
+    {
+     "text": "Kateter masuk lewat vena femoralis, naik melalui vena kava inferior.",
+     "spoken": "Kateter masuk lewat vena femoralis, naik melalui vena kava inferior."
+    },
+    {
+     "text": "Dari atrium kanan, septum interatrial ditembus untuk mencapai atrium kiri: pungsi transseptal.",
+     "spoken": "Dari atrium kanan, septum interatrial ditembus untuk mencapai atrium kiri: pungsi transseptal."
+    },
+    {
+     "text": "Balon diarahkan melewati katup mitral.",
+     "spoken": "Balon diarahkan melewati katup mitral."
+    },
+    {
+     "text": "Balon dikembangkan, komisura yang melekat terpisah, lalu balon dikempiskan dan dikeluarkan.",
+     "spoken": "Balon dikembangkan, komisura yang melekat terpisah, lalu balon dikempiskan dan dikeluarkan."
+    },
+    {
+     "text": "Katup asli dipertahankan, dan luasnya bertambah dari 1 menjadi 1,9 sentimeter persegi.",
+     "spoken": "Katup asli dipertahankan, dan luasnya bertambah dari satu menjadi satu koma sembilan sentimeter persegi."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum tindakan, garis hijau dan biru terpisah jauh sepanjang diastol.",
+     "spoken": "Sebelum tindakan, garis hijau dan biru terpisah jauh sepanjang diastol."
+    },
+    {
+     "text": "Setelah komisura terbuka, gradien turun dari 14 menjadi 6 milimeter merkuri.",
+     "spoken": "Setelah komisura terbuka, gradien turun dari empat belas menjadi enam milimeter merkuri."
+    },
+    {
+     "text": "Tekanan atrium kiri turun dari 18 menjadi 9, dan perubahannya terlihat segera setelah balon dikempiskan.",
+     "spoken": "Tekanan atrium kiri turun dari delapan belas menjadi sembilan, dan perubahannya terlihat segera setelah balon dikempiskan."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Pengisian dari A ke B lebih panjang, volume akhir diastol naik dari 109 menjadi 118 mililiter.",
+     "spoken": "Pengisian dari a ke be lebih panjang, volume akhir diastol naik dari seratus sembilan menjadi seratus delapan belas mililiter."
+    },
+    {
+     "text": "Loop melebar dan volume sekuncup naik dari 58 menjadi 67 mililiter.",
+     "spoken": "Lup melebar dan volume sekuncup naik dari lima puluh delapan menjadi enam puluh tujuh mililiter."
+    },
+    {
+     "text": "Garis kontraktilitas tetap sama: perbaikan berasal dari pengisian, bukan dari otot yang lebih kuat.",
+     "spoken": "Garis kontraktilitas tetap sama: perbaikan berasal dari pengisian, bukan dari otot yang lebih kuat."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Napas Bima lebih lega dalam waktu singkat, dan kemampuan beraktivitasnya membaik bertahap.",
+     "spoken": "Napas Bima lebih lega dalam waktu singkat, dan kemampuan beraktivitasnya membaik bertahap."
+    },
+    {
+     "text": "Tidak semua pasien cocok: katup sebaiknya masih lentur, tanpa trombus atrium kiri atau regurgitasi mitral sedang sampai berat.",
+     "spoken": "Tidak semua pasien cocok: katup sebaiknya masih lentur, tanpa trombus atrium kiri atau regurgitasi mitral sedang sampai berat."
+    },
+    {
+     "text": "Komplikasi utamanya regurgitasi mitral; yang lebih jarang tamponade dan stroke. Karena katupnya tetap katup rematik, penyempitan bisa terjadi lagi.",
+     "spoken": "Komplikasi utamanya regurgitasi mitral; yang lebih jarang tamponade dan stroke. Karena katupnya tetap katup rematik, penyempitan bisa terjadi lagi."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Pada anatomi yang sesuai, balon memisahkan daun yang melekat dan melebarkan pintunya, tanpa mengganti katup asli.",
+     "spoken": "Pada anatomi yang sesuai, balon memisahkan daun yang melekat dan melebarkan pintunya, tanpa mengganti katup asli."
+    }
+   ]
+  }
+ ]
+}

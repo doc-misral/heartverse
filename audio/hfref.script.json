@@ -1,0 +1,136 @@
+{
+ "lesson": "hfref",
+ "title": "Gagal jantung fraksi ejeksi menurun",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada jantung normal, ventrikel kiri mengeluarkan sekitar 59 persen isinya setiap denyut.",
+     "spoken": "Pada jantung normal, ventrikel kiri mengeluarkan sekitar lima puluh sembilan persen isinya setiap denyut."
+    },
+    {
+     "text": "Di sini ototnya melemah. Dari 253 mililiter yang terkumpul, hanya 61 mililiter yang keluar, jadi fraksi ejeksinya 24 persen.",
+     "spoken": "Di sini ototnya melemah. Dari dua ratus lima puluh tiga mililiter yang terkumpul, hanya enam puluh satu mililiter yang keluar, jadi fraksi ejeksinya dua puluh empat persen."
+    },
+    {
+     "text": "Ventrikel melebar supaya volume sekuncup tetap terjaga. Pelebaran itu menolong pada awalnya, tetapi dindingnya makin teregang dan kerjanya makin boros.",
+     "spoken": "Ventrikel melebar supaya volume sekuncup tetap terjaga. Pelebaran itu menolong pada awalnya, tetapi dindingnya makin teregang dan kerjanya makin boros."
+    },
+    {
+     "text": "Sisa darah yang tidak terpompa membuat ventrikel mulai diastol dengan volume yang sudah besar.",
+     "spoken": "Sisa darah yang tidak terpompa membuat ventrikel mulai diastol dengan volume yang sudah besar."
+    },
+    {
+     "text": "Anulus mitral ikut melebar sehingga kedua daun tidak lagi bertemu rapat: muncul regurgitasi mitral fungsional, di sini 39 persen. Katupnya sendiri normal; yang berubah bentuk ventrikelnya.",
+     "spoken": "Anulus mitral ikut melebar sehingga kedua daun tidak lagi bertemu rapat: muncul regurgitasi mitral fungsional, di sini tiga puluh sembilan persen. Katupnya sendiri normal; yang berubah bentuk ventrikelnya."
+    },
+    {
+     "text": "Tekanan yang tinggi di atrium kiri diteruskan ke paru, dan dari sanalah sesak itu berasal.",
+     "spoken": "Tekanan yang tinggi di atrium kiri diteruskan ke paru, dan dari sanalah sesak itu berasal."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Garis biru tidak lagi menjulang tinggi: tekanan sistolik ventrikel kiri hanya sampai sekitar 90 milimeter merkuri.",
+     "spoken": "Garis biru tidak lagi menjulang tinggi: tekanan sistolik ventrikel kiri hanya sampai sekitar sembilan puluh milimeter merkuri."
+    },
+    {
+     "text": "Ujung diastolnya justru naik. Tekanan akhir diastolik 19 milimeter merkuri, tanda ruang yang penuh.",
+     "spoken": "Ujung diastolnya justru naik. Tekanan akhir diastolik sembilan belas milimeter merkuri, tanda ruang yang penuh."
+    },
+    {
+     "text": "Tekanan atrium kiri rerata 20 dan tekanan arteri pulmonalis rerata 34 milimeter merkuri.",
+     "spoken": "Tekanan atrium kiri rerata dua puluh dan tekanan arteri pulmonalis rerata tiga puluh empat milimeter merkuri."
+    },
+    {
+     "text": "Bunyi ketiga, S3, muncul pada pengisian cepat ventrikel yang melebar. Pada orang dewasa, S3 adalah petunjuk gagal jantung.",
+     "spoken": "Bunyi ketiga, es tiga, muncul pada pengisian cepat ventrikel yang melebar. Pada orang dewasa, es tiga adalah petunjuk gagal jantung."
+    },
+    {
+     "text": "Perhatikan garis volume: pangkalnya tinggi dan turunnya dangkal. Itulah gambaran fraksi ejeksi yang menurun.",
+     "spoken": "Perhatikan garis volume: pangkalnya tinggi dan turunnya dangkal. Itulah gambaran fraksi ejeksi yang menurun."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini bergeser jauh ke kanan dan menjadi pendek.",
+     "spoken": "Garis putus-putus abu-abu adalah kondisi normal. lup di sini bergeser jauh ke kanan dan menjadi pendek."
+    },
+    {
+     "text": "Garis kontraktilitas, ESPVR, melandai: untuk tekanan yang sama, ventrikel menyisakan volume jauh lebih banyak.",
+     "spoken": "Garis kontraktilitas, e es pe ve er, melandai: untuk tekanan yang sama, ventrikel menyisakan volume jauh lebih banyak."
+    },
+    {
+     "text": "Titik B berada di 253 mililiter, dan titik akhir sistol tidak pernah turun jauh.",
+     "spoken": "Titik B berada di dua ratus lima puluh tiga mililiter, dan titik akhir sistol tidak pernah turun jauh."
+    },
+    {
+     "text": "Karena ventrikel melebar perlahan, dindingnya sempat menjadi lebih lentur, sehingga tekanan pengisian naik tidak secepat volumenya.",
+     "spoken": "Karena ventrikel melebar perlahan, dindingnya sempat menjadi lebih lentur, sehingga tekanan pengisian naik tidak secepat volumenya."
+    },
+    {
+     "text": "Luas loop adalah kerja sekuncup. Ventrikel ini bekerja keras untuk hasil yang sedikit, dan kebutuhan oksigennya tetap tinggi.",
+     "spoken": "Luas lup adalah kerja sekuncup. Ventrikel ini bekerja keras untuk hasil yang sedikit, dan kebutuhan oksigennya tetap tinggi."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Curah jantung efektif Bima 3,6 liter per menit, jadi ia cepat lelah dan napasnya habis saat berjalan.",
+     "spoken": "Curah jantung efektif Bima tiga koma enam liter per menit, jadi ia cepat lelah dan napasnya habis saat berjalan."
+    },
+    {
+     "text": "Berbaring memindahkan darah dari kaki ke dada, tekanan paru naik, dan muncul ortopnea serta sesak yang membangunkan malam hari.",
+     "spoken": "Berbaring memindahkan darah dari kaki ke dada, tekanan paru naik, dan muncul ortopnea serta sesak yang membangunkan malam hari."
+    },
+    {
+     "text": "Denyutnya 96 kali per menit. Tubuh menaikkan denyut, menyempitkan pembuluh, dan menahan garam serta air untuk mempertahankan tekanan.",
+     "spoken": "Denyutnya sembilan puluh enam kali per menit. Tubuh menaikkan denyut, menyempitkan pembuluh, dan menahan garam serta air untuk mempertahankan tekanan."
+    },
+    {
+     "text": "Kompensasi itu menolong sesaat, lalu berbalik menambah beban. Terapi dasar gagal jantung bekerja justru dengan meredam ketiganya.",
+     "spoken": "Kompensasi itu menolong sesaat, lalu berbalik menambah beban. Terapi dasar gagal jantung bekerja justru dengan meredam ketiganya."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Pedoman gagal jantung ESC 2026 menyatukan semuanya pada satu ambang: fraksi ejeksi di bawah lima puluh persen.",
+     "spoken": "Pedoman gagal jantung ESC dua ribu dua puluh enam menyatukan semuanya pada satu ambang: fraksi ejeksi di bawah lima puluh persen."
+    },
+    {
+     "text": "Terapi dasarnya empat obat yang diberikan bersama: beta-blocker, penghambat sistem renin-angiotensin, antagonis mineralokortikoid, dan SGLT2 inhibitor. Fraksi ejeksi naik dari 24 menjadi 32 persen.",
+     "spoken": "Terapi dasarnya empat obat yang diberikan bersama: beta bloker, penghambat sistem renin-angiotensin, antagonis mineralokortikoid, dan SGLTdua inhibitor. Fraksi ejeksi naik dari dua puluh empat menjadi tiga puluh dua persen."
+    },
+    {
+     "text": "Dosisnya dinaikkan bertahap, dan terapinya diteruskan meskipun gejala sudah hilang atau fraksi ejeksi sudah membaik.",
+     "spoken": "Dosisnya dinaikkan bertahap, dan terapinya diteruskan meskipun gejala sudah hilang atau fraksi ejeksi sudah membaik."
+    },
+    {
+     "text": "Diuretik ditambahkan untuk kongesti. Bila fraksi ejeksi tetap di bawah tiga puluh lima persen dengan QRS lebar, resinkronisasi dipertimbangkan, dan defibrilator untuk mencegah kematian mendadak.",
+     "spoken": "Diuretik ditambahkan untuk kongesti. Bila fraksi ejeksi tetap di bawah tiga puluh lima persen dengan ki er es lebar, resinkronisasi dipertimbangkan, dan defibrilator untuk mencegah kematian mendadak."
+    },
+    {
+     "text": "Bila semua itu tidak cukup, pasien dirujuk lebih awal ke pusat gagal jantung lanjut untuk alat bantu sirkulasi atau transplantasi.",
+     "spoken": "Bila semua itu tidak cukup, pasien dirujuk lebih awal ke pusat gagal jantung lanjut untuk alat bantu sirkulasi atau transplantasi."
+    }
+   ]
+  }
+ ]
+}

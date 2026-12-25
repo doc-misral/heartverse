@@ -1,0 +1,96 @@
+{
+ "lesson": "gdmt",
+ "title": "Terapi dasar gagal jantung",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Terapi dasar gagal jantung bukan satu obat, melainkan empat yang diberikan bersama sejak awal.",
+     "spoken": "Terapi dasar gagal jantung bukan satu obat, melainkan empat yang diberikan bersama sejak awal."
+    },
+    {
+     "text": "Beta-blocker memperlambat denyut dari 96 menjadi 77 kali per menit, sehingga diastol lebih panjang dan kebutuhan oksigen turun.",
+     "spoken": "Beta bloker memperlambat denyut dari sembilan puluh enam menjadi tujuh puluh tujuh kali per menit, sehingga diastol lebih panjang dan kebutuhan oksigen turun."
+    },
+    {
+     "text": "Penghambat sistem renin-angiotensin, berupa ARNI atau ACE inhibitor, melebarkan pembuluh sehingga beban akhir ventrikel berkurang.",
+     "spoken": "Penghambat sistem renin-angiotensin, berupa ARNI atau ACE inhibitor, melebarkan pembuluh sehingga beban akhir ventrikel berkurang."
+    },
+    {
+     "text": "Antagonis mineralokortikoid dan SGLT2 inhibitor mengurangi retensi garam dan air serta menahan proses remodeling.",
+     "spoken": "Antagonis mineralokortikoid dan SGLTdua inhibitor mengurangi retensi garam dan air serta menahan proses remodeling."
+    },
+    {
+     "text": "Karena ventrikel mengecil, anulus mitral ikut mengecil dan regurgitasi fungsionalnya turun dari 39 menjadi 23 persen.",
+     "spoken": "Karena ventrikel mengecil, anulus mitral ikut mengecil dan regurgitasi fungsionalnya turun dari tiga puluh sembilan menjadi dua puluh tiga persen."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum terapi, tekanan akhir diastolik 19 milimeter merkuri.",
+     "spoken": "Sebelum terapi, tekanan akhir diastolik sembilan belas milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya turun menjadi 14, dan tekanan atrium kiri dari 20 menjadi 13.",
+     "spoken": "Sesudahnya turun menjadi empat belas, dan tekanan atrium kiri dari dua puluh menjadi tiga belas."
+    },
+    {
+     "text": "Tekanan arteri pulmonalis rerata ikut turun dari 34 menjadi 26 milimeter merkuri.",
+     "spoken": "Tekanan arteri pulmonalis rerata ikut turun dari tiga puluh empat menjadi dua puluh enam milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Sebelum terapi, loop lebar dan pendek: volume akhir diastol 253 mililiter dengan fraksi ejeksi 24 persen.",
+     "spoken": "Sebelum terapi, lup lebar dan pendek: volume akhir diastol dua ratus lima puluh tiga mililiter dengan fraksi ejeksi dua puluh empat persen."
+    },
+    {
+     "text": "Setelah berbulan-bulan, loop bergeser ke kiri: volume 221 mililiter dan fraksi ejeksi 32 persen.",
+     "spoken": "Setelah berbulan-bulan, lup bergeser ke kiri: volume dua ratus dua puluh satu mililiter dan fraksi ejeksi tiga puluh dua persen."
+    },
+    {
+     "text": "Garis kontraktilitas menjadi lebih tegak. Inilah remodeling terbalik, dan itu perlu waktu, bukan terjadi dalam sehari.",
+     "spoken": "Garis kontraktilitas menjadi lebih tegak. Inilah remodeling terbalik, dan itu perlu waktu, bukan terjadi dalam sehari."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Curah jantung efektif naik dari 3,6 menjadi 4,1 liter per menit, dan Bima bisa berjalan lebih jauh.",
+     "spoken": "Curah jantung efektif naik dari tiga koma enam menjadi empat koma satu liter per menit, dan Bima bisa berjalan lebih jauh."
+    },
+    {
+     "text": "Dosis dinaikkan bertahap, kira-kira setiap satu sampai dua minggu, sambil memantau tekanan darah, fungsi ginjal, dan kalium.",
+     "spoken": "Dosis dinaikkan bertahap, kira-kira setiap satu sampai dua minggu, sambil memantau tekanan darah, fungsi ginjal, dan kalium."
+    },
+    {
+     "text": "Terapi tidak dihentikan meskipun gejala hilang atau fraksi ejeksi membaik, karena menghentikannya membuat penyakit kembali.",
+     "spoken": "Terapi tidak dihentikan meskipun gejala hilang atau fraksi ejeksi membaik, karena menghentikannya membuat penyakit kembali."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Keempatnya bekerja pada lingkaran kompensasi yang sama, dan manfaatnya datang dari pemberian bersama, bukan bergantian.",
+     "spoken": "Keempatnya bekerja pada lingkaran kompensasi yang sama, dan manfaatnya datang dari pemberian bersama, bukan bergantian."
+    }
+   ]
+  }
+ ]
+}
