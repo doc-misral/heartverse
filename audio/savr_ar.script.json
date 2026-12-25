@@ -1,0 +1,108 @@
+{
+ "lesson": "savr_ar",
+ "title": "Penggantian katup aorta bedah",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Prosedur dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada regurgitasi aorta, katup yang tidak menutup rapat diganti dengan katup prostetik; di pusat yang berpengalaman, katup asli kadang dapat diperbaiki.",
+     "spoken": "Pada regurgitasi aorta, katup yang tidak menutup rapat diganti dengan katup prostetik; di pusat yang berpengalaman, katup asli kadang dapat diperbaiki."
+    },
+    {
+     "text": "Melalui bedah jantung terbuka, ketiga daun yang tidak bertemu rapat itu diangkat.",
+     "spoken": "Melalui bedah jantung terbuka, ketiga daun yang tidak bertemu rapat itu diangkat."
+    },
+    {
+     "text": "Katup prostetik diturunkan ke tempat katup lama.",
+     "spoken": "Katup prostetik diturunkan ke tempat katup lama."
+    },
+    {
+     "text": "Cincin jahitnya dijahit melingkar pada anulus aorta.",
+     "spoken": "Cincin jahitnya dijahit melingkar pada anulus aorta."
+    },
+    {
+     "text": "Setelah katup diganti, aliran balik berhenti: volume regurgitasi 73 mililiter menjadi nol.",
+     "spoken": "Setelah katup diganti, aliran balik berhenti: volume regurgitasi tujuh puluh tiga mililiter menjadi nol."
+    },
+    {
+     "text": "Ventrikel kiri tidak lagi diisi dari dua arah, sehingga volume akhir diastol turun dari 250 menjadi 200 mililiter.",
+     "spoken": "Ventrikel kiri tidak lagi diisi dari dua arah, sehingga volume akhir diastol turun dari dua ratus lima puluh menjadi dua ratus mililiter."
+    },
+    {
+     "text": "Bila pangkal aorta ikut melebar, bagian itu diganti bersama katupnya dalam satu operasi.",
+     "spoken": "Bila pangkal aorta ikut melebar, bagian itu diganti bersama katupnya dalam satu operasi."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum operasi, tekanan diastolik hanya 44 milimeter merkuri dan tekanan nadi melebar sampai 88.",
+     "spoken": "Sebelum operasi, tekanan diastolik hanya empat puluh empat milimeter merkuri dan tekanan nadi melebar sampai delapan puluh delapan."
+    },
+    {
+     "text": "Setelah katup menutup rapat, tekanan diastolik naik menjadi 76 dan tekanan nadi menyempit menjadi 39.",
+     "spoken": "Setelah katup menutup rapat, tekanan diastolik naik menjadi tujuh puluh enam dan tekanan nadi menyempit menjadi tiga puluh sembilan."
+    },
+    {
+     "text": "Murmur diastolik yang melemah perlahan itu menghilang.",
+     "spoken": "Murmur diastolik yang melemah perlahan itu menghilang."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Sebelum operasi, sisi kanan loop melandai karena volume sudah bertambah sementara tekanan masih turun.",
+     "spoken": "Sebelum operasi, sisi kanan lup melandai karena volume sudah bertambah sementara tekanan masih turun."
+    },
+    {
+     "text": "Setelah katup diganti, fase relaksasi isovolumetrik kembali tegak.",
+     "spoken": "Setelah katup diganti, fase relaksasi isovolumetrik kembali tegak."
+    },
+    {
+     "text": "Volume sekuncup total turun dari 141 menjadi 80 mililiter, tetapi seluruhnya maju ke tubuh: 6,3 liter per menit.",
+     "spoken": "Volume sekuncup total turun dari seratus empat puluh satu menjadi delapan puluh mililiter, tetapi seluruhnya maju ke tubuh: enam koma tiga liter per menit."
+    },
+    {
+     "text": "Fraksi ejeksi turun dari 56 menjadi 40 persen, karena ventrikel yang telanjur melebar kini harus melawan tekanan diastolik yang kembali normal.",
+     "spoken": "Fraksi ejeksi turun dari lima puluh enam menjadi empat puluh persen, karena ventrikel yang telanjur melebar kini harus melawan tekanan diastolik yang kembali normal."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Debaran kuat yang dirasakan Bima mereda karena volume tiap denyut kembali wajar.",
+     "spoken": "Debaran kuat yang dirasakan Bima mereda karena volume tiap denyut kembali wajar."
+    },
+    {
+     "text": "Ventrikel yang melebar mengecil bertahap dalam hitungan bulan, dan semakin dini dioperasi semakin baik pemulihannya.",
+     "spoken": "Ventrikel yang melebar mengecil bertahap dalam hitungan bulan, dan semakin dini dioperasi semakin baik pemulihannya."
+    },
+    {
+     "text": "Pedoman katup 2025 menganjurkan operasi pada regurgitasi berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun sampai lima puluh lima persen atau ventrikel kiri terus membesar pada pemeriksaan berkala.",
+     "spoken": "Pedoman katup dua ribu dua puluh lima menganjurkan operasi pada regurgitasi berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun sampai lima puluh lima persen atau ventrikel kiri terus membesar pada pemeriksaan berkala."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Menutup kebocoran menghentikan beban volume. Menunggu sampai ventrikel terlalu lebar membuat sebagian kerusakannya menetap.",
+     "spoken": "Menutup kebocoran menghentikan beban volume. Menunggu sampai ventrikel terlalu lebar membuat sebagian kerusakannya menetap."
+    }
+   ]
+  }
+ ]
+}

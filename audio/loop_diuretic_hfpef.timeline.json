@@ -1,0 +1,130 @@
+{
+ "lesson": "loop_diuretic_hfpef",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "loop_diuretic_hfpef.mp3",
+   "duration": 15.42
+  },
+  {
+   "chapter": "wiggers",
+   "file": "loop_diuretic_hfpef.mp3",
+   "duration": 12.24
+  },
+  {
+   "chapter": "pv",
+   "file": "loop_diuretic_hfpef.mp3",
+   "duration": 18.8
+  },
+  {
+   "chapter": "bima",
+   "file": "loop_diuretic_hfpef.mp3",
+   "duration": 16.72
+  },
+  {
+   "chapter": "end",
+   "file": "loop_diuretic_hfpef.mp3",
+   "duration": 3.88
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 4.66,
+   "text": "Pada fraksi ejeksi terjaga, keluhan juga datang dari tekanan pengisian yang tinggi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 5.08,
+   "end": 9.16,
+   "text": "Diuretik mengeluarkan natrium dan air, sehingga volume yang beredar berkurang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 9.58,
+   "end": 14.52,
+   "text": "Tekanan akhir diastolik turun dari 33 menjadi 27 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 15.6,
+   "end": 19.85,
+   "text": "Sebelum terapi, tekanan atrium kiri rerata 32 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 20.27,
+   "end": 26.76,
+   "text": "Sesudahnya 27, dan tekanan arteri pulmonalis rerata dari 46 menjadi 38.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 27.84,
+   "end": 32.5,
+   "text": "Garis pengisian pasif yang curam inilah masalahnya: sedikit volume, banyak tekanan.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 32.92,
+   "end": 36.58,
+   "text": "Setelah volume berkurang, titik B bergeser ke kiri pada garis yang sama.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 37.0,
+   "end": 45.56,
+   "text": "Karena garisnya curam, sedikit saja berlebihan membuat volume sekuncup jatuh: di sini dari 43 menjadi 39 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 46.64,
+   "end": 49.21,
+   "text": "Napas Bima lebih lega dan bengkak kakinya berkurang.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 49.63,
+   "end": 56.59,
+   "text": "Tetapi bila terlalu kering, tekanan darahnya turun dan ia pusing saat berdiri, karena ventrikel yang kaku sangat bergantung pada volume.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 57.01,
+   "end": 62.28,
+   "text": "Karena itu diuretik di sini dititrasi lebih hati-hati daripada pada fraksi ejeksi yang menurun.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 63.36,
+   "end": 66.16,
+   "text": "Tujuannya membuat pasien kering tanpa membuatnya kosong.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

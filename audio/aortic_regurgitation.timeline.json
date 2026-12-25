@@ -1,0 +1,250 @@
+{
+ "lesson": "aortic_regurgitation",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "aortic_regurgitation.mp3",
+   "duration": 47.31
+  },
+  {
+   "chapter": "wiggers",
+   "file": "aortic_regurgitation.mp3",
+   "duration": 43.04
+  },
+  {
+   "chapter": "pv",
+   "file": "aortic_regurgitation.mp3",
+   "duration": 38.38
+  },
+  {
+   "chapter": "bima",
+   "file": "aortic_regurgitation.mp3",
+   "duration": 25.08
+  },
+  {
+   "chapter": "end",
+   "file": "aortic_regurgitation.mp3",
+   "duration": 43.27
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.81,
+   "text": "Normalnya katup aorta menutup rapat begitu ejeksi selesai, sehingga darah tidak bisa kembali ke ventrikel.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.23,
+   "end": 12.33,
+   "text": "Pada regurgitasi aorta daunnya tidak bertemu rapat, atau pangkal aorta melebar sehingga daun tertarik menjauh.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.75,
+   "end": 22.54,
+   "text": "Sepanjang diastol, darah mengalir balik dari aorta ke ventrikel kiri: di sini 73 mililiter setiap denyut, atau 52 persen dari volume sekuncup.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 22.96,
+   "end": 31.98,
+   "text": "Ventrikel menerima darah dari dua arah sekaligus, dari atrium kiri dan dari aorta, sehingga volume akhir diastolnya mencapai 250 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 32.4,
+   "end": 39.16,
+   "text": "Karena beban volume ini berlangsung bertahun-tahun, ventrikel melebar sekaligus menebal, dan tetap lentur untuk waktu yang lama.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 39.58,
+   "end": 46.41,
+   "text": "Aorta kehilangan sebagian isinya setiap diastol, sehingga tekanan diastolik turun sampai 44 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 47.49,
+   "end": 52.82,
+   "text": "Perhatikan garis merah setelah katup menutup: turunnya curam, bukan landai seperti biasanya.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 53.24,
+   "end": 62.68,
+   "text": "Tekanan sistolik 132 dan diastolik 44 milimeter merkuri, sehingga tekanan nadi melebar menjadi sekitar 88 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 63.1,
+   "end": 68.21,
+   "text": "Dari sinilah nadi yang terasa meloncat lalu cepat menghilang, yang dikenal sebagai nadi water hammer.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 68.63,
+   "end": 75.11,
+   "text": "Garis biru justru naik selama diastol, karena darah terus masuk dari aorta. Keduanya saling mendekat di akhir diastol.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 75.53,
+   "end": 83.01,
+   "text": "Bunyinya berupa murmur diastolik bernada tinggi yang melemah perlahan, terdengar paling jelas di tepi sternum kiri saat pasien duduk membungkuk.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 83.43,
+   "end": 89.45,
+   "text": "Pancaran balik yang mengenai daun mitral dapat menimbulkan murmur tambahan di apeks, yang disebut murmur Austin Flint.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 5
+  },
+  {
+   "start": 90.53,
+   "end": 95.17,
+   "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini bergeser jauh ke kanan.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 95.59,
+   "end": 102.63,
+   "text": "Sisi kanan loop tidak lagi tegak: tanpa fase relaksasi isovolumetrik, volume sudah bertambah sementara tekanan masih turun.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 103.05,
+   "end": 108.17,
+   "text": "Pengisian berlangsung dari dua sumber, sehingga titik B bergeser ke 250 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 108.59,
+   "end": 115.66,
+   "text": "Volume sekuncup total 141 mililiter, tetapi yang benar-benar maju ke tubuh hanya 68 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 116.08,
+   "end": 122.45,
+   "text": "Fraksi ejeksi 56 persen: selama ventrikel masih lentur, angkanya bertahan meski bebannya besar.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 4
+  },
+  {
+   "start": 122.87,
+   "end": 127.83,
+   "text": "Setelah katup diganti, loop kembali menyempit dan seluruh volume sekuncup menjadi aliran yang maju.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 5
+  },
+  {
+   "start": 128.91,
+   "end": 134.3,
+   "text": "Pada tahap ini Bima sering masih merasa baik, karena aliran maju masih 5,6 liter per menit.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 134.72,
+   "end": 141.45,
+   "text": "Yang lebih dulu ia rasakan adalah debaran kuat di dada, terutama saat berbaring, karena setiap denyut mendorong volume yang besar.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 141.87,
+   "end": 146.87,
+   "text": "Sesak dan cepat lelah muncul kemudian, saat ventrikel yang melebar mulai kehilangan kemampuannya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 147.29,
+   "end": 152.91,
+   "text": "Karena keluhan datang terlambat, pemantauan ekokardiografi berkala lebih menentukan daripada menunggu gejala.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 153.99,
+   "end": 163.93,
+   "text": "Obat vasodilator menurunkan tekanan darah dan sedikit mengurangi aliran balik, tetapi katupnya tetap bocor. Obat dipakai bila ada hipertensi atau saat menunggu operasi.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 164.35,
+   "end": 176.72,
+   "text": "Pedoman katup 2025 menganjurkan operasi pada regurgitasi berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun sampai lima puluh lima persen atau ventrikel kiri terus membesar.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 177.14,
+   "end": 183.8,
+   "text": "Tindakannya berupa penggantian katup aorta, atau perbaikan katup di pusat yang berpengalaman bila anatominya memungkinkan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 184.22,
+   "end": 191.51,
+   "text": "Pemasangan katup lewat kateter pada regurgitasi aorta hanya dipertimbangkan bila pasien tidak dapat dioperasi dan anatominya sesuai.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 191.93,
+   "end": 196.18,
+   "text": "Setelah kebocoran ditutup, tekanan nadi kembali normal dan ventrikel perlahan mengecil.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

@@ -1,0 +1,84 @@
+{
+ "lesson": "inotrope",
+ "title": "Inotropik",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada syok kardiogenik, yang kurang adalah tenaga kontraksi.",
+     "spoken": "Pada syok kardiogenik, yang kurang adalah tenaga kontraksi."
+    },
+    {
+     "text": "Inotropik menambah tenaga itu: volume sekuncup naik dari 25 menjadi 34 mililiter dan indeks jantung dari 1,7 menjadi 2,4.",
+     "spoken": "Inotropik menambah tenaga itu: volume sekuncup naik dari dua puluh lima menjadi tiga puluh empat mililiter dan indeks jantung dari satu koma tujuh menjadi dua koma empat."
+    },
+    {
+     "text": "Tetapi otot yang dipacu memerlukan lebih banyak oksigen, padahal pasokannya sedang terbatas.",
+     "spoken": "Tetapi otot yang dipacu memerlukan lebih banyak oksigen, padahal pasokannya sedang terbatas."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan arteri rerata naik dari 40 menjadi 57 milimeter merkuri.",
+     "spoken": "Tekanan arteri rerata naik dari empat puluh menjadi lima puluh tujuh milimeter merkuri."
+    },
+    {
+     "text": "Laju naik menjadi 136 kali per menit, dan itu bagian dari harganya.",
+     "spoken": "Laju naik menjadi seratus tiga puluh enam kali per menit, dan itu bagian dari harganya."
+    },
+    {
+     "text": "Aritmia juga lebih mudah muncul, sehingga pemantauan irama harus berjalan terus.",
+     "spoken": "Aritmia juga lebih mudah muncul, sehingga pemantauan irama harus berjalan terus."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis kontraktilitas menjadi lebih tegak: itulah cara kerjanya.",
+     "spoken": "Garis kontraktilitas menjadi lebih tegak: itulah cara kerjanya."
+    },
+    {
+     "text": "Luas loop membesar, dan luas itu sebanding dengan kerja serta kebutuhan oksigen ventrikel.",
+     "spoken": "Luas lup membesar, dan luas itu sebanding dengan kerja serta kebutuhan oksigen ventrikel."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Akral Bima menghangat dan air kemihnya mulai keluar lagi, tanda perfusinya membaik.",
+     "spoken": "Akral Bima menghangat dan air kemihnya mulai keluar lagi, tanda perfusinya membaik."
+    },
+    {
+     "text": "Dosisnya dibuat sekecil dan sesingkat mungkin, lalu diturunkan begitu penyebabnya tertangani.",
+     "spoken": "Dosisnya dibuat sekecil dan sesingkat mungkin, lalu diturunkan begitu penyebabnya tertangani."
+    },
+    {
+     "text": "Pemakaian lama justru memperburuk, karena otot yang sudah sakit terus dipacu.",
+     "spoken": "Pemakaian lama justru memperburuk, karena otot yang sudah sakit terus dipacu."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Inotropik membeli waktu. Ia bukan terapi penyakitnya.",
+     "spoken": "Inotropik membeli waktu. Ia bukan terapi penyakitnya."
+    }
+   ]
+  }
+ ]
+}

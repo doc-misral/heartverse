@@ -1,0 +1,122 @@
+{
+ "lesson": "disopyramide",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "disopyramide.mp3",
+   "duration": 18.69
+  },
+  {
+   "chapter": "wiggers",
+   "file": "disopyramide.mp3",
+   "duration": 10.65
+  },
+  {
+   "chapter": "pv",
+   "file": "disopyramide.mp3",
+   "duration": 10.62
+  },
+  {
+   "chapter": "bima",
+   "file": "disopyramide.mp3",
+   "duration": 17.72
+  },
+  {
+   "chapter": "end",
+   "file": "disopyramide.mp3",
+   "duration": 5.95
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 4.22,
+   "text": "Selama kontraksi masih terlalu kuat, daun mitral akan terus tersedot ke septum.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 4.64,
+   "end": 13.5,
+   "text": "Disopiramid menekan kekuatan kontraksi lebih dalam daripada beta-blocker, sehingga gradien turun dari 52 menjadi 34 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.92,
+   "end": 17.79,
+   "text": "Kebocoran mitral yang muncul karena daun tertarik ke depan ikut berkurang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 18.87,
+   "end": 22.97,
+   "text": "Puncak tekanan ventrikel kiri menurun dan jaraknya terhadap aorta menyempit.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 23.39,
+   "end": 28.44,
+   "text": "Tekanan akhir diastoliknya 27 milimeter merkuri, jadi ruang yang kaku itu tetap kaku.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 29.52,
+   "end": 33.92,
+   "text": "Garis kontraktilitas melandai: itulah cara kerjanya, dan sekaligus batasnya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 34.34,
+   "end": 39.06,
+   "text": "Volume sekuncup 56 mililiter, jadi meredam kontraksi tidak boleh berlebihan.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 40.14,
+   "end": 44.48,
+   "text": "Keluhan Bima berkurang karena hambatannya tidak lagi melonjak saat beraktivitas.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 44.9,
+   "end": 50.8,
+   "text": "Obat ini dipakai bersama beta-blocker, bukan menggantikannya, karena ia dapat mempercepat hantaran di atrium.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 51.22,
+   "end": 56.78,
+   "text": "Efek antikolinergiknya, seperti mulut kering, mata kabur, dan kesulitan berkemih, sering membatasi dosis.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 57.86,
+   "end": 62.73,
+   "text": "Disopiramid menunda tindakan pada sebagian pasien, tetapi tidak mengubah septum yang tebal.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

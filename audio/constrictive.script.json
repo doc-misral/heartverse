@@ -1,0 +1,144 @@
+{
+ "lesson": "constrictive",
+ "title": "Perikarditis konstriktif",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Perikardium normal tipis dan longgar, jadi jantung bebas mengembang.",
+     "spoken": "Perikardium normal tipis dan longgar, jadi jantung bebas mengembang."
+    },
+    {
+     "text": "Di sini kantongnya menebal, kaku, dan sering berkapur. Perhatikan garis tebal keputihan yang melingkari jantung.",
+     "spoken": "Di sini kantongnya menebal, kaku, dan sering berkapur. Perhatikan garis tebal keputihan yang melingkari jantung."
+    },
+    {
+     "text": "Tidak ada cairan di dalamnya. Yang membatasi adalah dindingnya sendiri, yang volumenya hampir tetap.",
+     "spoken": "Tidak ada cairan di dalamnya. Yang membatasi adalah dindingnya sendiri, yang volumenya hampir tetap."
+    },
+    {
+     "text": "Pada awal diastol, pengisian justru sangat cepat, karena tekanan atrium tinggi dan belum ada yang menahan.",
+     "spoken": "Pada awal diastol, pengisian justru sangat cepat, karena tekanan atrium tinggi dan belum ada yang menahan."
+    },
+    {
+     "text": "Begitu volume jantung mencapai batas kantong, pengisian berhenti mendadak. Ventrikel kiri berhenti di 84 mililiter.",
+     "spoken": "Begitu volume jantung mencapai batas kantong, pengisian berhenti mendadak. Ventrikel kiri berhenti di delapan puluh empat mililiter."
+    },
+    {
+     "text": "Ototnya normal: fraksi ejeksi 51 persen. Yang kurang lagi-lagi isinya, bukan tenaganya.",
+     "spoken": "Ototnya normal: fraksi ejeksi lima puluh satu persen. Yang kurang lagi-lagi isinya, bukan tenaganya."
+    },
+    {
+     "text": "Karena darah tertahan sebelum masuk, bendungannya terlihat di leher, hati, dan perut.",
+     "spoken": "Karena darah tertahan sebelum masuk, bendungannya terlihat di leher, hati, dan perut."
+    },
+    {
+     "text": "Kedua sisi jantung terkunci dalam satu kotak, jadi kalau sisi kanan terisi lebih banyak, sisi kiri harus mengalah. Itulah saling bergantung antar-ventrikel.",
+     "spoken": "Kedua sisi jantung terkunci dalam satu kotak, jadi kalau sisi kanan terisi lebih banyak, sisi kiri harus mengalah. Itulah saling bergantung antar-ventrikel."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Perhatikan bentuk tekanan diastolik: turun tajam di awal, lalu mendatar. Inilah tanda akar kuadrat, atau pola turun dan mendatar.",
+     "spoken": "Perhatikan bentuk tekanan diastolik: turun tajam di awal, lalu mendatar. Inilah tanda akar kuadrat, atau pola turun dan mendatar."
+    },
+    {
+     "text": "Tekanan akhir diastolik ventrikel kiri 19 dan ventrikel kanan 17 milimeter merkuri, jaraknya rapat.",
+     "spoken": "Tekanan akhir diastolik ventrikel kiri sembilan belas dan ventrikel kanan tujuh belas milimeter merkuri, jaraknya rapat."
+    },
+    {
+     "text": "Tekanan atrium kanan rerata 14 milimeter merkuri, dengan lekukan y yang dalam dan cepat, karena pengisian awal berjalan deras.",
+     "spoken": "Tekanan atrium kanan rerata empat belas milimeter merkuri, dengan lekukan y yang dalam dan cepat, karena pengisian awal berjalan deras."
+    },
+    {
+     "text": "Tekanan darah masih 107 per 77 milimeter merkuri, jadi penyakit ini mudah terlewat bila hanya dilihat dari tekanan darah.",
+     "spoken": "Tekanan darah masih seratus tujuh per tujuh puluh tujuh milimeter merkuri, jadi penyakit ini mudah terlewat bila hanya dilihat dari tekanan darah."
+    },
+    {
+     "text": "Kadang terdengar bunyi tambahan awal diastol, yaitu knock perikardium, saat pengisian berhenti mendadak.",
+     "spoken": "Kadang terdengar bunyi tambahan awal diastol, yaitu knock perikardium, saat pengisian berhenti mendadak."
+    },
+    {
+     "text": "Tekanan arteri pulmonalis rerata hanya 25 milimeter merkuri. Tekanan paru yang tidak tinggi justru membedakannya dari penyakit otot jantung.",
+     "spoken": "Tekanan arteri pulmonalis rerata hanya dua puluh lima milimeter merkuri. Tekanan paru yang tidak tinggi justru membedakannya dari penyakit otot jantung."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop menyempit: volume akhir diastol 84 mililiter dengan volume sekuncup 43 mililiter.",
+     "spoken": "Lup menyempit: volume akhir diastol delapan puluh empat mililiter dengan volume sekuncup empat puluh tiga mililiter."
+    },
+    {
+     "text": "Garis pengisian hampir tegak lurus di ujungnya. Begitu batas kantong tercapai, tekanan naik tanpa volume bertambah.",
+     "spoken": "Garis pengisian hampir tegak lurus di ujungnya. Begitu batas kantong tercapai, tekanan naik tanpa volume bertambah."
+    },
+    {
+     "text": "Titik B selalu mendarat di tempat yang sama, berapa pun yang ditawarkan dari vena. Menambah cairan tidak menambah isi.",
+     "spoken": "Titik B selalu mendarat di tempat yang sama, berapa pun yang ditawarkan dari vena. Menambah cairan tidak menambah isi."
+    },
+    {
+     "text": "Garis kontraktilitasnya normal, sekali lagi menegaskan bahwa ototnya tidak sakit.",
+     "spoken": "Garis kontraktilitasnya normal, sekali lagi menegaskan bahwa ototnya tidak sakit."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Keluhan Bima didominasi bendungan sisi kanan: perut membesar, kaki bengkak, dan badan lemas.",
+     "spoken": "Keluhan Bima didominasi bendungan sisi kanan: perut membesar, kaki bengkak, dan badan lemas."
+    },
+    {
+     "text": "Sesaknya tidak seberat gagal jantung kiri, tetapi ia cepat lelah karena curah jantungnya hanya 4,1 liter per menit.",
+     "spoken": "Sesaknya tidak seberat gagal jantung kiri, tetapi ia cepat lelah karena curah jantungnya hanya empat koma satu liter per menit."
+    },
+    {
+     "text": "Pasien seperti ini sering lama dikira penyakit hati, karena perutnya membesar lebih dulu daripada sesaknya.",
+     "spoken": "Pasien seperti ini sering lama dikira penyakit hati, karena perutnya membesar lebih dulu daripada sesaknya."
+    },
+    {
+     "text": "Membedakannya dari kardiomiopati restriktif memerlukan pencitraan dan kadang kateterisasi, bukan pemeriksaan fisik saja.",
+     "spoken": "Membedakannya dari kardiomiopati restriktif memerlukan pencitraan dan kadang kateterisasi, bukan pemeriksaan fisik saja."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Diuretik loop meredakan bendungan dan membuat pasien lebih nyaman, tetapi tidak menghilangkan kantong yang kaku.",
+     "spoken": "Diuretik lup meredakan bendungan dan membuat pasien lebih nyaman, tetapi tidak menghilangkan kantong yang kaku."
+    },
+    {
+     "text": "Terapi yang menyelesaikan masalahnya adalah perikardiektomi: kantongnya dikupas. Pengisian naik dari 84 menjadi 130 mililiter.",
+     "spoken": "Terapi yang menyelesaikan masalahnya adalah perikardiektomi: kantongnya dikupas. Pengisian naik dari delapan puluh empat menjadi seratus tiga puluh mililiter."
+    },
+    {
+     "text": "Tekanan akhir diastolik turun dari 19 menjadi 10 milimeter merkuri, dan pola turun dan mendatar itu hilang.",
+     "spoken": "Tekanan akhir diastolik turun dari sembilan belas menjadi sepuluh milimeter merkuri, dan pola turun dan mendatar itu hilang."
+    },
+    {
+     "text": "Curah jantung naik dari 4,1 menjadi 5,8 liter per menit, meskipun pemulihannya sering berlangsung berminggu-minggu.",
+     "spoken": "Curah jantung naik dari empat koma satu menjadi lima koma delapan liter per menit, meskipun pemulihannya sering berlangsung berminggu-minggu."
+    },
+    {
+     "text": "Pada penyakit yang sudah lama, tekanan pengisian tidak selalu kembali normal sepenuhnya, dan operasinya sendiri berisiko tinggi.",
+     "spoken": "Pada penyakit yang sudah lama, tekanan pengisian tidak selalu kembali normal sepenuhnya, dan operasinya sendiri berisiko tinggi."
+    }
+   ]
+  }
+ ]
+}

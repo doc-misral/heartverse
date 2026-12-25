@@ -1,0 +1,130 @@
+{
+ "lesson": "iv_fluid_hypovolemic_shock",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "iv_fluid_hypovolemic_shock.mp3",
+   "duration": 28.19
+  },
+  {
+   "chapter": "wiggers",
+   "file": "iv_fluid_hypovolemic_shock.mp3",
+   "duration": 10.59
+  },
+  {
+   "chapter": "pv",
+   "file": "iv_fluid_hypovolemic_shock.mp3",
+   "duration": 8.66
+  },
+  {
+   "chapter": "bima",
+   "file": "iv_fluid_hypovolemic_shock.mp3",
+   "duration": 14.8
+  },
+  {
+   "chapter": "end",
+   "file": "iv_fluid_hypovolemic_shock.mp3",
+   "duration": 5.44
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 4.21,
+   "text": "Pada syok hipovolemik, yang pertama dikembalikan adalah isi pembuluh darah.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 4.63,
+   "end": 14.04,
+   "text": "Cairan kristaloid menaikkan pengisian dari 55 menjadi 98 mililiter dan volume sekuncup dari 22 menjadi 48.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 14.46,
+   "end": 21.02,
+   "text": "Indeks jantung naik menjadi 3 liter per menit per meter persegi, dan laju turun menjadi 118 kali per menit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 21.44,
+   "end": 27.29,
+   "text": "Tetapi cairan ini tidak membawa oksigen, dan dalam jumlah besar ia mengencerkan darah serta faktor pembekuan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 28.37,
+   "end": 31.74,
+   "text": "Tekanan akhir diastolik naik dari 2 menjadi 5 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 32.16,
+   "end": 37.88,
+   "text": "Tekanan nadi melebar dari 19 menjadi 36 milimeter merkuri: tanda isi yang kembali.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 38.96,
+   "end": 42.99,
+   "text": "Titik akhir diastol bergeser ke kanan menjadi 98 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 43.41,
+   "end": 46.54,
+   "text": "Loop melebar kembali tanpa mengubah kontraktilitas sedikit pun.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 47.62,
+   "end": 50.0,
+   "text": "Bima mulai hangat dan tidak lagi berkunang-kunang.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 50.42,
+   "end": 58.31,
+   "text": "Pada perdarahan hebat, cairan diberikan terbatas sambil menyiapkan darah, karena mengejar tekanan darah dengan kristaloid justru memperburuk pembekuan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 58.73,
+   "end": 61.34,
+   "text": "Yang terpenting tetap menghentikan sumber perdarahannya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 62.42,
+   "end": 66.78,
+   "text": "Kristaloid mengembalikan isi. Darah mengembalikan isi sekaligus pembawa oksigen.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

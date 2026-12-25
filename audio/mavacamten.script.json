@@ -1,0 +1,84 @@
+{
+ "lesson": "mavacamten",
+ "title": "Penghambat miosin jantung",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada kardiomiopati hipertrofik, terlalu banyak jembatan silang yang aktif bersamaan, sehingga kontraksinya berlebihan.",
+     "spoken": "Pada kardiomiopati hipertrofik, terlalu banyak jembatan silang yang aktif bersamaan, sehingga kontraksinya berlebihan."
+    },
+    {
+     "text": "Penghambat miosin jantung mengurangi jumlah jembatan silang itu, jadi ia bekerja langsung pada penyebabnya di tingkat sel.",
+     "spoken": "Penghambat miosin jantung mengurangi jumlah jembatan silang itu, jadi ia bekerja langsung pada penyebabnya di tingkat sel."
+    },
+    {
+     "text": "Aliran yang tidak lagi terlalu deras menyeret daun mitral lebih sedikit: gradien turun dari 52 menjadi 34 milimeter merkuri.",
+     "spoken": "Aliran yang tidak lagi terlalu deras menyeret daun mitral lebih sedikit: gradien turun dari lima puluh dua menjadi tiga puluh empat milimeter merkuri."
+    },
+    {
+     "text": "Relaksasinya ikut membaik, sehingga tekanan akhir diastolik turun dari 25 menjadi 24 milimeter merkuri.",
+     "spoken": "Relaksasinya ikut membaik, sehingga tekanan akhir diastolik turun dari dua puluh lima menjadi dua puluh empat milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Puncak tekanan ventrikel kiri menurun sementara tekanan aorta tetap 103 per 71 milimeter merkuri.",
+     "spoken": "Puncak tekanan ventrikel kiri menurun sementara tekanan aorta tetap seratus tiga per tujuh puluh satu milimeter merkuri."
+    },
+    {
+     "text": "Tekanan atrium kiri rerata turun dari 25 menjadi 25 milimeter merkuri.",
+     "spoken": "Tekanan atrium kiri rerata turun dari dua puluh lima menjadi dua puluh lima milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop menjadi lebih rendah tanpa menyempit banyak: volume sekuncup 59 mililiter dengan fraksi ejeksi 69 persen.",
+     "spoken": "Lup menjadi lebih rendah tanpa menyempit banyak: volume sekuncup lima puluh sembilan mililiter dengan fraksi ejeksi enam puluh sembilan persen."
+    },
+    {
+     "text": "Garis kontraktilitas melandai, dan di sinilah letak kehati-hatiannya.",
+     "spoken": "Garis kontraktilitas melandai, dan di sinilah letak kehati-hatiannya."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima lebih kuat beraktivitas karena hambatannya berkurang tanpa curah jantungnya ikut jatuh.",
+     "spoken": "Bima lebih kuat beraktivitas karena hambatannya berkurang tanpa curah jantungnya ikut jatuh."
+    },
+    {
+     "text": "Fraksi ejeksi dipantau dengan ekokardiografi berkala, karena obat ini dapat menurunkannya terlalu jauh.",
+     "spoken": "Fraksi ejeksi dipantau dengan ekokardiografi berkala, karena obat ini dapat menurunkannya terlalu jauh."
+    },
+    {
+     "text": "Obat ini tidak diberikan pada kehamilan, dan interaksinya dengan obat lain perlu diperiksa sebelum dimulai.",
+     "spoken": "Obat ini tidak diberikan pada kehamilan, dan interaksinya dengan obat lain perlu diperiksa sebelum dimulai."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Pedoman menempatkannya untuk pasien yang tetap bergejala meskipun sudah mendapat terapi obat yang optimal.",
+     "spoken": "Pedoman menempatkannya untuk pasien yang tetap bergejala meskipun sudah mendapat terapi obat yang optimal."
+    }
+   ]
+  }
+ ]
+}

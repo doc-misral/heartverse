@@ -1,0 +1,138 @@
+{
+ "lesson": "loop_diuretic",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "loop_diuretic.mp3",
+   "duration": 26.11
+  },
+  {
+   "chapter": "wiggers",
+   "file": "loop_diuretic.mp3",
+   "duration": 9.27
+  },
+  {
+   "chapter": "pv",
+   "file": "loop_diuretic.mp3",
+   "duration": 20.84
+  },
+  {
+   "chapter": "bima",
+   "file": "loop_diuretic.mp3",
+   "duration": 15.69
+  },
+  {
+   "chapter": "end",
+   "file": "loop_diuretic.mp3",
+   "duration": 7.57
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.35,
+   "text": "Keluhan sesak pada gagal jantung berasal dari tekanan tinggi di belakang ventrikel kiri, bukan dari fraksi ejeksinya.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.77,
+   "end": 13.06,
+   "text": "Diuretik loop bekerja di lengkung Henle: natrium dan air keluar lewat urine, sehingga volume yang beredar berkurang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.48,
+   "end": 22.05,
+   "text": "Tekanan atrium kiri turun dari 20 menjadi 15 milimeter merkuri, dan tekanan paru rerata dari 34 menjadi 27.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 22.47,
+   "end": 25.21,
+   "text": "Kekuatan ototnya sendiri tidak berubah sama sekali.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 26.29,
+   "end": 30.08,
+   "text": "Sebelum terapi, tekanan akhir diastolik 19 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 30.5,
+   "end": 34.48,
+   "text": "Sesudahnya 15 milimeter merkuri, dan garis volume bergeser ke bawah.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 35.56,
+   "end": 39.35,
+   "text": "Titik B sebelum terapi berada di 253 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 39.77,
+   "end": 44.1,
+   "text": "Sesudah diuretik, loop bergeser ke kiri: 239 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 44.52,
+   "end": 55.32,
+   "text": "Di sinilah pertukarannya: volume sekuncup turun dari 61 menjadi 58 mililiter, dan aliran maju dari 3,6 menjadi 3,3 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 56.4,
+   "end": 59.45,
+   "text": "Napas Bima lebih lega dan ia bisa berbaring lebih datar.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 59.87,
+   "end": 63.76,
+   "text": "Bila dosisnya berlebihan, ia pusing, lemas, dan fungsi ginjalnya memburuk.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 64.18,
+   "end": 71.01,
+   "text": "Karena itu dosisnya disesuaikan dengan beratnya kongesti, dipantau lewat berat badan, tekanan darah, kalium, dan kreatinin.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 72.09,
+   "end": 78.58,
+   "text": "Diuretik meredakan gejala dengan cepat, tetapi tidak mengubah perjalanan penyakit. Yang mengubahnya adalah terapi dasar.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

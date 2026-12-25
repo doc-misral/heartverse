@@ -1,0 +1,250 @@
+{
+ "lesson": "mitral_stenosis",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "mitral_stenosis.mp3",
+   "duration": 41.74
+  },
+  {
+   "chapter": "wiggers",
+   "file": "mitral_stenosis.mp3",
+   "duration": 40.63
+  },
+  {
+   "chapter": "pv",
+   "file": "mitral_stenosis.mp3",
+   "duration": 33.02
+  },
+  {
+   "chapter": "bima",
+   "file": "mitral_stenosis.mp3",
+   "duration": 29.16
+  },
+  {
+   "chapter": "end",
+   "file": "mitral_stenosis.mp3",
+   "duration": 13.47
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 4.19,
+   "text": "Normalnya katup mitral terbuka lebar dan darah mengalir mudah ke ventrikel kiri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 4.61,
+   "end": 12.15,
+   "text": "Pada stenosis mitral daunnya menebal dan tepinya melekat di komisura. Penyebab tersering di Indonesia adalah penyakit jantung rematik.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.57,
+   "end": 17.14,
+   "text": "Saat diastol, badan daun menggelembung tetapi ujungnya tertahan: gambaran doming.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 17.56,
+   "end": 23.12,
+   "text": "Luas katup yang normalnya empat sampai enam sentimeter persegi di sini tinggal 1 sentimeter persegi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 23.54,
+   "end": 27.65,
+   "text": "Darah melesat lewat celah sempit sebagai pancaran cepat di ventrikel kiri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 28.07,
+   "end": 34.44,
+   "text": "Untuk mempertahankan aliran dibutuhkan beda tekanan yang lebih besar, sehingga darah tertahan dan atrium kiri membesar.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 34.86,
+   "end": 40.84,
+   "text": "Tekanan itu diteruskan ke vena pulmonalis, lalu ke arteri pulmonalis, dan ventrikel kanan bekerja lebih berat.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 41.92,
+   "end": 49.37,
+   "text": "Garis hijau sudah tinggi sejak awal siklus: rata-rata 18 milimeter merkuri, dibanding 7 pada jantung normal.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 49.79,
+   "end": 55.61,
+   "text": "Pada jantung normal garis hijau dan biru segera bertemu. Di sini keduanya tetap terpisah sepanjang diastol.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 56.03,
+   "end": 60.84,
+   "text": "Rata-rata jarak itu adalah gradien transmitral, sekitar 14 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 61.26,
+   "end": 66.54,
+   "text": "Setelah S2 terdengar opening snap, lalu murmur diastolik bernada rendah seperti gemuruh di apeks.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 66.96,
+   "end": 70.24,
+   "text": "Garis jingga naik lebih landai, karena ventrikel terisi lambat.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 70.66,
+   "end": 75.73,
+   "text": "Saat denyut naik, yang paling terpotong adalah diastol, padahal di situlah darah melewati katup.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 5
+  },
+  {
+   "start": 76.15,
+   "end": 81.47,
+   "text": "Gradien melebar menjadi sekitar 18 milimeter merkuri dan tekanan atrium kiri ikut naik.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 6
+  },
+  {
+   "start": 82.55,
+   "end": 87.3,
+   "text": "Garis putus-putus abu-abu adalah kondisi normal. Pengisian dari A ke B terhambat.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 87.72,
+   "end": 94.16,
+   "text": "Titik B bergeser ke kiri: volume akhir diastol turun dari 121 menjadi 109 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 94.58,
+   "end": 99.54,
+   "text": "Loop menyempit dan volume sekuncup turun dari 72 menjadi 58 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 99.96,
+   "end": 106.34,
+   "text": "Garis kontraktilitas tidak berubah: masalahnya bukan kemampuan memompa, melainkan darah yang masuk terlalu sedikit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 106.76,
+   "end": 114.49,
+   "text": "Saat denyut naik, loop makin sempit dan volume sekuncup turun lagi ke 37 mililiter, sehingga curah jantung hampir tidak bertambah.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 4
+  },
+  {
+   "start": 115.57,
+   "end": 120.88,
+   "text": "Tekanan atrium kiri yang tinggi diteruskan ke kapiler paru, cairan merembes, dan paru menjadi kaku.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 121.3,
+   "end": 129.36,
+   "text": "Saat istirahat keluhannya ringan, tetapi saat naik tangga denyutnya naik, waktu pengisian memendek, dan ia sesak: dispnea saat aktivitas.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 129.78,
+   "end": 132.77,
+   "text": "Curah jantung yang sulit bertambah juga membuatnya cepat lelah.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 133.19,
+   "end": 139.64,
+   "text": "Atrium kiri yang melebar memudahkan gangguan irama, dan pada penyakit lanjut sesak muncul saat berbaring: ortopnea.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 140.06,
+   "end": 143.65,
+   "text": "Berat keluhan tiap pasien bisa berbeda walaupun luas katupnya sama.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 4
+  },
+  {
+   "start": 144.73,
+   "end": 146.86,
+   "text": "Semuanya berawal dari satu celah yang sempit.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 147.28,
+   "end": 150.59,
+   "text": "Tekanan atrium kiri naik dan gradien menetap sepanjang diastol.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 151.01,
+   "end": 157.12,
+   "text": "Pengisian ventrikel berkurang, Bima sesak dan cepat lelah. Berikutnya, bagaimana tiap terapi memutus rantai ini.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

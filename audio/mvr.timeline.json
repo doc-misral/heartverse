@@ -1,0 +1,178 @@
+{
+ "lesson": "mvr",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "mvr.mp3",
+   "duration": 38.95
+  },
+  {
+   "chapter": "wiggers",
+   "file": "mvr.mp3",
+   "duration": 23.48
+  },
+  {
+   "chapter": "pv",
+   "file": "mvr.mp3",
+   "duration": 18.75
+  },
+  {
+   "chapter": "bima",
+   "file": "mvr.mp3",
+   "duration": 29.52
+  },
+  {
+   "chapter": "end",
+   "file": "mvr.mp3",
+   "duration": 5.79
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.52,
+   "text": "Bila katup sudah terlalu kaku, mengalami kalsifikasi berat, atau bocor, balon bukan pilihan yang baik.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 5.94,
+   "end": 9.99,
+   "text": "Melalui bedah jantung terbuka, daun katup yang rusak diangkat dari anulus mitral.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 10.41,
+   "end": 14.93,
+   "text": "Katup prostetik diturunkan ke tempat katup lama. Yang terlihat ini katup mekanik dua daun.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 15.35,
+   "end": 19.58,
+   "text": "Cincin jahitnya dijahit melingkar pada anulus, dan katup baru langsung bekerja.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 20.0,
+   "end": 24.04,
+   "text": "Setelah terpasang, kedua cakramnya membuka dan menutup mengikuti beda tekanan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 24.46,
+   "end": 28.59,
+   "text": "Saat tekanan atrium kiri lebih tinggi, kedua cakram berputar dan membuka.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 29.01,
+   "end": 33.54,
+   "text": "Saat tekanan ventrikel naik, keduanya menutup, dan darah tidak kembali ke atrium.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 33.96,
+   "end": 38.05,
+   "text": "Aliran ke ventrikel kiri jauh lebih lancar dan bendungan di atrium kiri berkurang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 7
+  },
+  {
+   "start": 39.13,
+   "end": 43.08,
+   "text": "Ingat kembali jarak lebar antara garis hijau dan biru sebelum operasi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 43.5,
+   "end": 52.63,
+   "text": "Setelah operasi gradien turun dari 14 menjadi 4 milimeter merkuri. Gradien kecil ini wajar, karena lubang prostetik tidak selebar katup asli yang sehat.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 53.05,
+   "end": 61.53,
+   "text": "Tekanan atrium kiri turun dari 18 menjadi 8. Pada katup mekanik terdengar klik tajam; bila klik meredam, pikirkan gangguan fungsi katup.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 62.61,
+   "end": 69.47,
+   "text": "Titik B bergeser ke kanan: volume akhir diastol naik dari 109 menjadi 123 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 69.89,
+   "end": 77.63,
+   "text": "Volume sekuncup naik dari 58 menjadi 70 mililiter, dan curah jantung dari 5 menjadi 5,6 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 78.05,
+   "end": 80.28,
+   "text": "Kemiringan garis kontraktilitas tidak berubah.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 81.36,
+   "end": 88.76,
+   "text": "Perbaikan hemodinamik terjadi segera, tetapi Bima tetap menjalani pemulihan operasi beberapa minggu sebelum berjalan jauh tanpa sesak.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 89.18,
+   "end": 98.56,
+   "text": "Katup mekanik tahan lama, tetapi memicu bekuan darah, sehingga perlu warfarin seumur hidup dengan pemantauan INR. Antikoagulan oral langsung tidak direkomendasikan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 98.98,
+   "end": 109.8,
+   "text": "Katup bioprostetik umumnya tanpa warfarin seumur hidup, tetapi fungsinya dapat menurun setelah bertahun-tahun. Kenali trombosis katup, perdarahan, infeksi, dan kebocoran di sekitar cincin.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 110.88,
+   "end": 115.59,
+   "text": "Penggantian katup menghilangkan hambatan utamanya, dengan harga pemantauan katup seumur hidup.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,122 @@
+{
+ "lesson": "transfusion",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "transfusion.mp3",
+   "duration": 21.01
+  },
+  {
+   "chapter": "wiggers",
+   "file": "transfusion.mp3",
+   "duration": 12.01
+  },
+  {
+   "chapter": "pv",
+   "file": "transfusion.mp3",
+   "duration": 10.08
+  },
+  {
+   "chapter": "bima",
+   "file": "transfusion.mp3",
+   "duration": 15.74
+  },
+  {
+   "chapter": "end",
+   "file": "transfusion.mp3",
+   "duration": 6.48
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.3,
+   "text": "Pada perdarahan, yang hilang bukan hanya volume, melainkan juga sel darah merah yang membawa oksigen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 5.72,
+   "end": 12.73,
+   "text": "Transfusi mengembalikan keduanya: pengisian menjadi 111 mililiter dengan volume sekuncup 60 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.15,
+   "end": 20.11,
+   "text": "Indeks jantung menjadi 3,1 liter per menit per meter persegi dan laju turun menjadi 98 kali per menit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 21.19,
+   "end": 27.57,
+   "text": "Tekanan darah menjadi 130 per 88 milimeter merkuri dengan tekanan nadi 42.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 27.99,
+   "end": 32.12,
+   "text": "Tekanan akhir diastolik 7 milimeter merkuri, kembali pada kisaran yang wajar.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 33.2,
+   "end": 38.81,
+   "text": "Loop kembali lebar: volume sekuncup 60 mililiter dengan fraksi ejeksi 54 persen.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 39.23,
+   "end": 42.2,
+   "text": "Kontraktilitasnya memang tidak pernah berubah sejak awal.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 43.28,
+   "end": 46.56,
+   "text": "Bima menghangat, kesadarannya jernih, dan air kemihnya kembali.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 46.98,
+   "end": 53.37,
+   "text": "Pada perdarahan hebat, komponen darah diberikan seimbang, dan suhu tubuh, kalsium, serta keasaman darah ikut dijaga.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 53.79,
+   "end": 57.94,
+   "text": "Semua itu tidak berarti apa-apa bila sumber perdarahannya belum dihentikan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 59.02,
+   "end": 64.42,
+   "text": "Pada syok hipovolemik, jawabannya mengganti yang hilang dan menutup kerannya, bukan memacu jantung yang sehat.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

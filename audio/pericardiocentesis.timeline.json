@@ -1,0 +1,170 @@
+{
+ "lesson": "pericardiocentesis",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "pericardiocentesis.mp3",
+   "duration": 41.65
+  },
+  {
+   "chapter": "wiggers",
+   "file": "pericardiocentesis.mp3",
+   "duration": 20.59
+  },
+  {
+   "chapter": "pv",
+   "file": "pericardiocentesis.mp3",
+   "duration": 19.39
+  },
+  {
+   "chapter": "bima",
+   "file": "pericardiocentesis.mp3",
+   "duration": 26.18
+  },
+  {
+   "chapter": "end",
+   "file": "pericardiocentesis.mp3",
+   "duration": 8.25
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.61,
+   "text": "Tindakannya dituntun ekokardiografi, supaya jarum menuju tempat cairan paling tebal dan jauh dari ruang jantung.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 7.03,
+   "end": 13.19,
+   "text": "Jarum masuk di bawah tulang dada, diarahkan ke bahu kiri, menembus kulit dan diafragma menuju kantong perikardium.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.61,
+   "end": 21.73,
+   "text": "Ujung jarum berhenti di dalam rongga berisi cairan dan tidak menembus dinding jantung. Posisinya dipastikan lebih dulu sebelum apa pun disedot.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 22.15,
+   "end": 26.64,
+   "text": "Cairan disedot. Perhatikan rongga gelap yang menyusut dan jantung yang kembali mengembang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 27.06,
+   "end": 36.83,
+   "text": "Ruangnya kembali: ventrikel kiri terisi dari 66 menjadi 132 mililiter, dan volume sekuncup dari 30 menjadi 79.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 37.25,
+   "end": 40.75,
+   "text": "Aliran balik vena tidak lagi tertahan, sehingga bendungan di leher mereda.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 41.83,
+   "end": 49.33,
+   "text": "Sebelum tindakan, tekanan pengisian bertemu di satu nilai: ventrikel kiri 19 dan atrium kanan 17 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 49.75,
+   "end": 56.85,
+   "text": "Sesudahnya keduanya berpisah kembali: 10 dan 2 milimeter merkuri. Hilangnya equalisasi adalah tanda tindakan berhasil.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 57.27,
+   "end": 61.34,
+   "text": "Tekanan nadi melebar dari 23 menjadi 50 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 62.42,
+   "end": 66.37,
+   "text": "Loop yang tadi menyusut kembali melebar begitu pengisian tidak lagi dibatasi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 66.79,
+   "end": 74.88,
+   "text": "Titik akhir diastol bergerak ke kanan, dari 66 ke 132 mililiter, dengan kontraktilitas yang sama seperti sebelumnya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 75.3,
+   "end": 80.73,
+   "text": "Kerja sekuncup naik tanpa satu pun obat yang menambah tenaga otot. Yang dikembalikan hanya ruangnya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 81.81,
+   "end": 91.64,
+   "text": "Curah jantung naik dari 3,8 menjadi 6,2 liter per menit, dan denyutnya turun dari 125 menjadi 78 kali per menit.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 92.06,
+   "end": 94.89,
+   "text": "Bima kembali bisa berjalan tanpa kepala terasa ringan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 95.31,
+   "end": 102.37,
+   "text": "Kateter sering ditinggal beberapa hari supaya cairan tidak terkumpul lagi, dan cairannya diperiksa untuk mencari penyebabnya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 102.79,
+   "end": 106.91,
+   "text": "Pada diseksi aorta atau perdarahan trauma, penanganannya bedah, bukan jarum.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 107.99,
+   "end": 115.16,
+   "text": "Tamponade adalah masalah ruang. Mengembalikan ruang itu menyelesaikan masalahnya seketika, tetapi penyebabnya tetap harus dicari.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

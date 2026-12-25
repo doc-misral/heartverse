@@ -1,0 +1,132 @@
+{
+ "lesson": "atrial_fibrillation",
+ "title": "Fibrilasi atrium",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada irama sinus, atrium berkontraksi tepat sebelum ventrikel, dan dorongan itu menambah sekitar seperlima isi akhir diastol.",
+     "spoken": "Pada irama sinus, atrium berkontraksi tepat sebelum ventrikel, dan dorongan itu menambah sekitar seperlima isi akhir diastol."
+    },
+    {
+     "text": "Pada fibrilasi atrium, dinding atrium hanya bergetar. Perhatikan riak halus di kedua atrium: tidak ada kontraksi yang serentak.",
+     "spoken": "Pada fibrilasi atrium, dinding atrium hanya bergetar. Perhatikan riak halus di kedua atrium: tidak ada kontraksi yang serentak."
+    },
+    {
+     "text": "Karena tidak ada dorongan, atrium berubah dari pompa menjadi sekadar saluran, dan lama-lama ia melebar.",
+     "spoken": "Karena tidak ada dorongan, atrium berubah dari pompa menjadi sekadar saluran, dan lama-lama ia melebar."
+    },
+    {
+     "text": "Pengisian ventrikel kini sepenuhnya bergantung pada aliran pasif: ventrikel kiri terisi 83 mililiter.",
+     "spoken": "Pengisian ventrikel kini sepenuhnya bergantung pada aliran pasif: ventrikel kiri terisi delapan puluh tiga mililiter."
+    },
+    {
+     "text": "Laju ventrikel 145 kali per menit, dan diastol yang pendek membuat volume sekuncup tinggal 37 mililiter.",
+     "spoken": "Laju ventrikel seratus empat puluh lima kali per menit, dan diastol yang pendek membuat volume sekuncup tinggal tiga puluh tujuh mililiter."
+    },
+    {
+     "text": "Darah yang diam di atrium kiri, terutama di kantong kecilnya, mudah menggumpal. Dari sanalah stroke berasal.",
+     "spoken": "Darah yang diam di atrium kiri, terutama di kantong kecilnya, mudah menggumpal. Dari sanalah stroke berasal."
+    },
+    {
+     "text": "Satu hal yang tidak bisa diperlihatkan model ini: jarak antardenyut pada fibrilasi atrium tidak teratur, sedangkan simulasi ini menghitung satu denyut tunak.",
+     "spoken": "Satu hal yang tidak bisa diperlihatkan model ini: jarak antardenyut pada fibrilasi atrium tidak teratur, sedangkan simulasi ini menghitung satu denyut tunak."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Pada irama sinus, tekanan atrium punya gelombang a, yaitu puncak kecil dari kontraksi atrium.",
+     "spoken": "Pada irama sinus, tekanan atrium punya gelombang a, yaitu puncak kecil dari kontraksi atrium."
+    },
+    {
+     "text": "Pada fibrilasi atrium, gelombang a itu hilang sama sekali. Yang tersisa hanya gelombang pengisian pasif.",
+     "spoken": "Pada fibrilasi atrium, gelombang a itu hilang sama sekali. Yang tersisa hanya gelombang pengisian pasif."
+    },
+    {
+     "text": "Di elektrokardiogram, gelombang P digantikan garis dasar yang bergetar halus, dengan jarak antar-QRS yang tidak teratur.",
+     "spoken": "Di elektrokardiogram, gelombang pe digantikan garis dasar yang bergetar halus, dengan jarak antar-ki er es yang tidak teratur."
+    },
+    {
+     "text": "Waktu pengisian tinggal 110 milidetik, jadi ventrikel tidak sempat terisi penuh.",
+     "spoken": "Waktu pengisian tinggal seratus sepuluh milidetik, jadi ventrikel tidak sempat terisi penuh."
+    },
+    {
+     "text": "Bunyi jantung pertama berubah-ubah kuatnya dari denyut ke denyut, karena isi ventrikel memang berbeda-beda.",
+     "spoken": "Bunyi jantung pertama berubah-ubah kuatnya dari denyut ke denyut, karena isi ventrikel memang berbeda-beda."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Tanpa dorongan atrium, titik akhir diastol bergeser ke kiri: 83 mililiter.",
+     "spoken": "Tanpa dorongan atrium, titik akhir diastol bergeser ke kiri: delapan puluh tiga mililiter."
+    },
+    {
+     "text": "Loop menjadi lebih sempit, sehingga volume sekuncup 37 mililiter.",
+     "spoken": "Lup menjadi lebih sempit, sehingga volume sekuncup tiga puluh tujuh mililiter."
+    },
+    {
+     "text": "Pada ventrikel yang lentur, kehilangan ini kecil. Pada ventrikel yang kaku, seperti hipertrofi atau stenosis mitral, kehilangan yang sama bisa menjatuhkan curah jantung.",
+     "spoken": "Pada ventrikel yang lentur, kehilangan ini kecil. Pada ventrikel yang kaku, seperti hipertrofi atau stenosis mitral, kehilangan yang sama bisa menjatuhkan curah jantung."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima merasa dadanya berdebar tidak beraturan, kadang seperti berhenti sejenak lalu berdebar lagi.",
+     "spoken": "Bima merasa dadanya berdebar tidak beraturan, kadang seperti berhenti sejenak lalu berdebar lagi."
+    },
+    {
+     "text": "Saat berjalan ia cepat lelah, karena lajunya sudah tinggi sejak istirahat dan tidak bisa naik lagi dengan tenang.",
+     "spoken": "Saat berjalan ia cepat lelah, karena lajunya sudah tinggi sejak istirahat dan tidak bisa naik lagi dengan tenang."
+    },
+    {
+     "text": "Nadi di pergelangan terasa lebih jarang daripada bunyi jantungnya, karena sebagian denyut terlalu lemah untuk sampai ke tepi.",
+     "spoken": "Nadi di pergelangan terasa lebih jarang daripada bunyi jantungnya, karena sebagian denyut terlalu lemah untuk sampai ke tepi."
+    },
+    {
+     "text": "Laju yang terus-menerus cepat selama berminggu-minggu dapat melemahkan ventrikel, dan itu disebut kardiomiopati akibat takikardia.",
+     "spoken": "Laju yang terus-menerus cepat selama berminggu-minggu dapat melemahkan ventrikel, dan itu disebut kardiomiopati akibat takikardia."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Ada tiga keputusan yang berdiri sendiri: mencegah stroke, mengendalikan laju, dan mempertimbangkan mengembalikan irama.",
+     "spoken": "Ada tiga keputusan yang berdiri sendiri: mencegah stroke, mengendalikan laju, dan mempertimbangkan mengembalikan irama."
+    },
+    {
+     "text": "Yang paling menentukan nasib pasien adalah pencegahan stroke, dan keputusannya dinilai dengan skor risiko, bukan dengan seberapa sering fibrilasinya muncul.",
+     "spoken": "Yang paling menentukan nasib pasien adalah pencegahan stroke, dan keputusannya dinilai dengan skor risiko, bukan dengan seberapa sering fibrilasinya muncul."
+    },
+    {
+     "text": "Kendali laju menurunkan laju ventrikel, tetapi iramanya tetap fibrilasi atrium.",
+     "spoken": "Kendali laju menurunkan laju ventrikel, tetapi iramanya tetap fibrilasi atrium."
+    },
+    {
+     "text": "Bila irama sinus dikembalikan, dorongan atrium kembali: pengisian naik dari 83 menjadi 127 mililiter dan volume sekuncup dari 37 menjadi 76.",
+     "spoken": "Bila irama sinus dikembalikan, dorongan atrium kembali: pengisian naik dari delapan puluh tiga menjadi seratus dua puluh tujuh mililiter dan volume sekuncup dari tiga puluh tujuh menjadi tujuh puluh enam."
+    },
+    {
+     "text": "Pemulihan mekanik atrium tertinggal di belakang pemulihan listriknya, jadi antikoagulan tetap diteruskan selama masa itu.",
+     "spoken": "Pemulihan mekanik atrium tertinggal di belakang pemulihan listriknya, jadi antikoagulan tetap diteruskan selama masa itu."
+    }
+   ]
+  }
+ ]
+}

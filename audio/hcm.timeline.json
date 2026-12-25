@@ -1,0 +1,258 @@
+{
+ "lesson": "hcm",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "hcm.mp3",
+   "duration": 52.08
+  },
+  {
+   "chapter": "wiggers",
+   "file": "hcm.mp3",
+   "duration": 42.13
+  },
+  {
+   "chapter": "pv",
+   "file": "hcm.mp3",
+   "duration": 26.94
+  },
+  {
+   "chapter": "bima",
+   "file": "hcm.mp3",
+   "duration": 27.55
+  },
+  {
+   "chapter": "end",
+   "file": "hcm.mp3",
+   "duration": 37.34
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.09,
+   "text": "Pada jantung normal, septum setebal dinding yang lain dan saluran keluar ventrikel kiri lapang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 5.51,
+   "end": 10.69,
+   "text": "Di sini ototnya menebal, paling tebal di pangkal septum, dan menonjol ke dalam saluran keluar.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 11.11,
+   "end": 18.11,
+   "text": "Rongganya menjadi kecil: ventrikel kiri hanya terisi 77 mililiter, meskipun ototnya justru lebih kuat.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 18.53,
+   "end": 22.26,
+   "text": "Saat sistol, darah menyembur deras melewati saluran yang sudah sempit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 22.68,
+   "end": 29.55,
+   "text": "Aliran deras itu menyeret daun mitral anterior ke arah septum. Daunnya tersedot, lalu ikut menyumbat salurannya sendiri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 29.97,
+   "end": 35.8,
+   "text": "Karena daun mitral tertarik ke depan, katup mitral ikut bocor sedikit, dan kebocorannya mengarah ke belakang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 36.22,
+   "end": 43.29,
+   "text": "Jadi hambatannya tidak tetap. Luas tersempitnya 1 sentimeter persegi, dan itu terjadi di pertengahan sampai akhir sistol.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 43.71,
+   "end": 51.18,
+   "text": "Penebalan ini juga membuat jarak antarpembuluh kecil di otot bertambah, sehingga pasien bisa nyeri dada meskipun pembuluh koronernya bersih.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 7
+  },
+  {
+   "start": 52.26,
+   "end": 58.64,
+   "text": "Tekanan ventrikel kiri menjulang jauh di atas tekanan aorta: gradien puncaknya 52 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 59.06,
+   "end": 66.54,
+   "text": "Perhatikan bentuknya. Karena penyempitannya datang belakangan, gradien memuncak di akhir sistol, bukan di awal seperti stenosis katup.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 66.96,
+   "end": 73.38,
+   "text": "Nadi karotis terasa naik cepat lalu melemah di tengah, berbeda dengan nadi stenosis aorta yang lambat dan lemah sejak awal.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 73.8,
+   "end": 79.44,
+   "text": "Tekanan akhir diastoliknya 25 milimeter merkuri, karena ruang yang tebal sulit menerima darah.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 79.86,
+   "end": 86.57,
+   "text": "Tekanan atrium kiri rerata 25 milimeter merkuri, dan atrium bekerja lebih keras untuk mengisi ruang yang kaku.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 86.99,
+   "end": 93.31,
+   "text": "Elektrokardiogram biasanya menunjukkan voltase tinggi dengan perubahan gelombang T, meskipun gambarannya tidak khas.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 5
+  },
+  {
+   "start": 94.39,
+   "end": 98.29,
+   "text": "Loopnya menjulang tinggi dan sempit: tekanan besar untuk volume yang kecil.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 98.71,
+   "end": 103.71,
+   "text": "Garis kontraktilitas sangat tegak. Masalahnya bukan tenaga, melainkan jalan keluar dan ruang.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 104.13,
+   "end": 109.35,
+   "text": "Garis pengisian melengkung curam: untuk menambah sedikit volume, tekanannya harus naik banyak.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 109.77,
+   "end": 115.32,
+   "text": "Titik akhir diastol hanya 77 mililiter, dan volume sekuncup 57 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 115.74,
+   "end": 120.25,
+   "text": "Sebagian besar kerja ventrikel habis untuk melawan hambatan di salurannya sendiri.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 4
+  },
+  {
+   "start": 121.33,
+   "end": 125.64,
+   "text": "Bima mengeluh dada tertekan dan kepala ringan saat naik tangga, kadang hampir pingsan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 126.06,
+   "end": 132.77,
+   "text": "Hambatannya memberat bila isi ventrikel berkurang: berdiri mendadak, dehidrasi, mengejan, atau setelah makan besar.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 133.19,
+   "end": 138.2,
+   "text": "Karena itu diuretik berlebih dan obat yang melebarkan pembuluh justru berbahaya pada keadaan ini.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 138.62,
+   "end": 147.8,
+   "text": "Penilaian risiko kematian mendadak dikerjakan terpisah dengan alat risiko khusus, dan defibrilator dipertimbangkan atas dasar itu, bukan atas dasar gradiennya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 148.88,
+   "end": 156.39,
+   "text": "Ambang yang dipakai pedoman adalah gradien lima puluh milimeter merkuri, saat istirahat atau saat diprovokasi, pada pasien yang bergejala.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 156.81,
+   "end": 163.18,
+   "text": "Terapi pertamanya beta-blocker yang tidak melebarkan pembuluh, dan bila tidak dapat diberikan, verapamil atau diltiazem.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 163.6,
+   "end": 170.54,
+   "text": "Bila gejala menetap, ditambahkan disopiramid, atau penghambat miosin jantung seperti mavacamten dengan pemantauan fraksi ejeksi.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 170.96,
+   "end": 177.5,
+   "text": "Bila obat tidak cukup, sebagian septum dikurangi. Gradien turun dari 52 menjadi 10 milimeter merkuri.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 177.92,
+   "end": 185.14,
+   "text": "Miektomi bedah atau ablasi septal alkohol dipilih menurut anatomi, penyakit penyerta, dan risiko bedahnya, di pusat yang berpengalaman.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,104 @@
+{
+ "lesson": "teer",
+ "title": "TEER (klip katup mitral)",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Prosedur dan aliran darah",
+   "cues": [
+    {
+     "text": "Tidak semua pasien kuat menjalani bedah jantung terbuka. Untuk mereka ada perbaikan lewat kateter.",
+     "spoken": "Tidak semua pasien kuat menjalani bedah jantung terbuka. Untuk mereka ada perbaikan lewat kateter."
+    },
+    {
+     "text": "Kateter masuk dari vena femoralis dan naik melalui vena kava inferior ke atrium kanan.",
+     "spoken": "Kateter masuk dari vena femoralis dan naik melalui vena kava inferior ke atrium kanan."
+    },
+    {
+     "text": "Septum interatrial ditembus untuk mencapai atrium kiri.",
+     "spoken": "Septum interatrial ditembus untuk mencapai atrium kiri."
+    },
+    {
+     "text": "Klip yang masih terbuka diturunkan melewati katup mitral, tepat di tempat kebocorannya.",
+     "spoken": "Klip yang masih terbuka diturunkan melewati katup mitral, tepat di tempat kebocorannya."
+    },
+    {
+     "text": "Lengannya menutup dan menjepit tepi kedua daun, sehingga katup terbagi menjadi dua lubang.",
+     "spoken": "Lengannya menutup dan menjepit tepi kedua daun, sehingga katup terbagi menjadi dua lubang."
+    },
+    {
+     "text": "Kateter ditarik keluar dan klip tertinggal di tempatnya.",
+     "spoken": "Kateter ditarik keluar dan klip tertinggal di tempatnya."
+    },
+    {
+     "text": "Fraksi regurgitasi turun dari 52 menjadi 26 persen: berkurang banyak, tetapi biasanya tidak sampai nol.",
+     "spoken": "Fraksi regurgitasi turun dari lima puluh dua menjadi dua puluh enam persen: berkurang banyak, tetapi biasanya tidak sampai nol."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Gelombang v yang tinggi adalah penanda kebocoran yang besar.",
+     "spoken": "Gelombang v yang tinggi adalah penanda kebocoran yang besar."
+    },
+    {
+     "text": "Setelah klip terpasang, gelombang v mengecil dan tekanan atrium kiri turun menjadi 8 milimeter merkuri.",
+     "spoken": "Setelah klip terpasang, gelombang ve mengecil dan tekanan atrium kiri turun menjadi delapan milimeter merkuri."
+    },
+    {
+     "text": "Perhatikan harga yang dibayar: luas katup menyempit menjadi 2,4 sentimeter persegi dan muncul gradien diastolik sekitar 6 milimeter merkuri.",
+     "spoken": "Perhatikan harga yang dibayar: luas katup menyempit menjadi dua koma empat sentimeter persegi dan muncul gradien diastolik sekitar enam milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Sebelum tindakan, volume sekuncup total 127 mililiter dan yang maju hanya 61 mililiter.",
+     "spoken": "Sebelum tindakan, volume sekuncup total seratus dua puluh tujuh mililiter dan yang maju hanya enam puluh satu mililiter."
+    },
+    {
+     "text": "Setelah klip, keduanya mendekat: total 85 mililiter dan yang maju 63 mililiter.",
+     "spoken": "Setelah klip, keduanya mendekat: total delapan puluh lima mililiter dan yang maju enam puluh tiga mililiter."
+    },
+    {
+     "text": "Fraksi ejeksi turun dari 63 menjadi 49 persen, dengan alasan yang sama seperti setelah operasi.",
+     "spoken": "Fraksi ejeksi turun dari enam puluh tiga menjadi empat puluh sembilan persen, dengan alasan yang sama seperti setelah operasi."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Keluhan berkurang dan pemulihannya jauh lebih singkat daripada bedah terbuka.",
+     "spoken": "Keluhan berkurang dan pemulihannya jauh lebih singkat daripada bedah terbuka."
+    },
+    {
+     "text": "Pedoman katup 2025 mempertimbangkan TEER pada pasien bergejala dengan risiko bedah tinggi dan anatomi katup yang sesuai.",
+     "spoken": "Pedoman katup dua ribu dua puluh lima mempertimbangkan ti i i ar pada pasien bergejala dengan risiko bedah tinggi dan anatomi katup yang sesuai."
+    },
+    {
+     "text": "Bila kebocoran sisanya masih bermakna, atau gradien setelah klip terlalu tinggi, hasilnya kurang baik. Karena itu pemilihan pasien dikerjakan oleh tim katup.",
+     "spoken": "Bila kebocoran sisanya masih bermakna, atau gradien setelah klip terlalu tinggi, hasilnya kurang baik. Karena itu pemilihan pasien dikerjakan oleh tim katup."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Klip menukar sebagian kebocoran dengan sedikit penyempitan. Pada pasien yang tepat, pertukaran itu menguntungkan.",
+     "spoken": "Klip menukar sebagian kebocoran dengan sedikit penyempitan. Pada pasien yang tepat, pertukaran itu menguntungkan."
+    }
+   ]
+  }
+ ]
+}

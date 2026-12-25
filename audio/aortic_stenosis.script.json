@@ -1,0 +1,148 @@
+{
+ "lesson": "aortic_stenosis",
+ "title": "Stenosis aorta",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Normalnya ketiga daun katup aorta membuka lebar, hampir tanpa hambatan dari ventrikel kiri ke aorta.",
+     "spoken": "Normalnya ketiga daun katup aorta membuka lebar, hampir tanpa hambatan dari ventrikel kiri ke aorta."
+    },
+    {
+     "text": "Pada stenosis aorta daunnya menebal dan mengapur, sehingga bukaannya terbatas. Penyebab tersering adalah degeneratif pada usia lanjut dan katup bikuspid pada usia lebih muda.",
+     "spoken": "Pada stenosis aorta daunnya menebal dan mengapur, sehingga bukaannya terbatas. Penyebab tersering adalah degeneratif pada usia lanjut dan katup bikuspid pada usia lebih muda."
+    },
+    {
+     "text": "Luas katup yang normalnya tiga sampai empat sentimeter persegi di sini tinggal 0,8 sentimeter persegi.",
+     "spoken": "Luas katup yang normalnya tiga sampai empat sentimeter persegi di sini tinggal nol koma delapan sentimeter persegi."
+    },
+    {
+     "text": "Darah keluar sebagai pancaran cepat: kecepatan puncaknya 4,8 meter per detik, dibanding sekitar satu koma empat pada katup normal.",
+     "spoken": "Darah keluar sebagai pancaran cepat: kecepatan puncaknya empat koma delapan meter per detik, dibanding sekitar satu koma empat pada katup normal."
+    },
+    {
+     "text": "Dengan rumus ΔP sama dengan empat kali v kuadrat, beda tekanan rerata selama ejeksi menjadi 42 milimeter merkuri.",
+     "spoken": "Dengan rumus delta pe sama dengan empat kali ve kuadrat, beda tekanan rerata selama ejeksi menjadi empat puluh dua milimeter merkuri."
+    },
+    {
+     "text": "Untuk melawan hambatan itu, dinding ventrikel menebal. Ini beban tekanan, jadi ruangnya tidak melebar seperti pada kebocoran katup.",
+     "spoken": "Untuk melawan hambatan itu, dinding ventrikel menebal. Ini beban tekanan, jadi ruangnya tidak melebar seperti pada kebocoran katup."
+    },
+    {
+     "text": "Otot yang tebal menjadi kaku, sehingga pengisiannya sangat bergantung pada kontraksi atrium.",
+     "spoken": "Otot yang tebal menjadi kaku, sehingga pengisiannya sangat bergantung pada kontraksi atrium."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Garis biru naik jauh lebih tinggi dari biasanya: ventrikel harus membangun tekanan besar untuk mendorong darah lewat celah sempit.",
+     "spoken": "Garis biru naik jauh lebih tinggi dari biasanya: ventrikel harus membangun tekanan besar untuk mendorong darah lewat celah sempit."
+    },
+    {
+     "text": "Garis merah tertinggal jauh di bawahnya. Jarak antara keduanya selama ejeksi adalah gradien aorta.",
+     "spoken": "Garis merah tertinggal jauh di bawahnya. Jarak antara keduanya selama ejeksi adalah gradien aorta."
+    },
+    {
+     "text": "Kenaikan tekanan aorta juga melambat dan puncaknya terlambat: inilah pulsus parvus et tardus yang teraba di nadi.",
+     "spoken": "Kenaikan tekanan aorta juga melambat dan puncaknya terlambat: inilah pulsus parvus et tardus yang teraba di nadi."
+    },
+    {
+     "text": "Bunyinya berupa murmur sistolik yang mengeras lalu melemah, paling keras di sela iga kedua kanan dan menjalar ke leher.",
+     "spoken": "Bunyinya berupa murmur sistolik yang mengeras lalu melemah, paling keras di sela iga kedua kanan dan menjalar ke leher."
+    },
+    {
+     "text": "Pada stenosis berat, komponen aorta pada S2 melemah, dan sering terdengar S4 karena atrium memompa ke ventrikel yang kaku.",
+     "spoken": "Pada stenosis berat, komponen aorta pada es dua melemah, dan sering terdengar es empat karena atrium memompa ke ventrikel yang kaku."
+    },
+    {
+     "text": "Tekanan akhir diastolik ventrikel naik ke 17 milimeter merkuri, lalu diteruskan ke atrium kiri dan paru.",
+     "spoken": "Tekanan akhir diastolik ventrikel naik ke tujuh belas milimeter merkuri, lalu diteruskan ke atrium kiri dan paru."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini menjadi jauh lebih tinggi.",
+     "spoken": "Garis putus-putus abu-abu adalah kondisi normal. lup di sini menjadi jauh lebih tinggi."
+    },
+    {
+     "text": "Titik C naik: katup aorta baru membuka setelah tekanan ventrikel melampaui aorta.",
+     "spoken": "Titik C naik: katup aorta baru membuka setelah tekanan ventrikel melampaui aorta."
+    },
+    {
+     "text": "Luas loop, yaitu kerja sekuncup, bertambah besar meski volume sekuncupnya hanya 58 mililiter.",
+     "spoken": "Luas lup, yaitu kerja sekuncup, bertambah besar meski volume sekuncupnya hanya lima puluh delapan mililiter."
+    },
+    {
+     "text": "Garis ESPVR menjadi lebih curam karena otot yang menebal berkontraksi lebih kuat, dan fraksi ejeksi 74 persen masih terjaga.",
+     "spoken": "Garis e es pe ve er menjadi lebih curam karena otot yang menebal berkontraksi lebih kuat, dan fraksi ejeksi tujuh puluh empat persen masih terjaga."
+    },
+    {
+     "text": "Garis EDPVR naik: ventrikel yang kaku memerlukan tekanan lebih tinggi untuk volume yang sama.",
+     "spoken": "Garis e de pe ve er naik: ventrikel yang kaku memerlukan tekanan lebih tinggi untuk volume yang sama."
+    },
+    {
+     "text": "Setelah katup diganti, loop kembali memendek dan gradiennya tinggal 10 milimeter merkuri.",
+     "spoken": "Setelah katup diganti, lup kembali memendek dan gradiennya tinggal sepuluh milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Saat istirahat, Bima sering belum merasakan apa-apa, karena curah jantungnya masih 4,5 liter per menit.",
+     "spoken": "Saat istirahat, Bima sering belum merasakan apa-apa, karena curah jantungnya masih empat koma lima liter per menit."
+    },
+    {
+     "text": "Saat naik tangga, kebutuhan meningkat tetapi aliran tidak bisa menembus katup lebih banyak, sehingga muncul tiga keluhan khas.",
+     "spoken": "Saat naik tangga, kebutuhan meningkat tetapi aliran tidak bisa menembus katup lebih banyak, sehingga muncul tiga keluhan khas."
+    },
+    {
+     "text": "Pertama sesak, kedua dada terasa ditekan karena otot tebal kekurangan pasokan, ketiga kepala ringan sampai hampir pingsan.",
+     "spoken": "Pertama sesak, kedua dada terasa ditekan karena otot tebal kekurangan pasokan, ketiga kepala ringan sampai hampir pingsan."
+    },
+    {
+     "text": "Begitu gejala muncul, perjalanan penyakitnya berubah cepat, sehingga penilaian tidak boleh ditunda.",
+     "spoken": "Begitu gejala muncul, perjalanan penyakitnya berubah cepat, sehingga penilaian tidak boleh ditunda."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Tidak ada obat yang melebarkan katup aorta, dan obat penurun tekanan darah harus dipakai hati-hati.",
+     "spoken": "Tidak ada obat yang melebarkan katup aorta, dan obat penurun tekanan darah harus dipakai hati-hati."
+    },
+    {
+     "text": "Menurut pedoman katup 2025, penggantian katup dianjurkan pada stenosis berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun di bawah lima puluh persen.",
+     "spoken": "Menurut pedoman katup dua ribu dua puluh lima, penggantian katup dianjurkan pada stenosis berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun di bawah lima puluh persen."
+    },
+    {
+     "text": "Pilihannya adalah bedah jantung terbuka, atau pemasangan katup lewat kateter yang dikenal sebagai TAVI.",
+     "spoken": "Pilihannya adalah bedah jantung terbuka, atau pemasangan katup lewat kateter yang dikenal sebagai ta vi."
+    },
+    {
+     "text": "Pedoman 2025 menganjurkan TAVI untuk usia tujuh puluh tahun ke atas, sedangkan bedah tetap menjadi pilihan pada usia lebih muda dengan risiko operasi rendah. Keputusannya diambil oleh tim katup.",
+     "spoken": "Pedoman dua ribu dua puluh lima menganjurkan ta vi untuk usia tujuh puluh tahun ke atas, sedangkan bedah tetap menjadi pilihan pada usia lebih muda dengan risiko operasi rendah. Keputusannya diambil oleh tim katup."
+    },
+    {
+     "text": "Setelah obstruksi hilang, ventrikel tidak perlu lagi membangun tekanan setinggi itu dan keluhan Bima mereda.",
+     "spoken": "Setelah obstruksi hilang, ventrikel tidak perlu lagi membangun tekanan setinggi itu dan keluhan Bima mereda."
+    }
+   ]
+  }
+ ]
+}

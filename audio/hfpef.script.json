@@ -1,0 +1,132 @@
+{
+ "lesson": "hfpef",
+ "title": "Gagal jantung fraksi ejeksi terjaga",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Fraksi ejeksi Bima 51 persen, jadi pengosongannya baik. Masalahnya ada pada pengisian.",
+     "spoken": "Fraksi ejeksi Bima lima puluh satu persen, jadi pengosongannya baik. Masalahnya ada pada pengisian."
+    },
+    {
+     "text": "Ventrikel yang tebal dan kaku hanya menerima 83 mililiter, sehingga volume sekuncupnya tinggal 43 mililiter.",
+     "spoken": "Ventrikel yang tebal dan kaku hanya menerima delapan puluh tiga mililiter, sehingga volume sekuncupnya tinggal empat puluh tiga mililiter."
+    },
+    {
+     "text": "Untuk memaksa darah masuk ke ruang yang kaku, atrium kiri harus mendorong dengan tekanan lebih tinggi, dan lama-lama ia ikut melebar.",
+     "spoken": "Untuk memaksa darah masuk ke ruang yang kaku, atrium kiri harus mendorong dengan tekanan lebih tinggi, dan lama-lama ia ikut melebar."
+    },
+    {
+     "text": "Tekanan itu diteruskan ke vena pulmonalis. Di sinilah letak sesaknya, meskipun pompanya terlihat baik.",
+     "spoken": "Tekanan itu diteruskan ke vena pulmonalis. Di sinilah letak sesaknya, meskipun pompanya terlihat baik."
+    },
+    {
+     "text": "Penyebabnya biasanya menahun: hipertensi, usia, obesitas, diabetes, dan pembuluh besar yang ikut kaku.",
+     "spoken": "Penyebabnya biasanya menahun: hipertensi, usia, obesitas, diabetes, dan pembuluh besar yang ikut kaku."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Perhatikan ujung diastol garis biru: tekanan akhir diastolik 33 milimeter merkuri, jauh di atas normal.",
+     "spoken": "Perhatikan ujung diastol garis biru: tekanan akhir diastolik tiga puluh tiga milimeter merkuri, jauh di atas normal."
+    },
+    {
+     "text": "Tekanan atrium kiri rerata 32 dan tekanan arteri pulmonalis rerata 46 milimeter merkuri.",
+     "spoken": "Tekanan atrium kiri rerata tiga puluh dua dan tekanan arteri pulmonalis rerata empat puluh enam milimeter merkuri."
+    },
+    {
+     "text": "Tekanan darahnya 112 per 81 milimeter merkuri. Hipertensi menahun adalah pendorong utama penebalan ini.",
+     "spoken": "Tekanan darahnya seratus dua belas per delapan puluh satu milimeter merkuri. Hipertensi menahun adalah pendorong utama penebalan ini."
+    },
+    {
+     "text": "Yang terdengar bunyi keempat, S4: atrium memukul ventrikel yang kaku pada akhir diastol.",
+     "spoken": "Yang terdengar bunyi keempat, es empat: atrium memukul ventrikel yang kaku pada akhir diastol."
+    },
+    {
+     "text": "Diastol adalah bagian yang paling dulu memendek saat denyut naik. Itu sebabnya keluhan muncul saat beraktivitas.",
+     "spoken": "Diastol adalah bagian yang paling dulu memendek saat denyut naik. Itu sebabnya keluhan muncul saat beraktivitas."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop menjadi sempit dan bergeser ke kiri: volumenya kecil, tekanannya tinggi.",
+     "spoken": "Lup menjadi sempit dan bergeser ke kiri: volumenya kecil, tekanannya tinggi."
+    },
+    {
+     "text": "Garis pengisian pasif, EDPVR, menjadi curam. Setiap tambahan sedikit volume langsung menaikkan tekanan banyak.",
+     "spoken": "Garis pengisian pasif, e de pe ve er, menjadi curam. Setiap tambahan sedikit volume langsung menaikkan tekanan banyak."
+    },
+    {
+     "text": "Garis kontraktilitas tetap tegak, bahkan lebih tegak. Inilah bukti bahwa ototnya tidak lemah.",
+     "spoken": "Garis kontraktilitas tetap tegak, bahkan lebih tegak. Inilah bukti bahwa ototnya tidak lemah."
+    },
+    {
+     "text": "Titik A berada tinggi, karena pengisian baru selesai pada tekanan 33 milimeter merkuri.",
+     "spoken": "Titik A berada tinggi, karena pengisian baru selesai pada tekanan tiga puluh tiga milimeter merkuri."
+    },
+    {
+     "text": "Kerja sekuncupnya kecil, dan cadangannya hampir habis: saat kebutuhan naik, ventrikel tidak punya ruang untuk mengisi lebih banyak.",
+     "spoken": "Kerja sekuncupnya kecil, dan cadangannya hampir habis: saat kebutuhan naik, ventrikel tidak punya ruang untuk mengisi lebih banyak."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima sesak saat naik tangga, padahal hasil ekokardiografinya disebut baik. Keluhannya nyata, bukan mengada-ada.",
+     "spoken": "Bima sesak saat naik tangga, padahal hasil ekokardiografinya disebut baik. Keluhannya nyata, bukan mengada-ada."
+    },
+    {
+     "text": "Curah jantungnya 3,6 liter per menit saat istirahat, dan hampir tidak bisa naik saat beraktivitas.",
+     "spoken": "Curah jantungnya tiga koma enam liter per menit saat istirahat, dan hampir tidak bisa naik saat beraktivitas."
+    },
+    {
+     "text": "Kongesti membuat perutnya begah dan kakinya bengkak.",
+     "spoken": "Kongesti membuat perutnya begah dan kakinya bengkak."
+    },
+    {
+     "text": "Fibrilasi atrium sangat sering menyertai, dan karena atrium kehilangan dorongannya, keluhan bisa memburuk mendadak.",
+     "spoken": "Fibrilasi atrium sangat sering menyertai, dan karena atrium kehilangan dorongannya, keluhan bisa memburuk mendadak."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Dulu hampir tidak ada terapi yang terbukti. Sekarang ada dua yang berkelas satu.",
+     "spoken": "Dulu hampir tidak ada terapi yang terbukti. Sekarang ada dua yang berkelas satu."
+    },
+    {
+     "text": "SGLT2 inhibitor dan antagonis mineralokortikoid menurunkan tekanan akhir diastolik dari 33 menjadi 28 milimeter merkuri, dan tekanan paru dari 46 menjadi 39.",
+     "spoken": "SGLTdua inhibitor dan antagonis mineralokortikoid menurunkan tekanan akhir diastolik dari tiga puluh tiga menjadi dua puluh delapan milimeter merkuri, dan tekanan paru dari empat puluh enam menjadi tiga puluh sembilan."
+    },
+    {
+     "text": "Perhatikan bahwa fraksi ejeksinya hampir tidak berubah. Yang diperbaiki adalah kongesti dan perjalanan penyakitnya, bukan angka pompanya.",
+     "spoken": "Perhatikan bahwa fraksi ejeksinya hampir tidak berubah. Yang diperbaiki adalah kongesti dan perjalanan penyakitnya, bukan angka pompanya."
+    },
+    {
+     "text": "Diuretik loop dipakai sesuai beratnya kongesti, dengan dosis yang disesuaikan, bukan dosis tetap.",
+     "spoken": "Diuretik lup dipakai sesuai beratnya kongesti, dengan dosis yang disesuaikan, bukan dosis tetap."
+    },
+    {
+     "text": "Sisanya mengobati pendorongnya: tekanan darah, berat badan, diabetes, dan kendali denyut pada fibrilasi atrium. Pada pasien dengan obesitas, pedoman 2026 mempertimbangkan semaglutid atau tirzepatid.",
+     "spoken": "Sisanya mengobati pendorongnya: tekanan darah, berat badan, diabetes, dan kendali denyut pada fibrilasi atrium. Pada pasien dengan obesitas, pedoman dua ribu dua puluh enam mempertimbangkan semaglutid atau tirzepatid."
+    }
+   ]
+  }
+ ]
+}

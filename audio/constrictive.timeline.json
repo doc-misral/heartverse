@@ -1,0 +1,250 @@
+{
+ "lesson": "constrictive",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "constrictive.mp3",
+   "duration": 51.05
+  },
+  {
+   "chapter": "wiggers",
+   "file": "constrictive.mp3",
+   "duration": 46.15
+  },
+  {
+   "chapter": "pv",
+   "file": "constrictive.mp3",
+   "duration": 25.73
+  },
+  {
+   "chapter": "bima",
+   "file": "constrictive.mp3",
+   "duration": 27.22
+  },
+  {
+   "chapter": "end",
+   "file": "constrictive.mp3",
+   "duration": 38.57
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 3.76,
+   "text": "Perikardium normal tipis dan longgar, jadi jantung bebas mengembang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 4.18,
+   "end": 10.24,
+   "text": "Di sini kantongnya menebal, kaku, dan sering berkapur. Perhatikan garis tebal keputihan yang melingkari jantung.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 10.66,
+   "end": 16.18,
+   "text": "Tidak ada cairan di dalamnya. Yang membatasi adalah dindingnya sendiri, yang volumenya hampir tetap.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 16.6,
+   "end": 22.43,
+   "text": "Pada awal diastol, pengisian justru sangat cepat, karena tekanan atrium tinggi dan belum ada yang menahan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 22.85,
+   "end": 29.9,
+   "text": "Begitu volume jantung mencapai batas kantong, pengisian berhenti mendadak. Ventrikel kiri berhenti di 84 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 30.32,
+   "end": 36.41,
+   "text": "Ototnya normal: fraksi ejeksi 51 persen. Yang kurang lagi-lagi isinya, bukan tenaganya.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 36.83,
+   "end": 41.29,
+   "text": "Karena darah tertahan sebelum masuk, bendungannya terlihat di leher, hati, dan perut.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 41.71,
+   "end": 50.15,
+   "text": "Kedua sisi jantung terkunci dalam satu kotak, jadi kalau sisi kanan terisi lebih banyak, sisi kiri harus mengalah. Itulah saling bergantung antar-ventrikel.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 7
+  },
+  {
+   "start": 51.23,
+   "end": 58.72,
+   "text": "Perhatikan bentuk tekanan diastolik: turun tajam di awal, lalu mendatar. Inilah tanda akar kuadrat, atau pola turun dan mendatar.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 59.14,
+   "end": 65.74,
+   "text": "Tekanan akhir diastolik ventrikel kiri 19 dan ventrikel kanan 17 milimeter merkuri, jaraknya rapat.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 66.16,
+   "end": 73.33,
+   "text": "Tekanan atrium kanan rerata 14 milimeter merkuri, dengan lekukan y yang dalam dan cepat, karena pengisian awal berjalan deras.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 73.75,
+   "end": 81.65,
+   "text": "Tekanan darah masih 107 per 77 milimeter merkuri, jadi penyakit ini mudah terlewat bila hanya dilihat dari tekanan darah.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 82.07,
+   "end": 87.68,
+   "text": "Kadang terdengar bunyi tambahan awal diastol, yaitu knock perikardium, saat pengisian berhenti mendadak.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 88.1,
+   "end": 96.3,
+   "text": "Tekanan arteri pulmonalis rerata hanya 25 milimeter merkuri. Tekanan paru yang tidak tinggi justru membedakannya dari penyakit otot jantung.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 5
+  },
+  {
+   "start": 97.38,
+   "end": 103.62,
+   "text": "Loop menyempit: volume akhir diastol 84 mililiter dengan volume sekuncup 43 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 104.04,
+   "end": 110.26,
+   "text": "Garis pengisian hampir tegak lurus di ujungnya. Begitu batas kantong tercapai, tekanan naik tanpa volume bertambah.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 110.68,
+   "end": 116.95,
+   "text": "Titik B selalu mendarat di tempat yang sama, berapa pun yang ditawarkan dari vena. Menambah cairan tidak menambah isi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 117.37,
+   "end": 122.03,
+   "text": "Garis kontraktilitasnya normal, sekali lagi menegaskan bahwa ototnya tidak sakit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 123.11,
+   "end": 128.48,
+   "text": "Keluhan Bima didominasi bendungan sisi kanan: perut membesar, kaki bengkak, dan badan lemas.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 128.9,
+   "end": 135.81,
+   "text": "Sesaknya tidak seberat gagal jantung kiri, tetapi ia cepat lelah karena curah jantungnya hanya 4,1 liter per menit.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 136.23,
+   "end": 142.07,
+   "text": "Pasien seperti ini sering lama dikira penyakit hati, karena perutnya membesar lebih dulu daripada sesaknya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 142.49,
+   "end": 149.25,
+   "text": "Membedakannya dari kardiomiopati restriktif memerlukan pencitraan dan kadang kateterisasi, bukan pemeriksaan fisik saja.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 150.33,
+   "end": 155.86,
+   "text": "Diuretik loop meredakan bendungan dan membuat pasien lebih nyaman, tetapi tidak menghilangkan kantong yang kaku.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 156.28,
+   "end": 165.7,
+   "text": "Terapi yang menyelesaikan masalahnya adalah perikardiektomi: kantongnya dikupas. Pengisian naik dari 84 menjadi 130 mililiter.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 166.12,
+   "end": 172.75,
+   "text": "Tekanan akhir diastolik turun dari 19 menjadi 10 milimeter merkuri, dan pola turun dan mendatar itu hilang.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 173.17,
+   "end": 180.54,
+   "text": "Curah jantung naik dari 4,1 menjadi 5,8 liter per menit, meskipun pemulihannya sering berlangsung berminggu-minggu.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 180.96,
+   "end": 187.82,
+   "text": "Pada penyakit yang sudah lama, tekanan pengisian tidak selalu kembali normal sepenuhnya, dan operasinya sendiri berisiko tinggi.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

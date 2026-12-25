@@ -1,0 +1,92 @@
+{
+ "lesson": "alcohol_ablation",
+ "title": "Ablasi septal alkohol",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Jalannya tindakan",
+   "cues": [
+    {
+     "text": "Pilihan ini dipakai bila bedah berisiko terlalu tinggi, dan anatominya sesuai.",
+     "spoken": "Pilihan ini dipakai bila bedah berisiko terlalu tinggi, dan anatominya sesuai."
+    },
+    {
+     "text": "Kateter masuk lewat arteri, naik ke pangkal aorta, lalu diarahkan ke cabang septal yang memberi darah ke otot yang menonjol.",
+     "spoken": "Kateter masuk lewat arteri, naik ke pangkal aorta, lalu diarahkan ke cabang septal yang memberi darah ke otot yang menonjol."
+    },
+    {
+     "text": "Alkohol disuntikkan sedikit ke cabang itu, sehingga bagian otot tersebut kehilangan pasokan darah.",
+     "spoken": "Alkohol disuntikkan sedikit ke cabang itu, sehingga bagian otot tersebut kehilangan pasokan darah."
+    },
+    {
+     "text": "Otot itu lalu mengecil dan menipis dalam hitungan minggu sampai bulan. Perhatikan pita otot yang memucat dan menyusut.",
+     "spoken": "Otot itu lalu mengecil dan menipis dalam hitungan minggu sampai bulan. Perhatikan pita otot yang memucat dan menyusut."
+    },
+    {
+     "text": "Gradien turun dari 52 menjadi 13 milimeter merkuri, dengan luas saluran 2,7 sentimeter persegi.",
+     "spoken": "Gradien turun dari lima puluh dua menjadi tiga belas milimeter merkuri, dengan luas saluran dua koma tujuh sentimeter persegi."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Jarak antara tekanan ventrikel kiri dan aorta mengecil selama ejeksi.",
+     "spoken": "Jarak antara tekanan ventrikel kiri dan aorta mengecil selama ejeksi."
+    },
+    {
+     "text": "Tekanan darah menjadi 115 per 71 milimeter merkuri.",
+     "spoken": "Tekanan darah menjadi seratus lima belas per tujuh puluh satu milimeter merkuri."
+    },
+    {
+     "text": "Berbeda dengan miektomi, perbaikannya tidak langsung penuh, karena ototnya perlu waktu untuk mengecil.",
+     "spoken": "Berbeda dengan miektomi, perbaikannya tidak langsung penuh, karena ototnya perlu waktu untuk mengecil."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop menurun dengan volume sekuncup 58 mililiter dan fraksi ejeksi 75 persen.",
+     "spoken": "Lup menurun dengan volume sekuncup lima puluh delapan mililiter dan fraksi ejeksi tujuh puluh lima persen."
+    },
+    {
+     "text": "Kerja melawan hambatan berkurang, meskipun tidak sebersih hasil miektomi.",
+     "spoken": "Kerja melawan hambatan berkurang, meskipun tidak sebersih hasil miektomi."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Curah jantung Bima menjadi 4,3 liter per menit, tanpa dada dibuka.",
+     "spoken": "Curah jantung Bima menjadi empat koma tiga liter per menit, tanpa dada dibuka."
+    },
+    {
+     "text": "Risiko khasnya adalah gangguan hantaran, sehingga sebagian pasien memerlukan pacu jantung permanen.",
+     "spoken": "Risiko khasnya adalah gangguan hantaran, sehingga sebagian pasien memerlukan pacu jantung permanen."
+    },
+    {
+     "text": "Jaringan parut yang ditinggalkan juga diperhitungkan saat menilai risiko irama jantung di kemudian hari.",
+     "spoken": "Jaringan parut yang ditinggalkan juga diperhitungkan saat menilai risiko irama jantung di kemudian hari."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Dua tindakan ini bukan saingan: pilihannya ditentukan anatomi, penyakit penyerta, dan risiko bedah pasien.",
+     "spoken": "Dua tindakan ini bukan saingan: pilihannya ditentukan anatomi, penyakit penyerta, dan risiko bedah pasien."
+    }
+   ]
+  }
+ ]
+}

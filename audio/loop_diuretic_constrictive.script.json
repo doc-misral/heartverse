@@ -1,0 +1,84 @@
+{
+ "lesson": "loop_diuretic_constrictive",
+ "title": "Diuretik loop pada konstriksi",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Keluhan utama pasien konstriksi adalah bendungan: perut membesar, kaki bengkak, dan leher terbendung.",
+     "spoken": "Keluhan utama pasien konstriksi adalah bendungan: perut membesar, kaki bengkak, dan leher terbendung."
+    },
+    {
+     "text": "Diuretik mengurangi volume yang beredar, sehingga bendungan itu mereda.",
+     "spoken": "Diuretik mengurangi volume yang beredar, sehingga bendungan itu mereda."
+    },
+    {
+     "text": "Kantongnya tetap setebal sebelumnya. Yang berubah hanya jumlah darah yang menunggu di depan pintu.",
+     "spoken": "Kantongnya tetap setebal sebelumnya. Yang berubah hanya jumlah darah yang menunggu di depan pintu."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan akhir diastolik turun dari 19 menjadi 15 milimeter merkuri, dan atrium kanan dari 14 menjadi 11.",
+     "spoken": "Tekanan akhir diastolik turun dari sembilan belas menjadi lima belas milimeter merkuri, dan atrium kanan dari empat belas menjadi sebelas."
+    },
+    {
+     "text": "Tekanan darah bergeser dari 107 per 77 menjadi 103 per 74 milimeter merkuri.",
+     "spoken": "Tekanan darah bergeser dari seratus tujuh per tujuh puluh tujuh menjadi seratus tiga per tujuh puluh empat milimeter merkuri."
+    },
+    {
+     "text": "Pola turun dan mendatar itu masih ada, karena batas pengisiannya belum hilang.",
+     "spoken": "Pola turun dan mendatar itu masih ada, karena batas pengisiannya belum hilang."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loopnya nyaris tidak berubah bentuk: volume sekuncup 43 menjadi 43 mililiter.",
+     "spoken": "Loopnya nyaris tidak berubah bentuk: volume sekuncup empat puluh tiga menjadi empat puluh tiga mililiter."
+    },
+    {
+     "text": "Garis pengisiannya masih hampir tegak di ujungnya, karena kantong yang kaku belum disentuh.",
+     "spoken": "Garis pengisiannya masih hampir tegak di ujungnya, karena kantong yang kaku belum disentuh."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima merasa lebih ringan karena bendungannya berkurang, tetapi curah jantungnya tetap 4,1 liter per menit. Yang berkurang airnya, bukan hambatannya.",
+     "spoken": "Bima merasa lebih ringan karena bendungannya berkurang, tetapi curah jantungnya tetap empat koma satu liter per menit. Yang berkurang airnya, bukan hambatannya."
+    },
+    {
+     "text": "Dosis berlebih berbahaya: ruang yang kaku butuh tekanan pengisian yang cukup, jadi pasien bisa jatuh lemas dan fungsi ginjalnya memburuk.",
+     "spoken": "Dosis berlebih berbahaya: ruang yang kaku butuh tekanan pengisian yang cukup, jadi pasien bisa jatuh lemas dan fungsi ginjalnya memburuk."
+    },
+    {
+     "text": "Karena itu diuretik dipakai secukupnya, sebagai jembatan menuju perikardiektomi.",
+     "spoken": "Karena itu diuretik dipakai secukupnya, sebagai jembatan menuju perikardiektomi."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Obat meringankan gejalanya. Yang menyembuhkan tetap mengupas kantongnya.",
+     "spoken": "Obat meringankan gejalanya. Yang menyembuhkan tetap mengupas kantongnya."
+    }
+   ]
+  }
+ ]
+}

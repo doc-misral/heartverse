@@ -1,0 +1,100 @@
+{
+ "lesson": "mvr_mr",
+ "title": "Penggantian katup mitral",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Bila daun katup rusak berat, mengalami kalsifikasi luas, atau perbaikan diperkirakan tidak tahan lama, katup diganti.",
+     "spoken": "Bila daun katup rusak berat, mengalami kalsifikasi luas, atau perbaikan diperkirakan tidak tahan lama, katup diganti."
+    },
+    {
+     "text": "Daun katup yang bocor diangkat dari anulus mitral melalui bedah jantung terbuka.",
+     "spoken": "Daun katup yang bocor diangkat dari anulus mitral melalui bedah jantung terbuka."
+    },
+    {
+     "text": "Katup prostetik diturunkan ke tempatnya.",
+     "spoken": "Katup prostetik diturunkan ke tempatnya."
+    },
+    {
+     "text": "Cincin jahitnya dijahit melingkar pada anulus.",
+     "spoken": "Cincin jahitnya dijahit melingkar pada anulus."
+    },
+    {
+     "text": "Katup prostetik menutup rapat setiap sistol, sehingga fraksi regurgitasi menjadi 0 persen.",
+     "spoken": "Katup prostetik menutup rapat setiap sistol, sehingga fraksi regurgitasi menjadi nol persen."
+    },
+    {
+     "text": "Tekanan atrium kiri turun dari 9 menjadi 4 milimeter merkuri.",
+     "spoken": "Tekanan atrium kiri turun dari sembilan menjadi empat milimeter merkuri."
+    },
+    {
+     "text": "Bila memungkinkan, tali katup dipertahankan agar bentuk dan kekuatan ventrikel kiri lebih terjaga setelah operasi.",
+     "spoken": "Bila memungkinkan, tali katup dipertahankan agar bentuk dan kekuatan ventrikel kiri lebih terjaga setelah operasi."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Gelombang v yang tinggi hilang setelah katup diganti.",
+     "spoken": "Gelombang v yang tinggi hilang setelah katup diganti."
+    },
+    {
+     "text": "Garis hijau kembali tenang, dan bendungan paru mereda: tekanan arteri pulmonalis 19 milimeter merkuri.",
+     "spoken": "Garis hijau kembali tenang, dan bendungan paru mereda: tekanan arteri pulmonalis sembilan belas milimeter merkuri."
+    },
+    {
+     "text": "Pada katup mekanik terdengar klik penutupan yang tajam.",
+     "spoken": "Pada katup mekanik terdengar klik penutupan yang tajam."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Seluruh volume sekuncup, 65 mililiter, kini maju ke aorta.",
+     "spoken": "Seluruh volume sekuncup, enam puluh lima mililiter, kini maju ke aorta."
+    },
+    {
+     "text": "Fraksi ejeksi 41 persen, lebih rendah daripada sebelum operasi karena ventrikel kehilangan jalan keluar yang mudah ke atrium.",
+     "spoken": "Fraksi ejeksi empat puluh satu persen, lebih rendah daripada sebelum operasi karena ventrikel kehilangan jalan keluar yang mudah ke atrium."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Perbaikan hemodinamik terjadi segera, tetapi pemulihan operasinya memakan waktu beberapa minggu.",
+     "spoken": "Perbaikan hemodinamik terjadi segera, tetapi pemulihan operasinya memakan waktu beberapa minggu."
+    },
+    {
+     "text": "Katup mekanik memerlukan warfarin seumur hidup dengan pemantauan INR; katup bioprostetik tidak, tetapi dapat menurun fungsinya setelah bertahun-tahun.",
+     "spoken": "Katup mekanik memerlukan warfarin seumur hidup dengan pemantauan i en er; katup bioprostetik tidak, tetapi dapat menurun fungsinya setelah bertahun-tahun."
+    },
+    {
+     "text": "Kenali trombosis katup, perdarahan, infeksi, dan kebocoran di sekitar cincin.",
+     "spoken": "Kenali trombosis katup, perdarahan, infeksi, dan kebocoran di sekitar cincin."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Penggantian menghentikan kebocoran sepenuhnya, dengan harga pemantauan katup seumur hidup. Karena itu perbaikan tetap pilihan pertama bila mungkin.",
+     "spoken": "Penggantian menghentikan kebocoran sepenuhnya, dengan harga pemantauan katup seumur hidup. Karena itu perbaikan tetap pilihan pertama bila mungkin."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "lesson": "tamponade",
+ "title": "Tamponade jantung",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Jantung terbungkus kantong perikardium. Pada keadaan normal, kantong itu longgar dan tidak membatasi apa pun.",
+     "spoken": "Jantung terbungkus kantong perikardium. Pada keadaan normal, kantong itu longgar dan tidak membatasi apa pun."
+    },
+    {
+     "text": "Di sini kantongnya terisi cairan. Perhatikan rongga gelap yang mengelilingi jantung.",
+     "spoken": "Di sini kantongnya terisi cairan. Perhatikan rongga gelap yang mengelilingi jantung."
+    },
+    {
+     "text": "Kantong perikardium hampir tidak bisa meregang cepat, jadi cairan yang bertambah langsung menaikkan tekanan di dalamnya.",
+     "spoken": "Kantong perikardium hampir tidak bisa meregang cepat, jadi cairan yang bertambah langsung menaikkan tekanan di dalamnya."
+    },
+    {
+     "text": "Karena ruangnya harus dibagi, keempat ruang jantung saling menekan. Ventrikel kiri hanya terisi 66 mililiter.",
+     "spoken": "Karena ruangnya harus dibagi, keempat ruang jantung saling menekan. Ventrikel kiri hanya terisi enam puluh enam mililiter."
+    },
+    {
+     "text": "Yang terdesak lebih dulu adalah ruang bertekanan rendah: atrium kanan dan ventrikel kanan. Dari sinilah kolapsnya terlihat pada ekokardiografi.",
+     "spoken": "Yang terdesak lebih dulu adalah ruang bertekanan rendah: atrium kanan dan ventrikel kanan. Dari sinilah kolapsnya terlihat pada ekokardiografi."
+    },
+    {
+     "text": "Ototnya sendiri normal. Fraksi ejeksi 46 persen, tetapi volume sekuncupnya tinggal 30 mililiter karena isinya memang sedikit.",
+     "spoken": "Ototnya sendiri normal. Fraksi ejeksi empat puluh enam persen, tetapi volume sekuncupnya tinggal tiga puluh mililiter karena isinya memang sedikit."
+    },
+    {
+     "text": "Darah dari tubuh tertahan sebelum masuk: vena leher terbendung, dan itu tanda yang bisa dilihat di samping tempat tidur.",
+     "spoken": "Darah dari tubuh tertahan sebelum masuk: vena leher terbendung, dan itu tanda yang bisa dilihat di samping tempat tidur."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan di dalam kantong menekan semua ruang sekaligus, jadi tekanan pengisian bertemu di satu nilai.",
+     "spoken": "Tekanan di dalam kantong menekan semua ruang sekaligus, jadi tekanan pengisian bertemu di satu nilai."
+    },
+    {
+     "text": "Tekanan akhir diastolik ventrikel kiri 19, ventrikel kanan 18, dan atrium kanan rerata 17 milimeter merkuri.",
+     "spoken": "Tekanan akhir diastolik ventrikel kiri sembilan belas, ventrikel kanan delapan belas, dan atrium kanan rerata tujuh belas milimeter merkuri."
+    },
+    {
+     "text": "Atrium kiri rerata 18 milimeter merkuri. Semuanya berdekatan, dan itulah equalisasi tekanan diastolik.",
+     "spoken": "Atrium kiri rerata delapan belas milimeter merkuri. Semuanya berdekatan, dan itulah equalisasi tekanan diastolik."
+    },
+    {
+     "text": "Tekanan darah 96 per 73, jadi tekanan nadinya hanya 23 milimeter merkuri. Nadi terasa kecil dan cepat.",
+     "spoken": "Tekanan darah sembilan puluh enam per tujuh puluh tiga, jadi tekanan nadinya hanya dua puluh tiga milimeter merkuri. Nadi terasa kecil dan cepat."
+    },
+    {
+     "text": "Pada efusi besar, jantung bergoyang di dalam cairan, sehingga tinggi QRS berubah-ubah dari denyut ke denyut.",
+     "spoken": "Pada efusi besar, jantung bergoyang di dalam cairan, sehingga tinggi ki er es berubah-ubah dari denyut ke denyut."
+    },
+    {
+     "text": "Pulsus paradoksus, yaitu turunnya tekanan sistolik lebih dari sepuluh milimeter merkuri saat menarik napas, adalah tanda penting tamponade. Model ini tidak menyertakan pernapasan, jadi tanda itu harus dinilai langsung pada pasien.",
+     "spoken": "Pulsus paradoksus, yaitu turunnya tekanan sistolik lebih dari sepuluh milimeter merkuri saat menarik napas, adalah tanda penting tamponade. Model ini tidak menyertakan pernapasan, jadi tanda itu harus dinilai langsung pada pasien."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini menyusut dan bergeser ke kiri.",
+     "spoken": "Garis putus-putus abu-abu adalah kondisi normal. lup di sini menyusut dan bergeser ke kiri."
+    },
+    {
+     "text": "Titik akhir diastol hanya mencapai 66 mililiter, padahal tekanannya sudah 19 milimeter merkuri.",
+     "spoken": "Titik akhir diastol hanya mencapai enam puluh enam mililiter, padahal tekanannya sudah sembilan belas milimeter merkuri."
+    },
+    {
+     "text": "Yang menaikkan tekanan bukan otot yang kaku, melainkan kantong di luarnya. Tekanan di dalam ruang tinggi, tetapi tekanan lintas dindingnya hampir nol.",
+     "spoken": "Yang menaikkan tekanan bukan otot yang kaku, melainkan kantong di luarnya. Tekanan di dalam ruang tinggi, tetapi tekanan lintas dindingnya hampir nol."
+    },
+    {
+     "text": "Garis kontraktilitas tetap tegak: pompanya normal, yang kurang hanya isinya.",
+     "spoken": "Garis kontraktilitas tetap tegak: pompanya normal, yang kurang hanya isinya."
+    },
+    {
+     "text": "Luas loop mengecil, jadi kerja sekuncupnya kecil. Tubuh menutupinya dengan menaikkan denyut.",
+     "spoken": "Luas lup mengecil, jadi kerja sekuncupnya kecil. Tubuh menutupinya dengan menaikkan denyut."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Denyut Bima 125 kali per menit dan curah jantungnya 3,8 liter per menit.",
+     "spoken": "Denyut Bima seratus dua puluh lima kali per menit dan curah jantungnya tiga koma delapan liter per menit."
+    },
+    {
+     "text": "Keluhannya sesak, dada terasa penuh, dan badan dingin berkeringat. Ia lebih nyaman duduk membungkuk ke depan.",
+     "spoken": "Keluhannya sesak, dada terasa penuh, dan badan dingin berkeringat. Ia lebih nyaman duduk membungkuk ke depan."
+    },
+    {
+     "text": "Berjalan sebentar saja membuat kepalanya ringan, karena curah jantungnya tidak bisa naik sama sekali.",
+     "spoken": "Berjalan sebentar saja membuat kepalanya ringan, karena curah jantungnya tidak bisa naik sama sekali."
+    },
+    {
+     "text": "Tiga tanda klasik, yaitu tekanan vena leher yang naik, bunyi jantung yang menjauh, dan tekanan darah yang turun, tidak selalu lengkap. Jangan menunggu ketiganya.",
+     "spoken": "Tiga tanda klasik, yaitu tekanan vena leher yang naik, bunyi jantung yang menjauh, dan tekanan darah yang turun, tidak selalu lengkap. Jangan menunggu ketiganya."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Yang menentukan bukan banyaknya cairan, melainkan seberapa cepat cairan itu terkumpul dan seberapa terganggu hemodinamiknya.",
+     "spoken": "Yang menentukan bukan banyaknya cairan, melainkan seberapa cepat cairan itu terkumpul dan seberapa terganggu hemodinamiknya."
+    },
+    {
+     "text": "Diuretik dan obat yang melebarkan pembuluh justru berbahaya di sini, karena keduanya menurunkan tekanan pendorong yang sedang dibutuhkan.",
+     "spoken": "Diuretik dan obat yang melebarkan pembuluh justru berbahaya di sini, karena keduanya menurunkan tekanan pendorong yang sedang dibutuhkan."
+    },
+    {
+     "text": "Terapinya mengeluarkan cairan itu. Setelah drainase, pengisian naik menjadi 132 mililiter dan curah jantung dari 3,8 menjadi 6,2 liter per menit.",
+     "spoken": "Terapinya mengeluarkan cairan itu. Setelah drainase, pengisian naik menjadi seratus tiga puluh dua mililiter dan curah jantung dari tiga koma delapan menjadi enam koma dua liter per menit."
+    },
+    {
+     "text": "Denyutnya turun dari 125 menjadi 78 kali per menit, karena kompensasi tidak lagi diperlukan.",
+     "spoken": "Denyutnya turun dari seratus dua puluh lima menjadi tujuh puluh delapan kali per menit, karena kompensasi tidak lagi diperlukan."
+    },
+    {
+     "text": "Cairan yang keluar tetap diperiksa untuk mencari penyebabnya, dan efusi bisa terkumpul kembali bila penyebabnya belum diatasi.",
+     "spoken": "Cairan yang keluar tetap diperiksa untuk mencari penyebabnya, dan efusi bisa terkumpul kembali bila penyebabnya belum diatasi."
+    }
+   ]
+  }
+ ]
+}

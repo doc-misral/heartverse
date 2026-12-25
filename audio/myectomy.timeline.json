@@ -1,0 +1,146 @@
+{
+ "lesson": "myectomy",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "myectomy.mp3",
+   "duration": 31.14
+  },
+  {
+   "chapter": "wiggers",
+   "file": "myectomy.mp3",
+   "duration": 17.91
+  },
+  {
+   "chapter": "pv",
+   "file": "myectomy.mp3",
+   "duration": 10.71
+  },
+  {
+   "chapter": "bima",
+   "file": "myectomy.mp3",
+   "duration": 20.75
+  },
+  {
+   "chapter": "end",
+   "file": "myectomy.mp3",
+   "duration": 7.24
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.19,
+   "text": "Bila obat tidak cukup dan gradiennya lima puluh milimeter merkuri atau lebih, otot yang menonjol itu yang dikurangi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.61,
+   "end": 12.24,
+   "text": "Melalui bedah jantung terbuka, aorta dibuka dan saluran keluar dicapai dari atas, melewati katup aorta.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.66,
+   "end": 18.46,
+   "text": "Sebagian otot septum yang menonjol dipotong. Perhatikan pita otot yang menipis dan salurannya yang melebar.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 18.88,
+   "end": 24.4,
+   "text": "Karena salurannya lapang, daun mitral tidak lagi tersedot, dan kebocoran yang disebabkannya ikut hilang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 24.82,
+   "end": 30.24,
+   "text": "Luas saluran keluar menjadi 3,5 sentimeter persegi dengan gradien 10 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 31.32,
+   "end": 37.54,
+   "text": "Sebelum operasi, puncak tekanan ventrikel kiri jauh di atas aorta dengan gradien 52 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 37.96,
+   "end": 40.89,
+   "text": "Sesudahnya kedua garis hampir berimpit selama ejeksi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 41.31,
+   "end": 48.15,
+   "text": "Tekanan darah menjadi 121 per 74 milimeter merkuri karena darah akhirnya keluar tanpa hambatan.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 49.23,
+   "end": 54.68,
+   "text": "Loop yang tadi menjulang menjadi lebih rendah dan lebih lebar: volume sekuncup 60 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 55.1,
+   "end": 58.86,
+   "text": "Kerja yang tadi habis melawan hambatan kini berubah menjadi aliran ke tubuh.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 59.94,
+   "end": 67.04,
+   "text": "Curah jantung naik dari 4,2 menjadi 4,5 liter per menit, dan Bima bisa beraktivitas tanpa merasa hampir pingsan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 67.46,
+   "end": 72.52,
+   "text": "Miektomi diutamakan bila ada kelainan lain yang juga perlu dioperasi, misalnya katup mitral.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 72.94,
+   "end": 79.61,
+   "text": "Hasilnya sangat bergantung pada pengalaman pusat dan operatornya, jadi pasien dirujuk ke pusat yang biasa mengerjakannya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 80.69,
+   "end": 86.85,
+   "text": "Tindakan ini menghilangkan hambatannya, tetapi tidak menghilangkan penyakit ototnya. Pemantauan tetap berjalan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

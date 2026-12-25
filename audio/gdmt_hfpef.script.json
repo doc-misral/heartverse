@@ -1,0 +1,88 @@
+{
+ "lesson": "gdmt_hfpef",
+ "title": "SGLT2 inhibitor dan MRA",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Selama bertahun-tahun hampir tidak ada obat yang terbukti pada fraksi ejeksi terjaga. Sekarang ada dua.",
+     "spoken": "Selama bertahun-tahun hampir tidak ada obat yang terbukti pada fraksi ejeksi terjaga. Sekarang ada dua."
+    },
+    {
+     "text": "SGLT2 inhibitor mengeluarkan glukosa dan natrium lewat ginjal, mengurangi volume plasma, dan menurunkan beban jantung.",
+     "spoken": "SGLTdua inhibitor mengeluarkan glukosa dan natrium lewat ginjal, mengurangi volume plasma, dan menurunkan beban jantung."
+    },
+    {
+     "text": "Antagonis mineralokortikoid menahan retensi garam dan proses fibrosis pada otot jantung.",
+     "spoken": "Antagonis mineralokortikoid menahan retensi garam dan proses fibrosis pada otot jantung."
+    },
+    {
+     "text": "Tekanan akhir diastolik turun dari 33 menjadi 28 milimeter merkuri.",
+     "spoken": "Tekanan akhir diastolik turun dari tiga puluh tiga menjadi dua puluh delapan milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum terapi, tekanan atrium kiri rerata 32 milimeter merkuri.",
+     "spoken": "Sebelum terapi, tekanan atrium kiri rerata tiga puluh dua milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya 28, dan tekanan paru rerata turun dari 46 menjadi 39.",
+     "spoken": "Sesudahnya dua puluh delapan, dan tekanan paru rerata turun dari empat puluh enam menjadi tiga puluh sembilan."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Fraksi ejeksi sebelum terapi 51 persen.",
+     "spoken": "Fraksi ejeksi sebelum terapi lima puluh satu persen."
+    },
+    {
+     "text": "Sesudah terapi 54 persen: hampir sama, dan memang bukan itu sasarannya.",
+     "spoken": "Sesudah terapi lima puluh empat persen: hampir sama, dan memang bukan itu sasarannya."
+    },
+    {
+     "text": "Yang bergeser adalah tempat loop berada pada garis pengisian, jadi tekanan turun untuk kerja yang sama.",
+     "spoken": "Yang bergeser adalah tempat lup berada pada garis pengisian, jadi tekanan turun untuk kerja yang sama."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Keluhan Bima berkurang dan risiko dirawat karena gagal jantung menurun.",
+     "spoken": "Keluhan Bima berkurang dan risiko dirawat karena gagal jantung menurun."
+    },
+    {
+     "text": "Yang juga penting: mengendalikan tekanan darah, berat badan, diabetes, dan denyut bila ada fibrilasi atrium.",
+     "spoken": "Yang juga penting: mengendalikan tekanan darah, berat badan, diabetes, dan denyut bila ada fibrilasi atrium."
+    },
+    {
+     "text": "Pada pasien dengan obesitas, pedoman gagal jantung 2026 mempertimbangkan semaglutid atau tirzepatid.",
+     "spoken": "Pada pasien dengan obesitas, pedoman gagal jantung dua ribu dua puluh enam mempertimbangkan semaglutid atau tirzepatid."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Pada ruang yang kaku, keberhasilan diukur dari tekanan pengisian dan keluhan, bukan dari angka fraksi ejeksi.",
+     "spoken": "Pada ruang yang kaku, keberhasilan diukur dari tekanan pengisian dan keluhan, bukan dari angka fraksi ejeksi."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "lesson": "mvr",
+ "title": "Mitral Valve Replacement",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Bila katup sudah terlalu kaku, mengalami kalsifikasi berat, atau bocor, balon bukan pilihan yang baik.",
+     "spoken": "Bila katup sudah terlalu kaku, mengalami kalsifikasi berat, atau bocor, balon bukan pilihan yang baik."
+    },
+    {
+     "text": "Melalui bedah jantung terbuka, daun katup yang rusak diangkat dari anulus mitral.",
+     "spoken": "Melalui bedah jantung terbuka, daun katup yang rusak diangkat dari anulus mitral."
+    },
+    {
+     "text": "Katup prostetik diturunkan ke tempat katup lama. Yang terlihat ini katup mekanik dua daun.",
+     "spoken": "Katup prostetik diturunkan ke tempat katup lama. Yang terlihat ini katup mekanik dua daun."
+    },
+    {
+     "text": "Cincin jahitnya dijahit melingkar pada anulus, dan katup baru langsung bekerja.",
+     "spoken": "Cincin jahitnya dijahit melingkar pada anulus, dan katup baru langsung bekerja."
+    },
+    {
+     "text": "Setelah terpasang, kedua cakramnya membuka dan menutup mengikuti beda tekanan.",
+     "spoken": "Setelah terpasang, kedua cakramnya membuka dan menutup mengikuti beda tekanan."
+    },
+    {
+     "text": "Saat tekanan atrium kiri lebih tinggi, kedua cakram berputar dan membuka.",
+     "spoken": "Saat tekanan atrium kiri lebih tinggi, kedua cakram berputar dan membuka."
+    },
+    {
+     "text": "Saat tekanan ventrikel naik, keduanya menutup, dan darah tidak kembali ke atrium.",
+     "spoken": "Saat tekanan ventrikel naik, keduanya menutup, dan darah tidak kembali ke atrium."
+    },
+    {
+     "text": "Aliran ke ventrikel kiri jauh lebih lancar dan bendungan di atrium kiri berkurang.",
+     "spoken": "Aliran ke ventrikel kiri jauh lebih lancar dan bendungan di atrium kiri berkurang."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Ingat kembali jarak lebar antara garis hijau dan biru sebelum operasi.",
+     "spoken": "Ingat kembali jarak lebar antara garis hijau dan biru sebelum operasi."
+    },
+    {
+     "text": "Setelah operasi gradien turun dari 14 menjadi 4 milimeter merkuri. Gradien kecil ini wajar, karena lubang prostetik tidak selebar katup asli yang sehat.",
+     "spoken": "Setelah operasi gradien turun dari empat belas menjadi empat milimeter merkuri. Gradien kecil ini wajar, karena lubang prostetik tidak selebar katup asli yang sehat."
+    },
+    {
+     "text": "Tekanan atrium kiri turun dari 18 menjadi 8. Pada katup mekanik terdengar klik tajam; bila klik meredam, pikirkan gangguan fungsi katup.",
+     "spoken": "Tekanan atrium kiri turun dari delapan belas menjadi delapan. Pada katup mekanik terdengar klik tajam; bila klik meredam, pikirkan gangguan fungsi katup."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Titik B bergeser ke kanan: volume akhir diastol naik dari 109 menjadi 123 mililiter.",
+     "spoken": "Titik B bergeser ke kanan: volume akhir diastol naik dari seratus sembilan menjadi seratus dua puluh tiga mililiter."
+    },
+    {
+     "text": "Volume sekuncup naik dari 58 menjadi 70 mililiter, dan curah jantung dari 5 menjadi 5,6 liter per menit.",
+     "spoken": "Volume sekuncup naik dari lima puluh delapan menjadi tujuh puluh mililiter, dan curah jantung dari lima menjadi lima koma enam liter per menit."
+    },
+    {
+     "text": "Kemiringan garis kontraktilitas tidak berubah.",
+     "spoken": "Kemiringan garis kontraktilitas tidak berubah."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Perbaikan hemodinamik terjadi segera, tetapi Bima tetap menjalani pemulihan operasi beberapa minggu sebelum berjalan jauh tanpa sesak.",
+     "spoken": "Perbaikan hemodinamik terjadi segera, tetapi Bima tetap menjalani pemulihan operasi beberapa minggu sebelum berjalan jauh tanpa sesak."
+    },
+    {
+     "text": "Katup mekanik tahan lama, tetapi memicu bekuan darah, sehingga perlu warfarin seumur hidup dengan pemantauan INR. Antikoagulan oral langsung tidak direkomendasikan.",
+     "spoken": "Katup mekanik tahan lama, tetapi memicu bekuan darah, sehingga perlu warfarin seumur hidup dengan pemantauan i en er. Antikoagulan oral langsung tidak direkomendasikan."
+    },
+    {
+     "text": "Katup bioprostetik umumnya tanpa warfarin seumur hidup, tetapi fungsinya dapat menurun setelah bertahun-tahun. Kenali trombosis katup, perdarahan, infeksi, dan kebocoran di sekitar cincin.",
+     "spoken": "Katup bioprostetik umumnya tanpa warfarin seumur hidup, tetapi fungsinya dapat menurun setelah bertahun-tahun. Kenali trombosis katup, perdarahan, infeksi, dan kebocoran di sekitar cincin."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Penggantian katup menghilangkan hambatan utamanya, dengan harga pemantauan katup seumur hidup.",
+     "spoken": "Penggantian katup menghilangkan hambatan utamanya, dengan harga pemantauan katup seumur hidup."
+    }
+   ]
+  }
+ ]
+}

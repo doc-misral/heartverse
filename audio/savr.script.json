@@ -1,0 +1,108 @@
+{
+ "lesson": "savr",
+ "title": "Penggantian katup aorta bedah",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Prosedur dan aliran darah",
+   "cues": [
+    {
+     "text": "Tidak ada obat yang melebarkan katup aorta yang mengalami kalsifikasi. Hambatannya harus disingkirkan.",
+     "spoken": "Tidak ada obat yang melebarkan katup aorta yang mengalami kalsifikasi. Hambatannya harus disingkirkan."
+    },
+    {
+     "text": "Melalui bedah jantung terbuka, ketiga daun yang kaku diangkat dan anulusnya dibersihkan dari kalsifikasi.",
+     "spoken": "Melalui bedah jantung terbuka, ketiga daun yang kaku diangkat dan anulusnya dibersihkan dari kalsifikasi."
+    },
+    {
+     "text": "Katup prostetik diturunkan ke tempat katup lama, di bidang yang sama dengan anulus aorta.",
+     "spoken": "Katup prostetik diturunkan ke tempat katup lama, di bidang yang sama dengan anulus aorta."
+    },
+    {
+     "text": "Cincin jahitnya dijahit melingkar pada anulus, lalu katup baru mulai membuka dan menutup.",
+     "spoken": "Cincin jahitnya dijahit melingkar pada anulus, lalu katup baru mulai membuka dan menutup."
+    },
+    {
+     "text": "Luas katup bertambah dari 0,8 menjadi 1,9 sentimeter persegi.",
+     "spoken": "Luas katup bertambah dari nol koma delapan menjadi satu koma sembilan sentimeter persegi."
+    },
+    {
+     "text": "Ventrikel kiri tidak lagi harus membangun tekanan berlebih, dan tekanan akhir diastolnya turun dari 17 menjadi 15 milimeter merkuri.",
+     "spoken": "Ventrikel kiri tidak lagi harus membangun tekanan berlebih, dan tekanan akhir diastolnya turun dari tujuh belas menjadi lima belas milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum operasi, garis biru jauh di atas garis merah sepanjang ejeksi.",
+     "spoken": "Sebelum operasi, garis biru jauh di atas garis merah sepanjang ejeksi."
+    },
+    {
+     "text": "Setelah katup diganti, kedua garis hampir berimpit: gradien rerata turun dari 42 menjadi 10 milimeter merkuri.",
+     "spoken": "Setelah katup diganti, kedua garis hampir berimpit: gradien rerata turun dari empat puluh dua menjadi sepuluh milimeter merkuri."
+    },
+    {
+     "text": "Kecepatan puncak turun dari 4,8 menjadi 2,7 meter per detik, dan tekanan sistolik aorta naik menjadi 125.",
+     "spoken": "Kecepatan puncak turun dari empat koma delapan menjadi dua koma tujuh meter per detik, dan tekanan sistolik aorta naik menjadi seratus dua puluh lima."
+    },
+    {
+     "text": "Murmur ejeksi sistolik yang kasar menghilang, berganti bunyi katup prostetik.",
+     "spoken": "Murmur ejeksi sistolik yang kasar menghilang, berganti bunyi katup prostetik."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Sebelum operasi, loop menjulang tinggi: kerja yang harus dikeluarkan ventrikel besar sekali.",
+     "spoken": "Sebelum operasi, lup menjulang tinggi: kerja yang harus dikeluarkan ventrikel besar sekali."
+    },
+    {
+     "text": "Setelah katup diganti, atap loop turun dan luas kerja sekuncup berkurang untuk volume yang sama.",
+     "spoken": "Setelah katup diganti, atap lup turun dan luas kerja sekuncup berkurang untuk volume yang sama."
+    },
+    {
+     "text": "Volume sekuncup naik dari 58 menjadi 61 mililiter.",
+     "spoken": "Volume sekuncup naik dari lima puluh delapan menjadi enam puluh satu mililiter."
+    },
+    {
+     "text": "Hipertrofi ventrikel mengecil secara bertahap dalam hitungan bulan sampai tahun, tidak langsung setelah operasi.",
+     "spoken": "Hipertrofi ventrikel mengecil secara bertahap dalam hitungan bulan sampai tahun, tidak langsung setelah operasi."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Dada yang terasa ditekan dan kepala yang ringan saat beraktivitas mereda.",
+     "spoken": "Dada yang terasa ditekan dan kepala yang ringan saat beraktivitas mereda."
+    },
+    {
+     "text": "Pedoman katup 2025 menganjurkan bedah pada pasien berusia di bawah tujuh puluh tahun dengan risiko operasi rendah.",
+     "spoken": "Pedoman katup dua ribu dua puluh lima menganjurkan bedah pada pasien berusia di bawah tujuh puluh tahun dengan risiko operasi rendah."
+    },
+    {
+     "text": "Pada stenosis aorta berat yang bergejala, penggantian katup adalah terapi yang mengubah prognosis. Menunda tindakan setelah gejala muncul berbahaya.",
+     "spoken": "Pada stenosis aorta berat yang bergejala, penggantian katup adalah terapi yang mengubah prognosis. Menunda tindakan setelah gejala muncul berbahaya."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Operasi mengganti pintu yang sempit dengan pintu yang lebar, dan beban tekanan yang menahun itu pun berhenti.",
+     "spoken": "Operasi mengganti pintu yang sempit dengan pintu yang lebar, dan beban tekanan yang menahun itu pun berhenti."
+    }
+   ]
+  }
+ ]
+}

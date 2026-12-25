@@ -1,0 +1,146 @@
+{
+ "lesson": "vasodilator",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "vasodilator.mp3",
+   "duration": 29.03
+  },
+  {
+   "chapter": "wiggers",
+   "file": "vasodilator.mp3",
+   "duration": 16.49
+  },
+  {
+   "chapter": "pv",
+   "file": "vasodilator.mp3",
+   "duration": 16.79
+  },
+  {
+   "chapter": "bima",
+   "file": "vasodilator.mp3",
+   "duration": 18.91
+  },
+  {
+   "chapter": "end",
+   "file": "vasodilator.mp3",
+   "duration": 6.06
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.05,
+   "text": "Aliran balik ditentukan oleh luas kebocoran dan oleh beda tekanan antara aorta dan ventrikel sepanjang diastol.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.47,
+   "end": 15.04,
+   "text": "Vasodilator menurunkan resistansi pembuluh, sehingga tekanan sistolik turun dari 132 menjadi 125 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 15.46,
+   "end": 21.7,
+   "text": "Volume regurgitasi hanya turun sedikit, dari 73 menjadi 68 mililiter tiap denyut.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 22.12,
+   "end": 28.13,
+   "text": "Lubang kebocorannya sendiri tidak berubah sama sekali. Yang berubah hanya tekanan yang mendorong darah melewatinya.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 29.21,
+   "end": 33.72,
+   "text": "Sebelum terapi, tekanan nadi melebar sampai 88 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 34.14,
+   "end": 38.54,
+   "text": "Setelah vasodilator, garis merah turun, tetapi penurunan diastoliknya tetap curam.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 38.96,
+   "end": 44.62,
+   "text": "Tekanan akhir diastol ventrikel kiri turun tipis, dari 15 menjadi 14 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 45.7,
+   "end": 49.28,
+   "text": "Loop yang lebar ini hampir tidak berubah bentuknya setelah obat diberikan.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 49.7,
+   "end": 54.52,
+   "text": "Aliran maju naik sedikit, dari 5,6 menjadi 5,8 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 54.94,
+   "end": 61.41,
+   "text": "Inilah pelajarannya: obat tidak menghentikan beban volume, sehingga ventrikel tetap melebar bila ditunggu terlalu lama.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 62.49,
+   "end": 66.52,
+   "text": "Bima merasa sedikit lebih ringan, terutama bila tekanan darahnya memang tinggi.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 66.94,
+   "end": 74.23,
+   "text": "Karena itu vasodilator dipakai bila ada hipertensi, atau sebagai penunjang sambil menunggu tindakan, bukan sebagai terapi pengganti.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 74.65,
+   "end": 80.32,
+   "text": "Yang menentukan waktu operasi tetap gejala dan ukuran serta fungsi ventrikel pada ekokardiografi berkala.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 81.4,
+   "end": 86.38,
+   "text": "Obat menurunkan tekanan yang mendorong darah kembali. Hanya tindakan katup yang menutup pintunya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

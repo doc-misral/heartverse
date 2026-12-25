@@ -1,0 +1,234 @@
+{
+ "lesson": "dcm",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "dcm.mp3",
+   "duration": 44.24
+  },
+  {
+   "chapter": "wiggers",
+   "file": "dcm.mp3",
+   "duration": 30.29
+  },
+  {
+   "chapter": "pv",
+   "file": "dcm.mp3",
+   "duration": 31.23
+  },
+  {
+   "chapter": "bima",
+   "file": "dcm.mp3",
+   "duration": 22.0
+  },
+  {
+   "chapter": "end",
+   "file": "dcm.mp3",
+   "duration": 44.84
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.67,
+   "text": "Pada kardiomiopati dilatasi, penyakitnya ada pada otot jantung itu sendiri, bukan pada katup atau pembuluh koroner.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 7.09,
+   "end": 15.56,
+   "text": "Ventrikel kiri melebar sampai 285 mililiter dengan dinding yang justru menipis, dan fraksi ejeksinya 23 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 15.98,
+   "end": 20.46,
+   "text": "Karena penyakitnya mengenai ototnya, ventrikel kanan sering ikut melemah dan melebar.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 20.88,
+   "end": 29.97,
+   "text": "Anulus mitral yang melebar menarik kedua daun saling menjauh: regurgitasi mitral fungsional 48 persen, yaitu 31 mililiter tiap denyut.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 30.39,
+   "end": 36.23,
+   "text": "Dari 65 mililiter yang keluar, hanya 34 mililiter yang benar-benar maju ke tubuh.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 36.65,
+   "end": 43.34,
+   "text": "Penyebabnya beragam: keturunan, bekas radang otot jantung, alkohol, obat kemoterapi, dan masa sesudah melahirkan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 44.42,
+   "end": 51.24,
+   "text": "Tekanan sistolik ventrikel hanya mencapai sekitar 83 milimeter merkuri: kontraksinya lemah dan lambat naik.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 51.66,
+   "end": 56.6,
+   "text": "Pada garis hijau muncul gelombang v yang tinggi, dari darah yang disemprotkan balik ke atrium.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 57.02,
+   "end": 62.32,
+   "text": "Tekanan akhir diastolik 16 dan tekanan arteri pulmonalis rerata 30 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 62.74,
+   "end": 67.7,
+   "text": "Terdengar bunyi ketiga, S3, dan murmur sistolik di apeks dari regurgitasi fungsionalnya.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 68.12,
+   "end": 73.63,
+   "text": "Pada rekaman listrik sering tampak QRS yang melebar, dan dari sanalah resinkronisasi menjadi pilihan.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 74.71,
+   "end": 78.15,
+   "text": "Loop bergeser jauh ke kanan: volumenya besar, tekanannya rendah.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 78.57,
+   "end": 81.72,
+   "text": "Garis kontraktilitas sangat melandai, tanda otot yang lemah.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 82.14,
+   "end": 87.81,
+   "text": "Sisi loop tidak lagi tegak, karena sebagian darah sudah keluar ke atrium sebelum katup aorta terbuka.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 88.23,
+   "end": 96.9,
+   "text": "Volume sekuncup total 65 mililiter, tetapi yang maju hanya 34 mililiter, sehingga curah jantung efektif 3,3 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 97.32,
+   "end": 104.86,
+   "text": "Kerja yang dihasilkan kecil dibanding regangan dindingnya. Dari sini muncul lingkaran setan antara pelebaran, kebocoran, dan pelebaran lagi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 4
+  },
+  {
+   "start": 105.94,
+   "end": 111.9,
+   "text": "Bima sesak dan lekas lelah, dan tekanan darahnya hanya 83 per 61 milimeter merkuri.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 112.32,
+   "end": 116.84,
+   "text": "Kongesti membuatnya tidur dengan beberapa bantal dan sering terbangun karena sesak.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 117.26,
+   "end": 122.67,
+   "text": "Risiko lain yang nyata: aritmia, bekuan di dalam ventrikel yang melebar, dan kematian mendadak.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 123.09,
+   "end": 126.86,
+   "text": "Karena sebagian kasus diturunkan, keluarga dekat juga perlu diperiksa.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 127.94,
+   "end": 134.34,
+   "text": "Kabar baiknya, ventrikel yang melebar bisa mengecil kembali bila penyebabnya dihentikan dan terapi diberikan cukup lama.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 134.76,
+   "end": 147.27,
+   "text": "Dengan terapi dasar gagal jantung, fraksi ejeksi naik dari 23 menjadi 29 persen dan volume akhir diastol turun dari 285 menjadi 243 mililiter.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 147.69,
+   "end": 155.34,
+   "text": "Regurgitasi mitral fungsionalnya ikut berkurang dari 48 menjadi 31 persen, karena bentuk ventrikel membaik.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 155.76,
+   "end": 162.9,
+   "text": "Inilah yang disebut remodeling terbalik. Terapi tidak dihentikan meskipun angkanya sudah membaik, karena penyakitnya bisa kembali.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 163.32,
+   "end": 171.7,
+   "text": "Bila QRS lebar, resinkronisasi ditambahkan; bila risiko aritmia tinggi, defibrilator; dan bila tetap memburuk, rujukan ke pusat gagal jantung lanjut.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,100 @@
+{
+ "lesson": "mv_repair",
+ "title": "Perbaikan katup mitral",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Prosedur dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada regurgitasi mitral primer, masalahnya terletak pada daun dan tali katup: prolaps, tali yang putus, atau anulus yang melebar.",
+     "spoken": "Pada regurgitasi mitral primer, masalahnya terletak pada daun dan tali katup: prolaps, tali yang putus, atau anulus yang melebar."
+    },
+    {
+     "text": "Melalui bedah jantung terbuka, bagian daun yang berlebih dipotong, lalu tepinya dijahit kembali. Perhatikan celah di daun posterior yang menutup.",
+     "spoken": "Melalui bedah jantung terbuka, bagian daun yang berlebih dipotong, lalu tepinya dijahit kembali. Perhatikan celah di daun posterior yang menutup."
+    },
+    {
+     "text": "Setelah itu cincin anuloplasti dipasang melingkari anulus, sehingga anulus mengecil dan kedua daun bertemu pada bidang yang sama.",
+     "spoken": "Setelah itu cincin anuloplasti dipasang melingkari anulus, sehingga anulus mengecil dan kedua daun bertemu pada bidang yang sama."
+    },
+    {
+     "text": "Katup asli dipertahankan. Fraksi regurgitasi turun dari 52 menjadi 5 persen.",
+     "spoken": "Katup asli dipertahankan. Fraksi regurgitasi turun dari lima puluh dua menjadi lima persen."
+    },
+    {
+     "text": "Tekanan atrium kiri turun dari 9 menjadi 5 milimeter merkuri, dan tekanan arteri pulmonalis dari 27 menjadi 21.",
+     "spoken": "Tekanan atrium kiri turun dari sembilan menjadi lima milimeter merkuri, dan tekanan arteri pulmonalis dari dua puluh tujuh menjadi dua puluh satu."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Sebelum tindakan, gelombang v pada garis hijau menjulang tinggi sepanjang sistol.",
+     "spoken": "Sebelum tindakan, gelombang ve pada garis hijau menjulang tinggi sepanjang sistol."
+    },
+    {
+     "text": "Setelah daun katup bertemu rapat, gelombang v mengecil dan garis hijau kembali tenang.",
+     "spoken": "Setelah daun katup bertemu rapat, gelombang ve mengecil dan garis hijau kembali tenang."
+    },
+    {
+     "text": "Murmur holosistolik di apeks menghilang atau tinggal sisa yang ringan.",
+     "spoken": "Murmur holosistolik di apeks menghilang atau tinggal sisa yang ringan."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Sebelum tindakan, sisi kiri loop tidak tegak, karena darah sudah keluar ke atrium sebelum katup aorta terbuka.",
+     "spoken": "Sebelum tindakan, sisi kiri lup tidak tegak, karena darah sudah keluar ke atrium sebelum katup aorta terbuka."
+    },
+    {
+     "text": "Setelah perbaikan, fase kontraksi isovolumetrik kembali tegak: seluruh isi ventrikel hanya punya satu jalan keluar.",
+     "spoken": "Setelah perbaikan, fase kontraksi isovolumetrik kembali tegak: seluruh isi ventrikel hanya punya satu jalan keluar."
+    },
+    {
+     "text": "Volume sekuncup total turun dari 127 menjadi 74 mililiter, tetapi yang maju ke tubuh naik dari 61 menjadi 70 mililiter.",
+     "spoken": "Volume sekuncup total turun dari seratus dua puluh tujuh menjadi tujuh puluh empat mililiter, tetapi yang maju ke tubuh naik dari enam puluh satu menjadi tujuh puluh mililiter."
+    },
+    {
+     "text": "Fraksi ejeksi turun dari 63 menjadi 42 persen. Ini bukan kemunduran: angka sebelumnya dibesarkan oleh jalan keluar yang mudah ke atrium.",
+     "spoken": "Fraksi ejeksi turun dari enam puluh tiga menjadi empat puluh dua persen. Ini bukan kemunduran: angka sebelumnya dibesarkan oleh jalan keluar yang mudah ke atrium."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Kemampuan Bima beraktivitas membaik, dan risiko gagal jantung di kemudian hari berkurang.",
+     "spoken": "Kemampuan Bima beraktivitas membaik, dan risiko gagal jantung di kemudian hari berkurang."
+    },
+    {
+     "text": "Karena katup aslinya dipertahankan, ia tidak memerlukan antikoagulan seumur hidup seperti pada katup mekanik.",
+     "spoken": "Karena katup aslinya dipertahankan, ia tidak memerlukan antikoagulan seumur hidup seperti pada katup mekanik."
+    },
+    {
+     "text": "Pedoman katup 2025 mengutamakan perbaikan daripada penggantian bila hasilnya diperkirakan tahan lama, dan menganjurkan tindakan dikerjakan di pusat yang berpengalaman.",
+     "spoken": "Pedoman katup dua ribu dua puluh lima mengutamakan perbaikan daripada penggantian bila hasilnya diperkirakan tahan lama, dan menganjurkan tindakan dikerjakan di pusat yang berpengalaman."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Perbaikan katup menutup jalan pintas ke atrium. Fraksi ejeksi yang turun setelahnya adalah angka yang jujur, bukan tanda operasi yang gagal.",
+     "spoken": "Perbaikan katup menutup jalan pintas ke atrium. Fraksi ejeksi yang turun setelahnya adalah angka yang jujur, bukan tanda operasi yang gagal."
+    }
+   ]
+  }
+ ]
+}

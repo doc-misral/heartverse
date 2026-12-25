@@ -1,0 +1,88 @@
+{
+ "lesson": "loop_diuretic_dcm",
+ "title": "Diuretik loop",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada kardiomiopati dilatasi, kongesti datang dari ventrikel yang penuh dan atrium yang bertekanan tinggi.",
+     "spoken": "Pada kardiomiopati dilatasi, kongesti datang dari ventrikel yang penuh dan atrium yang bertekanan tinggi."
+    },
+    {
+     "text": "Diuretik loop mengeluarkan natrium dan air, sehingga volume yang beredar berkurang.",
+     "spoken": "Diuretik lup mengeluarkan natrium dan air, sehingga volume yang beredar berkurang."
+    },
+    {
+     "text": "Tekanan atrium kiri turun dari 16 menjadi 13 milimeter merkuri.",
+     "spoken": "Tekanan atrium kiri turun dari enam belas menjadi tiga belas milimeter merkuri."
+    },
+    {
+     "text": "Karena ventrikel sedikit mengecil, kebocoran mitral fungsional ikut turun dari 48 menjadi 50 persen.",
+     "spoken": "Karena ventrikel sedikit mengecil, kebocoran mitral fungsional ikut turun dari empat puluh delapan menjadi lima puluh persen."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan akhir diastolik sebelum terapi 16 milimeter merkuri.",
+     "spoken": "Tekanan akhir diastolik sebelum terapi enam belas milimeter merkuri."
+    },
+    {
+     "text": "Sesudahnya 13 milimeter merkuri.",
+     "spoken": "Sesudahnya tiga belas milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Titik B sebelum terapi berada di 285 mililiter.",
+     "spoken": "Titik B sebelum terapi berada di dua ratus delapan puluh lima mililiter."
+    },
+    {
+     "text": "Sesudah diuretik, 269 mililiter.",
+     "spoken": "Sesudah diuretik, dua ratus enam puluh sembilan mililiter."
+    },
+    {
+     "text": "Harganya terlihat di sini: curah jantung efektif berubah dari 3,3 menjadi 3 liter per menit.",
+     "spoken": "Harganya terlihat di sini: curah jantung efektif berubah dari tiga koma tiga menjadi tiga liter per menit."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Napas Bima lebih lega dan bengkak kakinya berkurang.",
+     "spoken": "Napas Bima lebih lega dan bengkak kakinya berkurang."
+    },
+    {
+     "text": "Tekanan darahnya sudah rendah sejak awal, jadi diuretik di sini dititrasi hati-hati.",
+     "spoken": "Tekanan darahnya sudah rendah sejak awal, jadi diuretik di sini dititrasi hati-hati."
+    },
+    {
+     "text": "Yang dipantau: berat badan, tekanan darah, fungsi ginjal, dan kalium.",
+     "spoken": "Yang dipantau: berat badan, tekanan darah, fungsi ginjal, dan kalium."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Diuretik membuat pasien nyaman. Yang mengubah perjalanan penyakit tetap terapi dasar.",
+     "spoken": "Diuretik membuat pasien nyaman. Yang mengubah perjalanan penyakit tetap terapi dasar."
+    }
+   ]
+  }
+ ]
+}

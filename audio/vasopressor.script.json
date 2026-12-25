@@ -1,0 +1,80 @@
+{
+ "lesson": "vasopressor",
+ "title": "Vasopresor",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Saat tekanan perfusi terlalu rendah, organ tidak mendapat aliran meskipun jantung masih memompa.",
+     "spoken": "Saat tekanan perfusi terlalu rendah, organ tidak mendapat aliran meskipun jantung masih memompa."
+    },
+    {
+     "text": "Vasopresor menyempitkan pembuluh sehingga tekanan arteri rerata naik dari 40 menjadi 45 milimeter merkuri.",
+     "spoken": "Vasopresor menyempitkan pembuluh sehingga tekanan arteri rerata naik dari empat puluh menjadi empat puluh lima milimeter merkuri."
+    },
+    {
+     "text": "Tetapi ventrikel yang lemah kini melawan beban yang lebih besar: indeks jantung 1,6 liter per menit per meter persegi.",
+     "spoken": "Tetapi ventrikel yang lemah kini melawan beban yang lebih besar: indeks jantung satu koma enam liter per menit per meter persegi."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan darah menjadi 51 per 42 milimeter merkuri.",
+     "spoken": "Tekanan darah menjadi lima puluh satu per empat puluh dua milimeter merkuri."
+    },
+    {
+     "text": "Tekanan akhir diastolik justru naik menjadi 19 milimeter merkuri, tanda ventrikel makin sulit mengosongkan diri.",
+     "spoken": "Tekanan akhir diastolik justru naik menjadi sembilan belas milimeter merkuri, tanda ventrikel makin sulit mengosongkan diri."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop menjadi lebih tinggi tetapi tidak lebih lebar: volume sekuncup 24 mililiter.",
+     "spoken": "Lup menjadi lebih tinggi tetapi tidak lebih lebar: volume sekuncup dua puluh empat mililiter."
+    },
+    {
+     "text": "Kontraktilitasnya hampir tidak berubah, karena yang diubah pembuluhnya, bukan ototnya.",
+     "spoken": "Kontraktilitasnya hampir tidak berubah, karena yang diubah pembuluhnya, bukan ototnya."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Angka tekanan darah Bima membaik, tetapi akralnya tetap dingin: tanda bahwa alirannya belum pulih.",
+     "spoken": "Angka tekanan darah Bima membaik, tetapi akralnya tetap dingin: tanda bahwa alirannya belum pulih."
+    },
+    {
+     "text": "Karena itu keberhasilan dinilai dari perfusi, bukan dari angka tekanan darah saja.",
+     "spoken": "Karena itu keberhasilan dinilai dari perfusi, bukan dari angka tekanan darah saja."
+    },
+    {
+     "text": "Vasopresor dipakai pada tekanan yang terlalu rendah untuk ditunggu, sering bersama inotropik, dan diturunkan secepat mungkin.",
+     "spoken": "Vasopresor dipakai pada tekanan yang terlalu rendah untuk ditunggu, sering bersama inotropik, dan diturunkan secepat mungkin."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Tekanan dan aliran adalah dua hal berbeda. Pelajaran itu berlaku untuk semua jenis syok.",
+     "spoken": "Tekanan dan aliran adalah dua hal berbeda. Pelajaran itu berlaku untuk semua jenis syok."
+    }
+   ]
+  }
+ ]
+}

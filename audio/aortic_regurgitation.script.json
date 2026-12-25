@@ -1,0 +1,144 @@
+{
+ "lesson": "aortic_regurgitation",
+ "title": "Regurgitasi aorta",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Normalnya katup aorta menutup rapat begitu ejeksi selesai, sehingga darah tidak bisa kembali ke ventrikel.",
+     "spoken": "Normalnya katup aorta menutup rapat begitu ejeksi selesai, sehingga darah tidak bisa kembali ke ventrikel."
+    },
+    {
+     "text": "Pada regurgitasi aorta daunnya tidak bertemu rapat, atau pangkal aorta melebar sehingga daun tertarik menjauh.",
+     "spoken": "Pada regurgitasi aorta daunnya tidak bertemu rapat, atau pangkal aorta melebar sehingga daun tertarik menjauh."
+    },
+    {
+     "text": "Sepanjang diastol, darah mengalir balik dari aorta ke ventrikel kiri: di sini 73 mililiter setiap denyut, atau 52 persen dari volume sekuncup.",
+     "spoken": "Sepanjang diastol, darah mengalir balik dari aorta ke ventrikel kiri: di sini tujuh puluh tiga mililiter setiap denyut, atau lima puluh dua persen dari volume sekuncup."
+    },
+    {
+     "text": "Ventrikel menerima darah dari dua arah sekaligus, dari atrium kiri dan dari aorta, sehingga volume akhir diastolnya mencapai 250 mililiter.",
+     "spoken": "Ventrikel menerima darah dari dua arah sekaligus, dari atrium kiri dan dari aorta, sehingga volume akhir diastolnya mencapai dua ratus lima puluh mililiter."
+    },
+    {
+     "text": "Karena beban volume ini berlangsung bertahun-tahun, ventrikel melebar sekaligus menebal, dan tetap lentur untuk waktu yang lama.",
+     "spoken": "Karena beban volume ini berlangsung bertahun-tahun, ventrikel melebar sekaligus menebal, dan tetap lentur untuk waktu yang lama."
+    },
+    {
+     "text": "Aorta kehilangan sebagian isinya setiap diastol, sehingga tekanan diastolik turun sampai 44 milimeter merkuri.",
+     "spoken": "Aorta kehilangan sebagian isinya setiap diastol, sehingga tekanan diastolik turun sampai empat puluh empat milimeter merkuri."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Perhatikan garis merah setelah katup menutup: turunnya curam, bukan landai seperti biasanya.",
+     "spoken": "Perhatikan garis merah setelah katup menutup: turunnya curam, bukan landai seperti biasanya."
+    },
+    {
+     "text": "Tekanan sistolik 132 dan diastolik 44 milimeter merkuri, sehingga tekanan nadi melebar menjadi sekitar 88 milimeter merkuri.",
+     "spoken": "Tekanan sistolik seratus tiga puluh dua dan diastolik empat puluh empat milimeter merkuri, sehingga tekanan nadi melebar menjadi sekitar delapan puluh delapan milimeter merkuri."
+    },
+    {
+     "text": "Dari sinilah nadi yang terasa meloncat lalu cepat menghilang, yang dikenal sebagai nadi water hammer.",
+     "spoken": "Dari sinilah nadi yang terasa meloncat lalu cepat menghilang, yang dikenal sebagai nadi woter hemer."
+    },
+    {
+     "text": "Garis biru justru naik selama diastol, karena darah terus masuk dari aorta. Keduanya saling mendekat di akhir diastol.",
+     "spoken": "Garis biru justru naik selama diastol, karena darah terus masuk dari aorta. Keduanya saling mendekat di akhir diastol."
+    },
+    {
+     "text": "Bunyinya berupa murmur diastolik bernada tinggi yang melemah perlahan, terdengar paling jelas di tepi sternum kiri saat pasien duduk membungkuk.",
+     "spoken": "Bunyinya berupa murmur diastolik bernada tinggi yang melemah perlahan, terdengar paling jelas di tepi sternum kiri saat pasien duduk membungkuk."
+    },
+    {
+     "text": "Pancaran balik yang mengenai daun mitral dapat menimbulkan murmur tambahan di apeks, yang disebut murmur Austin Flint.",
+     "spoken": "Pancaran balik yang mengenai daun mitral dapat menimbulkan murmur tambahan di apeks, yang disebut murmur Ostin Flint."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini bergeser jauh ke kanan.",
+     "spoken": "Garis putus-putus abu-abu adalah kondisi normal. lup di sini bergeser jauh ke kanan."
+    },
+    {
+     "text": "Sisi kanan loop tidak lagi tegak: tanpa fase relaksasi isovolumetrik, volume sudah bertambah sementara tekanan masih turun.",
+     "spoken": "Sisi kanan lup tidak lagi tegak: tanpa fase relaksasi isovolumetrik, volume sudah bertambah sementara tekanan masih turun."
+    },
+    {
+     "text": "Pengisian berlangsung dari dua sumber, sehingga titik B bergeser ke 250 mililiter.",
+     "spoken": "Pengisian berlangsung dari dua sumber, sehingga titik be bergeser ke dua ratus lima puluh mililiter."
+    },
+    {
+     "text": "Volume sekuncup total 141 mililiter, tetapi yang benar-benar maju ke tubuh hanya 68 mililiter.",
+     "spoken": "Volume sekuncup total seratus empat puluh satu mililiter, tetapi yang benar-benar maju ke tubuh hanya enam puluh delapan mililiter."
+    },
+    {
+     "text": "Fraksi ejeksi 56 persen: selama ventrikel masih lentur, angkanya bertahan meski bebannya besar.",
+     "spoken": "Fraksi ejeksi lima puluh enam persen: selama ventrikel masih lentur, angkanya bertahan meski bebannya besar."
+    },
+    {
+     "text": "Setelah katup diganti, loop kembali menyempit dan seluruh volume sekuncup menjadi aliran yang maju.",
+     "spoken": "Setelah katup diganti, lup kembali menyempit dan seluruh volume sekuncup menjadi aliran yang maju."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Pada tahap ini Bima sering masih merasa baik, karena aliran maju masih 5,6 liter per menit.",
+     "spoken": "Pada tahap ini Bima sering masih merasa baik, karena aliran maju masih lima koma enam liter per menit."
+    },
+    {
+     "text": "Yang lebih dulu ia rasakan adalah debaran kuat di dada, terutama saat berbaring, karena setiap denyut mendorong volume yang besar.",
+     "spoken": "Yang lebih dulu ia rasakan adalah debaran kuat di dada, terutama saat berbaring, karena setiap denyut mendorong volume yang besar."
+    },
+    {
+     "text": "Sesak dan cepat lelah muncul kemudian, saat ventrikel yang melebar mulai kehilangan kemampuannya.",
+     "spoken": "Sesak dan cepat lelah muncul kemudian, saat ventrikel yang melebar mulai kehilangan kemampuannya."
+    },
+    {
+     "text": "Karena keluhan datang terlambat, pemantauan ekokardiografi berkala lebih menentukan daripada menunggu gejala.",
+     "spoken": "Karena keluhan datang terlambat, pemantauan ekokardiografi berkala lebih menentukan daripada menunggu gejala."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Obat vasodilator menurunkan tekanan darah dan sedikit mengurangi aliran balik, tetapi katupnya tetap bocor. Obat dipakai bila ada hipertensi atau saat menunggu operasi.",
+     "spoken": "Obat vasodilator menurunkan tekanan darah dan sedikit mengurangi aliran balik, tetapi katupnya tetap bocor. Obat dipakai bila ada hipertensi atau saat menunggu operasi."
+    },
+    {
+     "text": "Pedoman katup 2025 menganjurkan operasi pada regurgitasi berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun sampai lima puluh lima persen atau ventrikel kiri terus membesar.",
+     "spoken": "Pedoman katup dua ribu dua puluh lima menganjurkan operasi pada regurgitasi berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun sampai lima puluh lima persen atau ventrikel kiri terus membesar."
+    },
+    {
+     "text": "Tindakannya berupa penggantian katup aorta, atau perbaikan katup di pusat yang berpengalaman bila anatominya memungkinkan.",
+     "spoken": "Tindakannya berupa penggantian katup aorta, atau perbaikan katup di pusat yang berpengalaman bila anatominya memungkinkan."
+    },
+    {
+     "text": "Pemasangan katup lewat kateter pada regurgitasi aorta hanya dipertimbangkan bila pasien tidak dapat dioperasi dan anatominya sesuai.",
+     "spoken": "Pemasangan katup lewat kateter pada regurgitasi aorta hanya dipertimbangkan bila pasien tidak dapat dioperasi dan anatominya sesuai."
+    },
+    {
+     "text": "Setelah kebocoran ditutup, tekanan nadi kembali normal dan ventrikel perlahan mengecil.",
+     "spoken": "Setelah kebocoran ditutup, tekanan nadi kembali normal dan ventrikel perlahan mengecil."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "lesson": "atrial_fibrillation",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "atrial_fibrillation.mp3",
+   "duration": 53.24
+  },
+  {
+   "chapter": "wiggers",
+   "file": "atrial_fibrillation.mp3",
+   "duration": 31.11
+  },
+  {
+   "chapter": "pv",
+   "file": "atrial_fibrillation.mp3",
+   "duration": 20.32
+  },
+  {
+   "chapter": "bima",
+   "file": "atrial_fibrillation.mp3",
+   "duration": 27.16
+  },
+  {
+   "chapter": "end",
+   "file": "atrial_fibrillation.mp3",
+   "duration": 40.93
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 7.15,
+   "text": "Pada irama sinus, atrium berkontraksi tepat sebelum ventrikel, dan dorongan itu menambah sekitar seperlima isi akhir diastol.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 7.57,
+   "end": 15.37,
+   "text": "Pada fibrilasi atrium, dinding atrium hanya bergetar. Perhatikan riak halus di kedua atrium: tidak ada kontraksi yang serentak.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 15.79,
+   "end": 21.54,
+   "text": "Karena tidak ada dorongan, atrium berubah dari pompa menjadi sekadar saluran, dan lama-lama ia melebar.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 21.96,
+   "end": 28.7,
+   "text": "Pengisian ventrikel kini sepenuhnya bergantung pada aliran pasif: ventrikel kiri terisi 83 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 29.12,
+   "end": 36.52,
+   "text": "Laju ventrikel 145 kali per menit, dan diastol yang pendek membuat volume sekuncup tinggal 37 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 36.94,
+   "end": 42.75,
+   "text": "Darah yang diam di atrium kiri, terutama di kantong kecilnya, mudah menggumpal. Dari sanalah stroke berasal.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 43.17,
+   "end": 52.34,
+   "text": "Satu hal yang tidak bisa diperlihatkan model ini: jarak antardenyut pada fibrilasi atrium tidak teratur, sedangkan simulasi ini menghitung satu denyut tunak.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 53.42,
+   "end": 58.61,
+   "text": "Pada irama sinus, tekanan atrium punya gelombang a, yaitu puncak kecil dari kontraksi atrium.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 59.03,
+   "end": 64.82,
+   "text": "Pada fibrilasi atrium, gelombang a itu hilang sama sekali. Yang tersisa hanya gelombang pengisian pasif.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 65.24,
+   "end": 72.0,
+   "text": "Di elektrokardiogram, gelombang P digantikan garis dasar yang bergetar halus, dengan jarak antar-QRS yang tidak teratur.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 72.42,
+   "end": 77.39,
+   "text": "Waktu pengisian tinggal 110 milidetik, jadi ventrikel tidak sempat terisi penuh.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 77.81,
+   "end": 83.45,
+   "text": "Bunyi jantung pertama berubah-ubah kuatnya dari denyut ke denyut, karena isi ventrikel memang berbeda-beda.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 84.53,
+   "end": 89.55,
+   "text": "Tanpa dorongan atrium, titik akhir diastol bergeser ke kiri: 83 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 89.97,
+   "end": 93.87,
+   "text": "Loop menjadi lebih sempit, sehingga volume sekuncup 37 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 94.29,
+   "end": 103.77,
+   "text": "Pada ventrikel yang lentur, kehilangan ini kecil. Pada ventrikel yang kaku, seperti hipertrofi atau stenosis mitral, kehilangan yang sama bisa menjatuhkan curah jantung.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 104.85,
+   "end": 110.03,
+   "text": "Bima merasa dadanya berdebar tidak beraturan, kadang seperti berhenti sejenak lalu berdebar lagi.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 110.45,
+   "end": 116.46,
+   "text": "Saat berjalan ia cepat lelah, karena lajunya sudah tinggi sejak istirahat dan tidak bisa naik lagi dengan tenang.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 116.88,
+   "end": 123.56,
+   "text": "Nadi di pergelangan terasa lebih jarang daripada bunyi jantungnya, karena sebagian denyut terlalu lemah untuk sampai ke tepi.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 123.98,
+   "end": 130.93,
+   "text": "Laju yang terus-menerus cepat selama berminggu-minggu dapat melemahkan ventrikel, dan itu disebut kardiomiopati akibat takikardia.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 132.01,
+   "end": 138.54,
+   "text": "Ada tiga keputusan yang berdiri sendiri: mencegah stroke, mengendalikan laju, dan mempertimbangkan mengembalikan irama.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 138.96,
+   "end": 147.37,
+   "text": "Yang paling menentukan nasib pasien adalah pencegahan stroke, dan keputusannya dinilai dengan skor risiko, bukan dengan seberapa sering fibrilasinya muncul.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 147.79,
+   "end": 152.32,
+   "text": "Kendali laju menurunkan laju ventrikel, tetapi iramanya tetap fibrilasi atrium.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 152.74,
+   "end": 164.88,
+   "text": "Bila irama sinus dikembalikan, dorongan atrium kembali: pengisian naik dari 83 menjadi 127 mililiter dan volume sekuncup dari 37 menjadi 76.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 165.3,
+   "end": 171.86,
+   "text": "Pemulihan mekanik atrium tertinggal di belakang pemulihan listriknya, jadi antikoagulan tetap diteruskan selama masa itu.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

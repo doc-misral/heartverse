@@ -1,0 +1,138 @@
+{
+ "lesson": "rate_control",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "rate_control.mp3",
+   "duration": 27.47
+  },
+  {
+   "chapter": "wiggers",
+   "file": "rate_control.mp3",
+   "duration": 14.52
+  },
+  {
+   "chapter": "pv",
+   "file": "rate_control.mp3",
+   "duration": 11.44
+  },
+  {
+   "chapter": "bima",
+   "file": "rate_control.mp3",
+   "duration": 18.02
+  },
+  {
+   "chapter": "end",
+   "file": "rate_control.mp3",
+   "duration": 6.78
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.14,
+   "text": "Atrium yang berfibrilasi mengirim rangsang jauh lebih cepat daripada yang perlu diteruskan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 5.56,
+   "end": 11.26,
+   "text": "Nodus atrioventrikular adalah penyaringnya. Obat kendali laju memperlambat hantaran di tempat itu.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 11.68,
+   "end": 21.1,
+   "text": "Laju turun dari 145 menjadi 90 kali per menit, sehingga ventrikel sempat terisi: dari 83 menjadi 100 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 21.52,
+   "end": 26.57,
+   "text": "Iramanya tetap fibrilasi atrium. Getaran di dinding atrium tidak hilang oleh obat ini.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 27.65,
+   "end": 32.35,
+   "text": "Waktu pengisian memanjang dari 110 menjadi 230 milidetik.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 32.77,
+   "end": 36.6,
+   "text": "Gelombang a tetap tidak ada, karena atriumnya memang tidak berkontraksi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 37.02,
+   "end": 41.09,
+   "text": "Tekanan darah menjadi 111 per 73 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 42.17,
+   "end": 47.12,
+   "text": "Loop melebar kembali: volume sekuncup dari 37 menjadi 55 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 47.54,
+   "end": 52.53,
+   "text": "Titik akhir diastol bergeser ke kanan karena waktunya cukup, bukan karena atriumnya mendorong.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 53.61,
+   "end": 58.12,
+   "text": "Debar Bima mereda dan ia lebih tahan berjalan, meskipun denyutnya tetap tidak teratur.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 58.54,
+   "end": 65.11,
+   "text": "Obat yang dipakai biasanya beta-blocker atau penghambat kalsium nondihidropiridin, dan digoksin pada keadaan tertentu.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 65.53,
+   "end": 70.55,
+   "text": "Kendali laju tidak menggantikan antikoagulan, karena risiko strokenya tidak berubah oleh laju.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 71.63,
+   "end": 77.33,
+   "text": "Untuk banyak pasien, kendali laju saja sudah cukup. Keputusan mengembalikan irama dinilai terpisah.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

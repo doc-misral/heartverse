@@ -1,0 +1,84 @@
+{
+ "lesson": "vasopressor_hypovolemic_shock",
+ "title": "Vasopresor pada syok hipovolemik",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Masalahnya di sini isi, bukan tenaga maupun lebar pembuluh.",
+     "spoken": "Masalahnya di sini isi, bukan tenaga maupun lebar pembuluh."
+    },
+    {
+     "text": "Vasopresor menyempitkan pembuluh, sehingga tekanan arteri rerata naik dari 64 menjadi 76 milimeter merkuri.",
+     "spoken": "Vasopresor menyempitkan pembuluh, sehingga tekanan arteri rerata naik dari enam puluh empat menjadi tujuh puluh enam milimeter merkuri."
+    },
+    {
+     "text": "Tetapi pengisian ventrikel tetap 56 mililiter, dan indeks jantung justru turun dari 1,7 menjadi 1,5.",
+     "spoken": "Tetapi pengisian ventrikel tetap lima puluh enam mililiter, dan indeks jantung justru turun dari satu koma tujuh menjadi satu koma lima."
+    },
+    {
+     "text": "Yang hilang tidak kembali hanya karena pembuluhnya dipersempit.",
+     "spoken": "Yang hilang tidak kembali hanya karena pembuluhnya dipersempit."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan darah menjadi 88 per 69 milimeter merkuri, dan angka itu mudah menenangkan secara keliru.",
+     "spoken": "Tekanan darah menjadi delapan puluh delapan per enam puluh sembilan milimeter merkuri, dan angka itu mudah menenangkan secara keliru."
+    },
+    {
+     "text": "Tekanan pengisian tetap rendah, 2 milimeter merkuri, karena isinya memang belum diganti.",
+     "spoken": "Tekanan pengisian tetap rendah, dua milimeter merkuri, karena isinya memang belum diganti."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop menjadi sedikit lebih tinggi tetapi lebih sempit: volume sekuncup 21 mililiter.",
+     "spoken": "Lup menjadi sedikit lebih tinggi tetapi lebih sempit: volume sekuncup dua puluh satu mililiter."
+    },
+    {
+     "text": "Titik akhir diastol tidak bergeser ke kanan, dan di situlah letak masalahnya.",
+     "spoken": "Titik akhir diastol tidak bergeser ke kanan, dan di situlah letak masalahnya."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Angka tekanan darah Bima membaik, tetapi akralnya tetap dingin dan air kemihnya tetap sedikit.",
+     "spoken": "Angka tekanan darah Bima membaik, tetapi akralnya tetap dingin dan air kemihnya tetap sedikit."
+    },
+    {
+     "text": "Vasopresor hanya dipakai sebentar pada tekanan yang terlalu rendah untuk ditunggu, sambil cairan dan darah disiapkan.",
+     "spoken": "Vasopresor hanya dipakai sebentar pada tekanan yang terlalu rendah untuk ditunggu, sambil cairan dan darah disiapkan."
+    },
+    {
+     "text": "Pada perdarahan, ia tidak pernah menggantikan penghentian sumber perdarahan dan penggantian volume.",
+     "spoken": "Pada perdarahan, ia tidak pernah menggantikan penghentian sumber perdarahan dan penggantian volume."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Tekanan bukan aliran. Pada syok hipovolemik, yang menolong adalah mengembalikan isinya.",
+     "spoken": "Tekanan bukan aliran. Pada syok hipovolemik, yang menolong adalah mengembalikan isinya."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "lesson": "tamponade",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "tamponade.mp3",
+   "duration": 50.61
+  },
+  {
+   "chapter": "wiggers",
+   "file": "tamponade.mp3",
+   "duration": 49.28
+  },
+  {
+   "chapter": "pv",
+   "file": "tamponade.mp3",
+   "duration": 31.6
+  },
+  {
+   "chapter": "bima",
+   "file": "tamponade.mp3",
+   "duration": 27.97
+  },
+  {
+   "chapter": "end",
+   "file": "tamponade.mp3",
+   "duration": 41.13
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.31,
+   "text": "Jantung terbungkus kantong perikardium. Pada keadaan normal, kantong itu longgar dan tidak membatasi apa pun.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.73,
+   "end": 11.23,
+   "text": "Di sini kantongnya terisi cairan. Perhatikan rongga gelap yang mengelilingi jantung.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 11.65,
+   "end": 17.89,
+   "text": "Kantong perikardium hampir tidak bisa meregang cepat, jadi cairan yang bertambah langsung menaikkan tekanan di dalamnya.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 18.31,
+   "end": 25.14,
+   "text": "Karena ruangnya harus dibagi, keempat ruang jantung saling menekan. Ventrikel kiri hanya terisi 66 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 25.56,
+   "end": 33.91,
+   "text": "Yang terdesak lebih dulu adalah ruang bertekanan rendah: atrium kanan dan ventrikel kanan. Dari sinilah kolapsnya terlihat pada ekokardiografi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 34.33,
+   "end": 42.75,
+   "text": "Ototnya sendiri normal. Fraksi ejeksi 46 persen, tetapi volume sekuncupnya tinggal 30 mililiter karena isinya memang sedikit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 43.17,
+   "end": 49.71,
+   "text": "Darah dari tubuh tertahan sebelum masuk: vena leher terbendung, dan itu tanda yang bisa dilihat di samping tempat tidur.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 50.79,
+   "end": 56.13,
+   "text": "Tekanan di dalam kantong menekan semua ruang sekaligus, jadi tekanan pengisian bertemu di satu nilai.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 56.55,
+   "end": 64.25,
+   "text": "Tekanan akhir diastolik ventrikel kiri 19, ventrikel kanan 18, dan atrium kanan rerata 17 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 64.67,
+   "end": 70.91,
+   "text": "Atrium kiri rerata 18 milimeter merkuri. Semuanya berdekatan, dan itulah equalisasi tekanan diastolik.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 71.33,
+   "end": 79.35,
+   "text": "Tekanan darah 96 per 73, jadi tekanan nadinya hanya 23 milimeter merkuri. Nadi terasa kecil dan cepat.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 3
+  },
+  {
+   "start": 79.77,
+   "end": 85.6,
+   "text": "Pada efusi besar, jantung bergoyang di dalam cairan, sehingga tinggi QRS berubah-ubah dari denyut ke denyut.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 4
+  },
+  {
+   "start": 86.02,
+   "end": 98.99,
+   "text": "Pulsus paradoksus, yaitu turunnya tekanan sistolik lebih dari sepuluh milimeter merkuri saat menarik napas, adalah tanda penting tamponade. Model ini tidak menyertakan pernapasan, jadi tanda itu harus dinilai langsung pada pasien.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 5
+  },
+  {
+   "start": 100.07,
+   "end": 105.29,
+   "text": "Garis putus-putus abu-abu adalah kondisi normal. Loop di sini menyusut dan bergeser ke kiri.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 105.71,
+   "end": 112.31,
+   "text": "Titik akhir diastol hanya mencapai 66 mililiter, padahal tekanannya sudah 19 milimeter merkuri.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 112.73,
+   "end": 120.56,
+   "text": "Yang menaikkan tekanan bukan otot yang kaku, melainkan kantong di luarnya. Tekanan di dalam ruang tinggi, tetapi tekanan lintas dindingnya hampir nol.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 120.98,
+   "end": 125.52,
+   "text": "Garis kontraktilitas tetap tegak: pompanya normal, yang kurang hanya isinya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 125.94,
+   "end": 130.59,
+   "text": "Luas loop mengecil, jadi kerja sekuncupnya kecil. Tubuh menutupinya dengan menaikkan denyut.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 4
+  },
+  {
+   "start": 131.67,
+   "end": 137.41,
+   "text": "Denyut Bima 125 kali per menit dan curah jantungnya 3,8 liter per menit.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 137.83,
+   "end": 143.49,
+   "text": "Keluhannya sesak, dada terasa penuh, dan badan dingin berkeringat. Ia lebih nyaman duduk membungkuk ke depan.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 143.91,
+   "end": 149.3,
+   "text": "Berjalan sebentar saja membuat kepalanya ringan, karena curah jantungnya tidak bisa naik sama sekali.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 149.72,
+   "end": 158.56,
+   "text": "Tiga tanda klasik, yaitu tekanan vena leher yang naik, bunyi jantung yang menjauh, dan tekanan darah yang turun, tidak selalu lengkap. Jangan menunggu ketiganya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 3
+  },
+  {
+   "start": 159.64,
+   "end": 166.22,
+   "text": "Yang menentukan bukan banyaknya cairan, melainkan seberapa cepat cairan itu terkumpul dan seberapa terganggu hemodinamiknya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  },
+  {
+   "start": 166.64,
+   "end": 173.81,
+   "text": "Diuretik dan obat yang melebarkan pembuluh justru berbahaya di sini, karena keduanya menurunkan tekanan pendorong yang sedang dibutuhkan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 1
+  },
+  {
+   "start": 174.23,
+   "end": 185.02,
+   "text": "Terapinya mengeluarkan cairan itu. Setelah drainase, pengisian naik menjadi 132 mililiter dan curah jantung dari 3,8 menjadi 6,2 liter per menit.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 2
+  },
+  {
+   "start": 185.44,
+   "end": 192.35,
+   "text": "Denyutnya turun dari 125 menjadi 78 kali per menit, karena kompensasi tidak lagi diperlukan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 3
+  },
+  {
+   "start": 192.77,
+   "end": 199.69,
+   "text": "Cairan yang keluar tetap diperiksa untuk mencari penyebabnya, dan efusi bisa terkumpul kembali bila penyebabnya belum diatasi.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 4
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

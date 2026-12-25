@@ -1,0 +1,84 @@
+{
+ "lesson": "anticoagulant",
+ "title": "Antikoagulan",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Atrium kiri yang tidak berkontraksi membuat darah berdiam, terutama di kantong kecil di sisinya.",
+     "spoken": "Atrium kiri yang tidak berkontraksi membuat darah berdiam, terutama di kantong kecil di sisinya."
+    },
+    {
+     "text": "Perhatikan gambar dan angkanya: tidak ada yang berubah. Antikoagulan memang tidak menyentuh hemodinamik.",
+     "spoken": "Perhatikan gambar dan angkanya: tidak ada yang berubah. Antikoagulan memang tidak menyentuh hemodinamik."
+    },
+    {
+     "text": "Yang dicegahnya adalah pembentukan gumpalan di atrium itu, dan dari sanalah stroke berasal.",
+     "spoken": "Yang dicegahnya adalah pembentukan gumpalan di atrium itu, dan dari sanalah stroke berasal."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan darah tetap 117 per 86 milimeter merkuri.",
+     "spoken": "Tekanan darah tetap seratus tujuh belas per delapan puluh enam milimeter merkuri."
+    },
+    {
+     "text": "Laju dan tekanan pengisian juga sama seperti sebelumnya.",
+     "spoken": "Laju dan tekanan pengisian juga sama seperti sebelumnya."
+    },
+    {
+     "text": "Pelajaran pentingnya: terapi yang paling menentukan nasib pasien di sini justru tidak terlihat sama sekali di monitor.",
+     "spoken": "Pelajaran pentingnya: terapi yang paling menentukan nasib pasien di sini justru tidak terlihat sama sekali di monitor."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loopnya tidak bergeser, karena tidak ada beban atau kontraktilitas yang berubah.",
+     "spoken": "Loopnya tidak bergeser, karena tidak ada beban atau kontraktilitas yang berubah."
+    },
+    {
+     "text": "Volume akhir diastol tetap 83 mililiter.",
+     "spoken": "Volume akhir diastol tetap delapan puluh tiga mililiter."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima tidak merasakan bedanya, dan di situlah letak kesulitannya: obat ini dirasakan sebagai beban, bukan sebagai pertolongan.",
+     "spoken": "Bima tidak merasakan bedanya, dan di situlah letak kesulitannya: obat ini dirasakan sebagai beban, bukan sebagai pertolongan."
+    },
+    {
+     "text": "Keputusan memberikannya dinilai dengan skor risiko stroke, bersama penilaian risiko perdarahan yang bisa diperbaiki.",
+     "spoken": "Keputusan memberikannya dinilai dengan skor risiko stroke, bersama penilaian risiko perdarahan yang bisa diperbaiki."
+    },
+    {
+     "text": "Pilihan obatnya kini umumnya antikoagulan oral langsung, kecuali pada stenosis mitral sedang sampai berat dan katup mekanik, yang tetap memakai antagonis vitamin K.",
+     "spoken": "Pilihan obatnya kini umumnya antikoagulan oral langsung, kecuali pada stenosis mitral sedang sampai berat dan katup mekanik, yang tetap memakai antagonis vitamin K."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Kendali laju dan irama memperbaiki keluhan. Antikoagulan yang mencegah kecacatan.",
+     "spoken": "Kendali laju dan irama memperbaiki keluhan. Antikoagulan yang mencegah kecacatan."
+    }
+   ]
+  }
+ ]
+}

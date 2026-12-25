@@ -1,0 +1,136 @@
+{
+ "lesson": "dcm",
+ "title": "Kardiomiopati dilatasi",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Pada kardiomiopati dilatasi, penyakitnya ada pada otot jantung itu sendiri, bukan pada katup atau pembuluh koroner.",
+     "spoken": "Pada kardiomiopati dilatasi, penyakitnya ada pada otot jantung itu sendiri, bukan pada katup atau pembuluh koroner."
+    },
+    {
+     "text": "Ventrikel kiri melebar sampai 285 mililiter dengan dinding yang justru menipis, dan fraksi ejeksinya 23 persen.",
+     "spoken": "Ventrikel kiri melebar sampai dua ratus delapan puluh lima mililiter dengan dinding yang justru menipis, dan fraksi ejeksinya dua puluh tiga persen."
+    },
+    {
+     "text": "Karena penyakitnya mengenai ototnya, ventrikel kanan sering ikut melemah dan melebar.",
+     "spoken": "Karena penyakitnya mengenai ototnya, ventrikel kanan sering ikut melemah dan melebar."
+    },
+    {
+     "text": "Anulus mitral yang melebar menarik kedua daun saling menjauh: regurgitasi mitral fungsional 48 persen, yaitu 31 mililiter tiap denyut.",
+     "spoken": "Anulus mitral yang melebar menarik kedua daun saling menjauh: regurgitasi mitral fungsional empat puluh delapan persen, yaitu tiga puluh satu mililiter tiap denyut."
+    },
+    {
+     "text": "Dari 65 mililiter yang keluar, hanya 34 mililiter yang benar-benar maju ke tubuh.",
+     "spoken": "Dari enam puluh lima mililiter yang keluar, hanya tiga puluh empat mililiter yang benar-benar maju ke tubuh."
+    },
+    {
+     "text": "Penyebabnya beragam: keturunan, bekas radang otot jantung, alkohol, obat kemoterapi, dan masa sesudah melahirkan.",
+     "spoken": "Penyebabnya beragam: keturunan, bekas radang otot jantung, alkohol, obat kemoterapi, dan masa sesudah melahirkan."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Tekanan sistolik ventrikel hanya mencapai sekitar 83 milimeter merkuri: kontraksinya lemah dan lambat naik.",
+     "spoken": "Tekanan sistolik ventrikel hanya mencapai sekitar delapan puluh tiga milimeter merkuri: kontraksinya lemah dan lambat naik."
+    },
+    {
+     "text": "Pada garis hijau muncul gelombang v yang tinggi, dari darah yang disemprotkan balik ke atrium.",
+     "spoken": "Pada garis hijau muncul gelombang ve yang tinggi, dari darah yang disemprotkan balik ke atrium."
+    },
+    {
+     "text": "Tekanan akhir diastolik 16 dan tekanan arteri pulmonalis rerata 30 milimeter merkuri.",
+     "spoken": "Tekanan akhir diastolik enam belas dan tekanan arteri pulmonalis rerata tiga puluh milimeter merkuri."
+    },
+    {
+     "text": "Terdengar bunyi ketiga, S3, dan murmur sistolik di apeks dari regurgitasi fungsionalnya.",
+     "spoken": "Terdengar bunyi ketiga, es tiga, dan murmur sistolik di apeks dari regurgitasi fungsionalnya."
+    },
+    {
+     "text": "Pada rekaman listrik sering tampak QRS yang melebar, dan dari sanalah resinkronisasi menjadi pilihan.",
+     "spoken": "Pada rekaman listrik sering tampak ki er es yang melebar, dan dari sanalah resinkronisasi menjadi pilihan."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Loop bergeser jauh ke kanan: volumenya besar, tekanannya rendah.",
+     "spoken": "Lup bergeser jauh ke kanan: volumenya besar, tekanannya rendah."
+    },
+    {
+     "text": "Garis kontraktilitas sangat melandai, tanda otot yang lemah.",
+     "spoken": "Garis kontraktilitas sangat melandai, tanda otot yang lemah."
+    },
+    {
+     "text": "Sisi loop tidak lagi tegak, karena sebagian darah sudah keluar ke atrium sebelum katup aorta terbuka.",
+     "spoken": "Sisi lup tidak lagi tegak, karena sebagian darah sudah keluar ke atrium sebelum katup aorta terbuka."
+    },
+    {
+     "text": "Volume sekuncup total 65 mililiter, tetapi yang maju hanya 34 mililiter, sehingga curah jantung efektif 3,3 liter per menit.",
+     "spoken": "Volume sekuncup total enam puluh lima mililiter, tetapi yang maju hanya tiga puluh empat mililiter, sehingga curah jantung efektif tiga koma tiga liter per menit."
+    },
+    {
+     "text": "Kerja yang dihasilkan kecil dibanding regangan dindingnya. Dari sini muncul lingkaran setan antara pelebaran, kebocoran, dan pelebaran lagi.",
+     "spoken": "Kerja yang dihasilkan kecil dibanding regangan dindingnya. Dari sini muncul lingkaran setan antara pelebaran, kebocoran, dan pelebaran lagi."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Bima sesak dan lekas lelah, dan tekanan darahnya hanya 83 per 61 milimeter merkuri.",
+     "spoken": "Bima sesak dan lekas lelah, dan tekanan darahnya hanya delapan puluh tiga per enam puluh satu milimeter merkuri."
+    },
+    {
+     "text": "Kongesti membuatnya tidur dengan beberapa bantal dan sering terbangun karena sesak.",
+     "spoken": "Kongesti membuatnya tidur dengan beberapa bantal dan sering terbangun karena sesak."
+    },
+    {
+     "text": "Risiko lain yang nyata: aritmia, bekuan di dalam ventrikel yang melebar, dan kematian mendadak.",
+     "spoken": "Risiko lain yang nyata: aritmia, bekuan di dalam ventrikel yang melebar, dan kematian mendadak."
+    },
+    {
+     "text": "Karena sebagian kasus diturunkan, keluarga dekat juga perlu diperiksa.",
+     "spoken": "Karena sebagian kasus diturunkan, keluarga dekat juga perlu diperiksa."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Pilihan intervensi",
+   "cues": [
+    {
+     "text": "Kabar baiknya, ventrikel yang melebar bisa mengecil kembali bila penyebabnya dihentikan dan terapi diberikan cukup lama.",
+     "spoken": "Kabar baiknya, ventrikel yang melebar bisa mengecil kembali bila penyebabnya dihentikan dan terapi diberikan cukup lama."
+    },
+    {
+     "text": "Dengan terapi dasar gagal jantung, fraksi ejeksi naik dari 23 menjadi 29 persen dan volume akhir diastol turun dari 285 menjadi 243 mililiter.",
+     "spoken": "Dengan terapi dasar gagal jantung, fraksi ejeksi naik dari dua puluh tiga menjadi dua puluh sembilan persen dan volume akhir diastol turun dari dua ratus delapan puluh lima menjadi dua ratus empat puluh tiga mililiter."
+    },
+    {
+     "text": "Regurgitasi mitral fungsionalnya ikut berkurang dari 48 menjadi 31 persen, karena bentuk ventrikel membaik.",
+     "spoken": "Regurgitasi mitral fungsionalnya ikut berkurang dari empat puluh delapan menjadi tiga puluh satu persen, karena bentuk ventrikel membaik."
+    },
+    {
+     "text": "Inilah yang disebut remodeling terbalik. Terapi tidak dihentikan meskipun angkanya sudah membaik, karena penyakitnya bisa kembali.",
+     "spoken": "Inilah yang disebut remodeling terbalik. Terapi tidak dihentikan meskipun angkanya sudah membaik, karena penyakitnya bisa kembali."
+    },
+    {
+     "text": "Bila QRS lebar, resinkronisasi ditambahkan; bila risiko aritmia tinggi, defibrilator; dan bila tetap memburuk, rujukan ke pusat gagal jantung lanjut.",
+     "spoken": "Bila ki er es lebar, resinkronisasi ditambahkan; bila risiko aritmia tinggi, defibrilator; dan bila tetap memburuk, rujukan ke pusat gagal jantung lanjut."
+    }
+   ]
+  }
+ ]
+}

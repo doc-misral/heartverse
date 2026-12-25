@@ -1,0 +1,144 @@
+{
+ "lesson": "mitral_stenosis",
+ "title": "Stenosis mitral",
+ "chapters": [
+  {
+   "id": "heart",
+   "title": "Anatomi dan aliran darah",
+   "cues": [
+    {
+     "text": "Normalnya katup mitral terbuka lebar dan darah mengalir mudah ke ventrikel kiri.",
+     "spoken": "Normalnya katup mitral terbuka lebar dan darah mengalir mudah ke ventrikel kiri."
+    },
+    {
+     "text": "Pada stenosis mitral daunnya menebal dan tepinya melekat di komisura. Penyebab tersering di Indonesia adalah penyakit jantung rematik.",
+     "spoken": "Pada stenosis mitral daunnya menebal dan tepinya melekat di komisura. Penyebab tersering di Indonesia adalah penyakit jantung rematik."
+    },
+    {
+     "text": "Saat diastol, badan daun menggelembung tetapi ujungnya tertahan: gambaran doming.",
+     "spoken": "Saat diastol, badan daun menggelembung tetapi ujungnya tertahan: gambaran doming."
+    },
+    {
+     "text": "Luas katup yang normalnya empat sampai enam sentimeter persegi di sini tinggal 1 sentimeter persegi.",
+     "spoken": "Luas katup yang normalnya empat sampai enam sentimeter persegi di sini tinggal satu sentimeter persegi."
+    },
+    {
+     "text": "Darah melesat lewat celah sempit sebagai pancaran cepat di ventrikel kiri.",
+     "spoken": "Darah melesat lewat celah sempit sebagai pancaran cepat di ventrikel kiri."
+    },
+    {
+     "text": "Untuk mempertahankan aliran dibutuhkan beda tekanan yang lebih besar, sehingga darah tertahan dan atrium kiri membesar.",
+     "spoken": "Untuk mempertahankan aliran dibutuhkan beda tekanan yang lebih besar, sehingga darah tertahan dan atrium kiri membesar."
+    },
+    {
+     "text": "Tekanan itu diteruskan ke vena pulmonalis, lalu ke arteri pulmonalis, dan ventrikel kanan bekerja lebih berat.",
+     "spoken": "Tekanan itu diteruskan ke vena pulmonalis, lalu ke arteri pulmonalis, dan ventrikel kanan bekerja lebih berat."
+    }
+   ]
+  },
+  {
+   "id": "wiggers",
+   "title": "Diagram Wiggers",
+   "cues": [
+    {
+     "text": "Garis hijau sudah tinggi sejak awal siklus: rata-rata 18 milimeter merkuri, dibanding 7 pada jantung normal.",
+     "spoken": "Garis hijau sudah tinggi sejak awal siklus: rata-rata delapan belas milimeter merkuri, dibanding tujuh pada jantung normal."
+    },
+    {
+     "text": "Pada jantung normal garis hijau dan biru segera bertemu. Di sini keduanya tetap terpisah sepanjang diastol.",
+     "spoken": "Pada jantung normal garis hijau dan biru segera bertemu. Di sini keduanya tetap terpisah sepanjang diastol."
+    },
+    {
+     "text": "Rata-rata jarak itu adalah gradien transmitral, sekitar 14 milimeter merkuri.",
+     "spoken": "Rata-rata jarak itu adalah gradien transmitral, sekitar empat belas milimeter merkuri."
+    },
+    {
+     "text": "Setelah S2 terdengar opening snap, lalu murmur diastolik bernada rendah seperti gemuruh di apeks.",
+     "spoken": "Setelah es dua terdengar opening snep, lalu murmur diastolik bernada rendah seperti gemuruh di apeks."
+    },
+    {
+     "text": "Garis jingga naik lebih landai, karena ventrikel terisi lambat.",
+     "spoken": "Garis jingga naik lebih landai, karena ventrikel terisi lambat."
+    },
+    {
+     "text": "Saat denyut naik, yang paling terpotong adalah diastol, padahal di situlah darah melewati katup.",
+     "spoken": "Saat denyut naik, yang paling terpotong adalah diastol, padahal di situlah darah melewati katup."
+    },
+    {
+     "text": "Gradien melebar menjadi sekitar 18 milimeter merkuri dan tekanan atrium kiri ikut naik.",
+     "spoken": "Gradien melebar menjadi sekitar delapan belas milimeter merkuri dan tekanan atrium kiri ikut naik."
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "title": "Pressure-volume loop",
+   "cues": [
+    {
+     "text": "Garis putus-putus abu-abu adalah kondisi normal. Pengisian dari A ke B terhambat.",
+     "spoken": "Garis putus-putus abu-abu adalah kondisi normal. Pengisian dari a ke be terhambat."
+    },
+    {
+     "text": "Titik B bergeser ke kiri: volume akhir diastol turun dari 121 menjadi 109 mililiter.",
+     "spoken": "Titik B bergeser ke kiri: volume akhir diastol turun dari seratus dua puluh satu menjadi seratus sembilan mililiter."
+    },
+    {
+     "text": "Loop menyempit dan volume sekuncup turun dari 72 menjadi 58 mililiter.",
+     "spoken": "Lup menyempit dan volume sekuncup turun dari tujuh puluh dua menjadi lima puluh delapan mililiter."
+    },
+    {
+     "text": "Garis kontraktilitas tidak berubah: masalahnya bukan kemampuan memompa, melainkan darah yang masuk terlalu sedikit.",
+     "spoken": "Garis kontraktilitas tidak berubah: masalahnya bukan kemampuan memompa, melainkan darah yang masuk terlalu sedikit."
+    },
+    {
+     "text": "Saat denyut naik, loop makin sempit dan volume sekuncup turun lagi ke 37 mililiter, sehingga curah jantung hampir tidak bertambah.",
+     "spoken": "Saat denyut naik, lup makin sempit dan volume sekuncup turun lagi ke tiga puluh tujuh mililiter, sehingga curah jantung hampir tidak bertambah."
+    }
+   ]
+  },
+  {
+   "id": "bima",
+   "title": "Kondisi klinis Bima",
+   "cues": [
+    {
+     "text": "Tekanan atrium kiri yang tinggi diteruskan ke kapiler paru, cairan merembes, dan paru menjadi kaku.",
+     "spoken": "Tekanan atrium kiri yang tinggi diteruskan ke kapiler paru, cairan merembes, dan paru menjadi kaku."
+    },
+    {
+     "text": "Saat istirahat keluhannya ringan, tetapi saat naik tangga denyutnya naik, waktu pengisian memendek, dan ia sesak: dispnea saat aktivitas.",
+     "spoken": "Saat istirahat keluhannya ringan, tetapi saat naik tangga denyutnya naik, waktu pengisian memendek, dan ia sesak: dispnea saat aktivitas."
+    },
+    {
+     "text": "Curah jantung yang sulit bertambah juga membuatnya cepat lelah.",
+     "spoken": "Curah jantung yang sulit bertambah juga membuatnya cepat lelah."
+    },
+    {
+     "text": "Atrium kiri yang melebar memudahkan gangguan irama, dan pada penyakit lanjut sesak muncul saat berbaring: ortopnea.",
+     "spoken": "Atrium kiri yang melebar memudahkan gangguan irama, dan pada penyakit lanjut sesak muncul saat berbaring: ortopnea."
+    },
+    {
+     "text": "Berat keluhan tiap pasien bisa berbeda walaupun luas katupnya sama.",
+     "spoken": "Berat keluhan tiap pasien bisa berbeda walaupun luas katupnya sama."
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "title": "Kesimpulan",
+   "cues": [
+    {
+     "text": "Semuanya berawal dari satu celah yang sempit.",
+     "spoken": "Semuanya berawal dari satu celah yang sempit."
+    },
+    {
+     "text": "Tekanan atrium kiri naik dan gradien menetap sepanjang diastol.",
+     "spoken": "Tekanan atrium kiri naik dan gradien menetap sepanjang diastol."
+    },
+    {
+     "text": "Pengisian ventrikel berkurang, Bima sesak dan cepat lelah. Berikutnya, bagaimana tiap terapi memutus rantai ini.",
+     "spoken": "Pengisian ventrikel berkurang, Bima sesak dan cepat lelah. Berikutnya, bagaimana tiap terapi memutus rantai ini."
+    }
+   ]
+  }
+ ]
+}

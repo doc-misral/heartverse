@@ -1,0 +1,146 @@
+{
+ "lesson": "beta_blocker",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "beta_blocker.mp3",
+   "duration": 22.23
+  },
+  {
+   "chapter": "wiggers",
+   "file": "beta_blocker.mp3",
+   "duration": 19.47
+  },
+  {
+   "chapter": "pv",
+   "file": "beta_blocker.mp3",
+   "duration": 21.4
+  },
+  {
+   "chapter": "bima",
+   "file": "beta_blocker.mp3",
+   "duration": 16.96
+  },
+  {
+   "chapter": "end",
+   "file": "beta_blocker.mp3",
+   "duration": 5.62
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.28,
+   "text": "Katup Bima sempit, jadi darah butuh waktu lebih lama masuk ke ventrikel kiri. Bila denyut cepat, waktu itu terpotong.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.7,
+   "end": 12.98,
+   "text": "Beta-blocker menghambat reseptor beta satu, denyut melambat dari 86 menjadi 64 kali per menit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.4,
+   "end": 16.37,
+   "text": "Bentuk katupnya tetap sama: masih tebal, masih sempit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 16.79,
+   "end": 21.33,
+   "text": "Yang berubah adalah waktunya. Diastol lebih panjang, darah sempat mengalir lebih banyak.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 22.41,
+   "end": 25.1,
+   "text": "Lihat dulu jarak garis hijau dan biru sebelum terapi.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 25.52,
+   "end": 35.3,
+   "text": "Waktu pengisian memanjang dari 330 menjadi 490 milidetik, sehingga gradien turun dari 14 menjadi 10 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 35.72,
+   "end": 40.8,
+   "text": "Tekanan atrium kiri ikut turun dari 18 menjadi 15 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 41.88,
+   "end": 50.11,
+   "text": "Titik B bergeser ke kanan karena ventrikel terisi lebih penuh, dan volume sekuncup naik dari 58 menjadi 73 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 50.53,
+   "end": 55.26,
+   "text": "Garis kontraktilitas sedikit lebih landai: beta-blocker mengurangi kekuatan kontraksi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 55.68,
+   "end": 62.2,
+   "text": "Karena denyutnya lebih jarang, curah jantung dapat sedikit turun, di sini dari 5 menjadi 4,6 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 63.28,
+   "end": 68.74,
+   "text": "Sesak Bima berkurang, dan manfaatnya paling terasa saat beraktivitas karena denyutnya tidak melonjak.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 69.16,
+   "end": 72.99,
+   "text": "Batasnya: obat tidak membuka katup, jadi penyebab utamanya tetap ada.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 73.41,
+   "end": 79.16,
+   "text": "Waspadai denyut terlalu lambat, tekanan darah rendah, mudah lelah, dan penyempitan saluran napas pada asma.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 80.24,
+   "end": 84.78,
+   "text": "Beta-blocker tidak memperlebar pintunya, tetapi memberi waktu lebih lama untuk melewatinya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-24"
+}

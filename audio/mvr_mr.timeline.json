@@ -1,0 +1,162 @@
+{
+ "lesson": "mvr_mr",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "mvr_mr.mp3",
+   "duration": 33.23
+  },
+  {
+   "chapter": "wiggers",
+   "file": "mvr_mr.mp3",
+   "duration": 13.59
+  },
+  {
+   "chapter": "pv",
+   "file": "mvr_mr.mp3",
+   "duration": 13.22
+  },
+  {
+   "chapter": "bima",
+   "file": "mvr_mr.mp3",
+   "duration": 19.78
+  },
+  {
+   "chapter": "end",
+   "file": "mvr_mr.mp3",
+   "duration": 9.05
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 6.56,
+   "text": "Bila daun katup rusak berat, mengalami kalsifikasi luas, atau perbaikan diperkirakan tidak tahan lama, katup diganti.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.98,
+   "end": 11.17,
+   "text": "Daun katup yang bocor diangkat dari anulus mitral melalui bedah jantung terbuka.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 11.59,
+   "end": 13.55,
+   "text": "Katup prostetik diturunkan ke tempatnya.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 13.97,
+   "end": 16.2,
+   "text": "Cincin jahitnya dijahit melingkar pada anulus.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 16.62,
+   "end": 21.62,
+   "text": "Katup prostetik menutup rapat setiap sistol, sehingga fraksi regurgitasi menjadi 0 persen.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 22.04,
+   "end": 25.96,
+   "text": "Tekanan atrium kiri turun dari 9 menjadi 4 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 26.38,
+   "end": 32.33,
+   "text": "Bila memungkinkan, tali katup dipertahankan agar bentuk dan kekuatan ventrikel kiri lebih terjaga setelah operasi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 33.41,
+   "end": 35.82,
+   "text": "Gelombang v yang tinggi hilang setelah katup diganti.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 36.24,
+   "end": 42.78,
+   "text": "Garis hijau kembali tenang, dan bendungan paru mereda: tekanan arteri pulmonalis 19 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 43.2,
+   "end": 45.92,
+   "text": "Pada katup mekanik terdengar klik penutupan yang tajam.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 47.0,
+   "end": 50.78,
+   "text": "Seluruh volume sekuncup, 65 mililiter, kini maju ke aorta.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 51.2,
+   "end": 59.14,
+   "text": "Fraksi ejeksi 41 persen, lebih rendah daripada sebelum operasi karena ventrikel kehilangan jalan keluar yang mudah ke atrium.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 60.22,
+   "end": 65.35,
+   "text": "Perbaikan hemodinamik terjadi segera, tetapi pemulihan operasinya memakan waktu beberapa minggu.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 65.77,
+   "end": 74.32,
+   "text": "Katup mekanik memerlukan warfarin seumur hidup dengan pemantauan INR; katup bioprostetik tidak, tetapi dapat menurun fungsinya setelah bertahun-tahun.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 74.74,
+   "end": 78.92,
+   "text": "Kenali trombosis katup, perdarahan, infeksi, dan kebocoran di sekitar cincin.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 80.0,
+   "end": 87.97,
+   "text": "Penggantian menghentikan kebocoran sepenuhnya, dengan harga pemantauan katup seumur hidup. Karena itu perbaikan tetap pilihan pertama bila mungkin.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

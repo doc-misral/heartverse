@@ -1,0 +1,178 @@
+{
+ "lesson": "savr_ar",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "savr_ar.mp3",
+   "duration": 39.16
+  },
+  {
+   "chapter": "wiggers",
+   "file": "savr_ar.mp3",
+   "duration": 18.52
+  },
+  {
+   "chapter": "pv",
+   "file": "savr_ar.mp3",
+   "duration": 29.17
+  },
+  {
+   "chapter": "bima",
+   "file": "savr_ar.mp3",
+   "duration": 26.08
+  },
+  {
+   "chapter": "end",
+   "file": "savr_ar.mp3",
+   "duration": 7.73
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 8.33,
+   "text": "Pada regurgitasi aorta, katup yang tidak menutup rapat diganti dengan katup prostetik; di pusat yang berpengalaman, katup asli kadang dapat diperbaiki.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 8.75,
+   "end": 12.79,
+   "text": "Melalui bedah jantung terbuka, ketiga daun yang tidak bertemu rapat itu diangkat.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 13.21,
+   "end": 15.47,
+   "text": "Katup prostetik diturunkan ke tempat katup lama.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 15.89,
+   "end": 18.63,
+   "text": "Cincin jahitnya dijahit melingkar pada anulus aorta.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 19.05,
+   "end": 24.81,
+   "text": "Setelah katup diganti, aliran balik berhenti: volume regurgitasi 73 mililiter menjadi nol.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 25.23,
+   "end": 32.87,
+   "text": "Ventrikel kiri tidak lagi diisi dari dua arah, sehingga volume akhir diastol turun dari 250 menjadi 200 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 33.29,
+   "end": 38.26,
+   "text": "Bila pangkal aorta ikut melebar, bagian itu diganti bersama katupnya dalam satu operasi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 39.34,
+   "end": 46.5,
+   "text": "Sebelum operasi, tekanan diastolik hanya 44 milimeter merkuri dan tekanan nadi melebar sampai 88.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 46.92,
+   "end": 53.98,
+   "text": "Setelah katup menutup rapat, tekanan diastolik naik menjadi 76 dan tekanan nadi menyempit menjadi 39.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 54.4,
+   "end": 56.78,
+   "text": "Murmur diastolik yang melemah perlahan itu menghilang.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 57.86,
+   "end": 63.27,
+   "text": "Sebelum operasi, sisi kanan loop melandai karena volume sudah bertambah sementara tekanan masih turun.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 63.69,
+   "end": 67.17,
+   "text": "Setelah katup diganti, fase relaksasi isovolumetrik kembali tegak.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 67.59,
+   "end": 76.49,
+   "text": "Volume sekuncup total turun dari 141 menjadi 80 mililiter, tetapi seluruhnya maju ke tubuh: 6,3 liter per menit.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 76.91,
+   "end": 85.95,
+   "text": "Fraksi ejeksi turun dari 56 menjadi 40 persen, karena ventrikel yang telanjur melebar kini harus melawan tekanan diastolik yang kembali normal.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 3
+  },
+  {
+   "start": 87.03,
+   "end": 91.34,
+   "text": "Debaran kuat yang dirasakan Bima mereda karena volume tiap denyut kembali wajar.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 91.76,
+   "end": 97.86,
+   "text": "Ventrikel yang melebar mengecil bertahap dalam hitungan bulan, dan semakin dini dioperasi semakin baik pemulihannya.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 98.28,
+   "end": 112.03,
+   "text": "Pedoman katup 2025 menganjurkan operasi pada regurgitasi berat yang bergejala, dan pada yang belum bergejala bila fraksi ejeksi turun sampai lima puluh lima persen atau ventrikel kiri terus membesar pada pemeriksaan berkala.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 113.11,
+   "end": 119.76,
+   "text": "Menutup kebocoran menghentikan beban volume. Menunggu sampai ventrikel terlalu lebar membuat sebagian kerusakannya menetap.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

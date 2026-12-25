@@ -1,0 +1,170 @@
+{
+ "lesson": "teer",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "teer.mp3",
+   "duration": 36.74
+  },
+  {
+   "chapter": "wiggers",
+   "file": "teer.mp3",
+   "duration": 19.69
+  },
+  {
+   "chapter": "pv",
+   "file": "teer.mp3",
+   "duration": 21.29
+  },
+  {
+   "chapter": "bima",
+   "file": "teer.mp3",
+   "duration": 22.53
+  },
+  {
+   "chapter": "end",
+   "file": "teer.mp3",
+   "duration": 6.98
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.68,
+   "text": "Tidak semua pasien kuat menjalani bedah jantung terbuka. Untuk mereka ada perbaikan lewat kateter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.1,
+   "end": 11.0,
+   "text": "Kateter masuk dari vena femoralis dan naik melalui vena kava inferior ke atrium kanan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 11.42,
+   "end": 14.54,
+   "text": "Septum interatrial ditembus untuk mencapai atrium kiri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 14.96,
+   "end": 19.35,
+   "text": "Klip yang masih terbuka diturunkan melewati katup mitral, tepat di tempat kebocorannya.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 19.77,
+   "end": 24.47,
+   "text": "Lengannya menutup dan menjepit tepi kedua daun, sehingga katup terbagi menjadi dua lubang.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 24.89,
+   "end": 27.59,
+   "text": "Kateter ditarik keluar dan klip tertinggal di tempatnya.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 28.01,
+   "end": 35.84,
+   "text": "Fraksi regurgitasi turun dari 52 menjadi 26 persen: berkurang banyak, tetapi biasanya tidak sampai nol.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 6
+  },
+  {
+   "start": 36.92,
+   "end": 40.1,
+   "text": "Gelombang v yang tinggi adalah penanda kebocoran yang besar.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 40.52,
+   "end": 46.15,
+   "text": "Setelah klip terpasang, gelombang v mengecil dan tekanan atrium kiri turun menjadi 8 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 46.57,
+   "end": 55.53,
+   "text": "Perhatikan harga yang dibayar: luas katup menyempit menjadi 2,4 sentimeter persegi dan muncul gradien diastolik sekitar 6 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 56.61,
+   "end": 63.18,
+   "text": "Sebelum tindakan, volume sekuncup total 127 mililiter dan yang maju hanya 61 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 63.6,
+   "end": 69.5,
+   "text": "Setelah klip, keduanya mendekat: total 85 mililiter dan yang maju 63 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 69.92,
+   "end": 76.82,
+   "text": "Fraksi ejeksi turun dari 63 menjadi 49 persen, dengan alasan yang sama seperti setelah operasi.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 77.9,
+   "end": 81.89,
+   "text": "Keluhan berkurang dan pemulihannya jauh lebih singkat daripada bedah terbuka.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 82.31,
+   "end": 90.12,
+   "text": "Pedoman katup 2025 mempertimbangkan TEER pada pasien bergejala dengan risiko bedah tinggi dan anatomi katup yang sesuai.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 90.54,
+   "end": 99.35,
+   "text": "Bila kebocoran sisanya masih bermakna, atau gradien setelah klip terlalu tinggi, hasilnya kurang baik. Karena itu pemilihan pasien dikerjakan oleh tim katup.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 100.43,
+   "end": 106.33,
+   "text": "Klip menukar sebagian kebocoran dengan sedikit penyempitan. Pada pasien yang tepat, pertukaran itu menguntungkan.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

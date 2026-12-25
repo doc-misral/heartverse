@@ -1,0 +1,154 @@
+{
+ "lesson": "pericardiectomy",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "pericardiectomy.mp3",
+   "duration": 34.63
+  },
+  {
+   "chapter": "wiggers",
+   "file": "pericardiectomy.mp3",
+   "duration": 16.26
+  },
+  {
+   "chapter": "pv",
+   "file": "pericardiectomy.mp3",
+   "duration": 12.4
+  },
+  {
+   "chapter": "bima",
+   "file": "pericardiectomy.mp3",
+   "duration": 20.52
+  },
+  {
+   "chapter": "end",
+   "file": "pericardiectomy.mp3",
+   "duration": 6.81
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.4,
+   "text": "Yang membatasi adalah kantong yang menebal, jadi yang harus dihilangkan adalah kantong itu sendiri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 5.82,
+   "end": 12.32,
+   "text": "Dada dibuka, lalu kantong yang tebal dipisahkan dari permukaan jantung. Bagian yang berkapur paling sulit dilepaskan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.74,
+   "end": 17.44,
+   "text": "Kupasan dimulai dari ventrikel kiri, supaya pengisian sisi kiri lebih dulu bebas.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 17.86,
+   "end": 22.42,
+   "text": "Lalu dilanjutkan ke ventrikel kanan dan alur masuknya, sejauh yang aman dikerjakan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 22.84,
+   "end": 29.13,
+   "text": "Batas pengisian hilang: ventrikel kiri terisi dari 84 menjadi 130 mililiter.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 29.55,
+   "end": 33.73,
+   "text": "Bendungan di leher dan perut mereda setelah aliran balik vena tidak lagi tertahan.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 5
+  },
+  {
+   "start": 34.81,
+   "end": 39.83,
+   "text": "Sebelum operasi, tekanan diastolik turun tajam lalu mendatar di 19 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 40.25,
+   "end": 44.97,
+   "text": "Sesudahnya pola itu hilang dan tekanan akhir diastolik menjadi 10 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 45.39,
+   "end": 49.99,
+   "text": "Tekanan atrium kanan rerata turun dari 14 menjadi 3 milimeter merkuri.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 51.07,
+   "end": 56.41,
+   "text": "Loop melebar kembali: volume sekuncup dari 43 menjadi 78 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 56.83,
+   "end": 62.39,
+   "text": "Garis pengisian yang tadi hampir tegak kembali melandai, karena tidak ada lagi dinding kaku di luarnya.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 63.47,
+   "end": 70.0,
+   "text": "Curah jantung naik dari 4,1 menjadi 5,8 liter per menit, dan Bima tidak lagi merasa perutnya penuh.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 70.42,
+   "end": 76.79,
+   "text": "Pemulihannya bertahap, kadang berminggu-minggu sampai berbulan-bulan, karena otot jantung perlu waktu menyesuaikan diri.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 77.21,
+   "end": 82.91,
+   "text": "Operasi ini berisiko tinggi, dan hasilnya lebih baik bila dikerjakan sebelum penyakitnya terlalu lanjut.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 83.99,
+   "end": 89.72,
+   "text": "Pada konstriksi, obat hanya meringankan bendungan. Yang mengubah jalannya penyakit adalah mengupas kantongnya.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}

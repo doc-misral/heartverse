@@ -1,0 +1,154 @@
+{
+ "lesson": "tavi",
+ "files": [
+  {
+   "chapter": "heart",
+   "file": "tavi.mp3",
+   "duration": 28.6
+  },
+  {
+   "chapter": "wiggers",
+   "file": "tavi.mp3",
+   "duration": 22.01
+  },
+  {
+   "chapter": "pv",
+   "file": "tavi.mp3",
+   "duration": 17.58
+  },
+  {
+   "chapter": "bima",
+   "file": "tavi.mp3",
+   "duration": 24.57
+  },
+  {
+   "chapter": "end",
+   "file": "tavi.mp3",
+   "duration": 8.32
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.18,
+   "end": 5.81,
+   "text": "Pada TAVI, katup baru dipasang lewat kateter dan katup lama tidak diangkat, melainkan ditekan ke dinding aorta.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 0
+  },
+  {
+   "start": 6.23,
+   "end": 12.0,
+   "text": "Kateter masuk dari arteri femoralis, naik melalui aorta desenden dan arkus, lalu melewati katup yang sempit.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 1
+  },
+  {
+   "start": 12.42,
+   "end": 17.29,
+   "text": "Rangka katup dikembangkan tepat di dalam anulus aorta, dan daun katup lama terdorong ke tepi.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 2
+  },
+  {
+   "start": 17.71,
+   "end": 21.54,
+   "text": "Kateter ditarik keluar, dan katup baru di dalam rangka langsung bekerja.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 3
+  },
+  {
+   "start": 21.96,
+   "end": 27.7,
+   "text": "Luas efektifnya menjadi 2 sentimeter persegi dan gradien rerata turun menjadi 10 milimeter merkuri.",
+   "chapter": "heart",
+   "chapterIndex": 0,
+   "cueIndex": 4
+  },
+  {
+   "start": 28.78,
+   "end": 32.52,
+   "text": "Jarak antara garis biru dan merah inilah yang dihilangkan oleh tindakan.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 0
+  },
+  {
+   "start": 32.94,
+   "end": 39.19,
+   "text": "Setelah katup terpasang, keduanya hampir berimpit dan kecepatan puncak turun menjadi 2,8 meter per detik.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 1
+  },
+  {
+   "start": 39.61,
+   "end": 49.71,
+   "text": "Karena katup lama tidak diangkat, sering tersisa kebocoran kecil di sela rangka dan anulus, yang disebut kebocoran paravalvular. Di sini sisanya sekitar 6 mililiter tiap denyut.",
+   "chapter": "wiggers",
+   "chapterIndex": 1,
+   "cueIndex": 2
+  },
+  {
+   "start": 50.79,
+   "end": 53.36,
+   "text": "Loop yang tinggi dan sempit adalah ciri beban tekanan.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 0
+  },
+  {
+   "start": 53.78,
+   "end": 59.04,
+   "text": "Atapnya turun setelah obstruksi dibuka, dan volume sekuncup menjadi 64 mililiter.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 1
+  },
+  {
+   "start": 59.46,
+   "end": 67.29,
+   "text": "Bila kebocoran paravalvularnya besar, sisi kanan loop ikut melandai: itu sebabnya kebocoran sisa dinilai dengan teliti di meja tindakan.",
+   "chapter": "pv",
+   "chapterIndex": 2,
+   "cueIndex": 2
+  },
+  {
+   "start": 68.37,
+   "end": 71.92,
+   "text": "Karena dada tidak dibuka, Bima biasanya pulih dalam hitungan hari.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 0
+  },
+  {
+   "start": 72.34,
+   "end": 81.76,
+   "text": "Pedoman katup 2025 menganjurkan TAVI pada usia tujuh puluh tahun ke atas, dan pada pasien dengan risiko bedah tinggi atau yang tidak dapat dioperasi.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 1
+  },
+  {
+   "start": 82.18,
+   "end": 91.86,
+   "text": "Yang dipantau setelahnya: gangguan hantaran listrik yang memerlukan pacu jantung, kebocoran paravalvular, komplikasi pembuluh akses, dan ketahanan katup jangka panjang.",
+   "chapter": "bima",
+   "chapterIndex": 3,
+   "cueIndex": 2
+  },
+  {
+   "start": 92.94,
+   "end": 100.18,
+   "text": "TAVI membuka obstruksi tanpa membuka dada. Pemilihan antara bedah dan TAVI ditentukan usia, risiko, dan anatomi, oleh tim katup.",
+   "chapter": "end",
+   "chapterIndex": 4,
+   "cueIndex": 0
+  }
+ ],
+ "voice": "supertonic-3 sid=7 steps=12 speed=1.0",
+ "generated": "2026-12-25"
+}
