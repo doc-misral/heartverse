@@ -1,5 +1,5 @@
-/** Service worker HEARTVERSE: cache versi, aset inti dipasang saat instal, audio saat diminta. */
-const VERSION = 'heartverse-v1.16.0';
+/** Service worker HemodinamIQ: cache versi, aset inti dipasang saat instal, audio saat diminta. */
+const VERSION = 'hemodinamiq-v1.17.0';
 const CORE = './';
 
 self.addEventListener('install', (e) => {

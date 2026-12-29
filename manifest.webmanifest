@@ -1,6 +1,6 @@
 {
-  "name": "HEARTVERSE — Simulator fisiologi kardiovaskular",
-  "short_name": "HEARTVERSE",
+  "name": "HemodinamIQ — Simulator fisiologi kardiovaskular",
+  "short_name": "HemodinamIQ",
   "description": "Simulator edukasi fisiologi kardiovaskular dengan animasi jantung, diagram Wiggers, pressure-volume loop, dan panduan berbahasa Indonesia.",
   "lang": "id",
   "start_url": "./index.html",
