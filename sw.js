@@ -1,5 +1,5 @@
 /** Service worker HemodinamIQ: cache versi, aset inti dipasang saat instal, audio saat diminta. */
-const VERSION = 'hemodinamiq-v1.28.0';
+const VERSION = 'hemodinamiq-v1.29.0';
 const CORE = './';
 
 self.addEventListener('install', (e) => {
