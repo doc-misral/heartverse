@@ -1,11 +1,11 @@
 /** Service worker HemodinamIQ: cache versi, aset inti dipasang saat instal, audio saat diminta. */
-const VERSION = 'hemodinamiq-v1.22.0';
+const VERSION = 'hemodinamiq-v1.29.0';
 const CORE = './';
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const c = await caches.open(VERSION);
-    await c.addAll([CORE, './index.html', './manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png']).catch(() => {});
+    await c.addAll([CORE, './index.html', './manifest.webmanifest', './icons/favicon-64.png', './icons/logo-mark.webp', './icons/logo-full.webp', './icons/icon-192.png', './icons/icon-512.png']).catch(() => {});
     await self.skipWaiting();
   })());
 });
